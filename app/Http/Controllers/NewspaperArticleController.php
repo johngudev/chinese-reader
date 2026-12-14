@@ -4,19 +4,21 @@ namespace App\Http\Controllers;
 
 use App\Models\NewspaperArticle;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Str;
 
 class NewspaperArticleController extends Controller
 {
     /**
      * Admin-only gate (matches the app's existing convention). Applied to
-     * the create/store/edit/update/destroy actions only.
+     * the create/store/edit/update/destroy and AI creator actions only.
      */
     public function __construct()
     {
         $this->middleware(function ($request, $next) {
             abort_unless(auth()->user()?->isAdmin(), 403);
             return $next($request);
-        })->only(['create', 'store', 'edit', 'update', 'destroy']);
+        })->only(['create', 'store', 'edit', 'update', 'destroy', 'aiCreate', 'aiGenerate']);
     }
 
     /**
@@ -108,6 +110,125 @@ class NewspaperArticleController extends Controller
         return redirect()
             ->route('articles.index')
             ->with('status', 'Article deleted.');
+    }
+
+    /**
+     * ADMIN: AI creator form (HSK level + English text).
+     */
+    public function aiCreate()
+    {
+        return view('articles.ai-create');
+    }
+
+    /**
+     * ADMIN: send the English text to Claude, parse the reply, save the article.
+     * Nothing is saved unless both the Chinese article and its breakdown parse.
+     */
+    public function aiGenerate(Request $request)
+    {
+        $data = $request->validate([
+            'hsk_level' => ['required', 'integer', 'between:1,9'],
+            'english'   => ['required', 'string', 'max:30000'],
+        ]);
+
+        set_time_limit(660);   // the request below can take several minutes
+
+        try {
+            $response = Http::withHeaders([
+                    'x-api-key'         => env('X_API_KEY'),
+                    'anthropic-version' => '2023-06-01',
+                    'content-type'      => 'application/json',
+                ])
+                ->timeout(600)
+                ->post('https://api.anthropic.com/v1/messages', [
+                    'model'      => config('anthropic.article_model'),
+                    'max_tokens' => 20000,
+                    'messages'   => [
+                        ['role' => 'user', 'content' => $this->aiPrompt($data['english'], (int) $data['hsk_level'])],
+                    ],
+                ]);
+        } catch (\Throwable $e) {
+            return back()->withInput()->withErrors(['english' => 'The request to Claude failed: ' . $e->getMessage()]);
+        }
+
+        if ($response->failed()) {
+            return back()->withInput()->withErrors([
+                'english' => 'Claude API ' . $response->status() . ': ' . ($response->json('error.message') ?? 'request failed'),
+            ]);
+        }
+
+        if ($response->json('stop_reason') !== 'end_turn') {
+            return back()->withInput()->withErrors([
+                'english' => 'Claude stopped early (' . $response->json('stop_reason') . '). Nothing was saved.',
+            ]);
+        }
+
+        // The reply can open with thinking blocks, so collect the text blocks by type.
+        $text = collect($response->json('content', []))
+            ->where('type', 'text')
+            ->pluck('text')
+            ->implode('');
+
+        // Chinese article, then <hr>, then the word breakdown.
+        $parts       = preg_split('/<hr\s*\/?>/i', $text, 2);
+        $body        = trim($parts[0] ?? '');
+        $definitions = $this->parseDefinitions(trim($parts[1] ?? ''));
+
+        if ($body === '' || empty($definitions)) {
+            return back()->withInput()->withErrors([
+                'english' => 'Could not parse the reply: expected the Chinese article, then <hr>, then the breakdown. Nothing was saved.',
+            ]);
+        }
+
+        // The table requires a title: use the first line of the pasted text (usually the headline).
+        $title = Str::limit(trim(strtok($data['english'], "\n")), 120, '');
+
+        $article = NewspaperArticle::create([
+            'title'            => $title,
+            'slug'             => NewspaperArticle::uniqueSlug($title),
+            'body'             => $body,
+            'english'          => $data['english'],
+            'definitions'      => $definitions,
+            'hsk_level'        => (int) $data['hsk_level'],
+            'publication_date' => now('America/Chicago')->toDateString(),   // the app runs in UTC
+            'is_published'     => false,
+        ]);
+
+        return redirect()
+            ->route('articles.show', $article)
+            ->with('status', 'AI article created as a draft.');
+    }
+
+    /**
+     * The full instruction sent to Claude for one article.
+     */
+    protected function aiPrompt(string $english, int $hskLevel): string
+    {
+        return <<<PROMPT
+        Rewrite the article below in simple language at HSK level {$hskLevel}, and give it to me in Chinese (Simplified characters). Keep the facts, and use short sentences and words that a learner at HSK {$hskLevel} can read. Write the names of people, companies and brands in English.
+
+        Then write <hr> on a line of its own. After the <hr>, break the Chinese article down into individual words, one per line, in this format:
+
+        今天 | jīn tiān | today
+        北京 | Běi jīng | Beijing
+        的 | de | (possessive particle)
+        天气 | tiān qì | weather
+        很 | hěn | very
+        好 | hǎo | good
+        。
+
+        Tesla
+
+        Rules for the breakdown:
+        - Cover every word and punctuation mark of the Chinese article, in order, so that the lines put back together give the article exactly.
+        - A Chinese word: the word, then its pinyin with tone marks, then a short English meaning that fits this sentence, separated by " | ".
+        - A punctuation mark, a number or an English name goes on a line of its own with no pinyin and no meaning. An English name of several words stays together on one line (Tim Cook).
+
+        Output only the Chinese article, the <hr> and the breakdown. Do not add a title, an English translation, comments or code fences.
+
+        Article:
+        {$english}
+        PROMPT;
     }
 
     /**

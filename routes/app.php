@@ -267,6 +267,10 @@ Route::middleware('auth')->group(function () {
     Route::get('/admin/articles/{newspaperArticle}/edit', [NewspaperArticleController::class, 'edit'])->name('articles.edit');
     Route::put('/admin/articles/{newspaperArticle}', [NewspaperArticleController::class, 'update'])->name('articles.update');
     Route::delete('/admin/articles/{newspaperArticle}', [NewspaperArticleController::class, 'destroy'])->name('articles.destroy');
+
+    // AI article creator
+    Route::get('/admin/ai-article/create',    [NewspaperArticleController::class, 'aiCreate'])->name('ai-article.create');
+    Route::post('/admin/ai-article/generate', [NewspaperArticleController::class, 'aiGenerate'])->name('ai-article.generate');
 });
 
 // Public — read one article (wildcard last so it doesn't shadow the routes above)
