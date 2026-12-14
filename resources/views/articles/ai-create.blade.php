@@ -21,6 +21,13 @@
                       onsubmit="document.getElementById('loading-modal').classList.remove('hidden')">
                     @csrf
 
+                    {{-- Title --}}
+                    <div>
+                        <x-input-label for="title" value="Title (in English)" />
+                        <x-text-input id="title" name="title" type="text" class="mt-1 block w-full"
+                                      :value="old('title')" required autofocus />
+                    </div>
+
                     {{-- HSK level --}}
                     <div>
                         <x-input-label for="hsk_level" value="HSK level" />

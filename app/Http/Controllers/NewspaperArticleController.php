@@ -5,7 +5,6 @@ namespace App\Http\Controllers;
 use App\Models\NewspaperArticle;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
-use Illuminate\Support\Str;
 
 class NewspaperArticleController extends Controller
 {
@@ -22,14 +21,19 @@ class NewspaperArticleController extends Controller
     }
 
     /**
-     * PUBLIC: list of published articles. Optional ?hsk= filter.
+     * PUBLIC: list of published articles; admins also see drafts. Optional ?hsk= filter.
      */
     public function index(Request $request)
     {
-        $hsk = $request->integer('hsk') ?: null;
+        $hsk     = $request->integer('hsk') ?: null;
+        $isAdmin = (bool) $request->user()?->isAdmin();
 
-        $articles = NewspaperArticle::published()
+        // Same order as the published() scope. Admins also see drafts (the view shows a Draft badge).
+        $articles = NewspaperArticle::query()
+            ->when(! $isAdmin, fn ($q) => $q->where('is_published', true))
             ->when($hsk, fn ($q) => $q->where('hsk_level', $hsk))
+            ->orderByDesc('publication_date')
+            ->orderByDesc('id')
             ->get();
 
         return view('articles.index', [
@@ -113,7 +117,7 @@ class NewspaperArticleController extends Controller
     }
 
     /**
-     * ADMIN: AI creator form (HSK level + English text).
+     * ADMIN: AI creator form (title, HSK level, English text).
      */
     public function aiCreate()
     {
@@ -127,6 +131,7 @@ class NewspaperArticleController extends Controller
     public function aiGenerate(Request $request)
     {
         $data = $request->validate([
+            'title'     => ['required', 'string', 'max:255'],
             'hsk_level' => ['required', 'integer', 'between:1,9'],
             'english'   => ['required', 'string', 'max:30000'],
         ]);
@@ -180,23 +185,21 @@ class NewspaperArticleController extends Controller
             ]);
         }
 
-        // The table requires a title: use the first line of the pasted text (usually the headline).
-        $title = Str::limit(trim(strtok($data['english'], "\n")), 120, '');
-
+        // The slug is built from the English title; uniqueSlug() adds -2, -3 ... on a clash.
         $article = NewspaperArticle::create([
-            'title'            => $title,
-            'slug'             => NewspaperArticle::uniqueSlug($title),
+            'title'            => $data['title'],
+            'slug'             => NewspaperArticle::uniqueSlug($data['title']),
             'body'             => $body,
             'english'          => $data['english'],
             'definitions'      => $definitions,
             'hsk_level'        => (int) $data['hsk_level'],
             'publication_date' => now('America/Chicago')->toDateString(),   // the app runs in UTC
-            'is_published'     => false,
+            'is_published'     => true,
         ]);
 
         return redirect()
             ->route('articles.show', $article)
-            ->with('status', 'AI article created as a draft.');
+            ->with('status', 'AI article created and published.');
     }
 
     /**
