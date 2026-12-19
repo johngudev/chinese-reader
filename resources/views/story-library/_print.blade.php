@@ -9,7 +9,7 @@
     command works as well as the button. Printing never changes what the
     reader has open.
 --}}
-<div class="sl-print" aria-hidden="true">
+<div class="sl sl-print" aria-hidden="true">
     @foreach ($book['chapters'] as $chapter)
         @foreach (['read', 'all'] as $sheet)
             <section class="sl-sheet sl-sheet-{{ $sheet }}" @if ($sheet === 'all') data-pinyin="all" @endif>

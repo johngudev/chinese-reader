@@ -1,6 +1,10 @@
 {{--
     The reader: one book, one chapter on screen at a time.
 
+    Sits inside the app's own layout, under its nav bar. There is no page
+    header bar here (the shelf has one): on a phone that space is better
+    spent on the story.
+
     $book      from StoryPresenter::book()
     $shelfUrl  the shelf, with the filters the reader came from
     $modes     pinyin choices for the selector, value => label
@@ -11,29 +15,29 @@
     Alpine only keeps the small state (chapter, pinyin, translation,
     selected word); all story text is written out here by Blade, escaped.
 --}}
-@extends('story-library.layout')
-
-@section('title', $book['english_title'])
-
-@section('content')
 @php
     $chapters = $book['chapters'];
     $count    = count($chapters);
 @endphp
 
-<div class="sl-frame"
+<x-public-layout :title="$book['english_title']">
+<x-slot name="meta">
+    <meta name="robots" content="noindex">
+    @include('story-library._styles')
+</x-slot>
+
+<div class="sl sl-page"
      x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode]) }})"
      data-pinyin="{{ $mode }}" :data-pinyin="mode"
      @keydown.window="onKey($event)" @click.window="onClick($event)">
 
-    <header class="sl-header">
-        @include('story-library._brand', ['href' => $shelfUrl])
-        <div class="sl-actions">
-            <a href="{{ $shelfUrl }}">All stories</a>
-            <button type="button" @click="print()">Print / Save PDF</button>
-        </div>
-    </header>
+    {{-- Same place and wording pattern as "← All articles" on an article page. --}}
+    <div class="sl-crumbs">
+        <a href="{{ $shelfUrl }}">← All stories</a>
+        <button type="button" @click="print()">Print / Save PDF</button>
+    </div>
 
+    <div class="sl-frame">
     <div class="sl-navhead">
         <h1 class="sl-h1">{{ $book['english_title'] }}<span class="sl-h1-zh sl-cn" lang="zh-Hans">@include('story-library._tokens', ['units' => $book['titleUnits'], 'live' => true])</span></h1>
 
@@ -48,7 +52,7 @@
         </nav>
     </div>
 
-    <main class="sl-spread">
+    <div class="sl-spread">
         <aside>
             @foreach ($chapters as $i => $chapter)
                 <div x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>
@@ -94,7 +98,8 @@
                 @endforeach
             </div>
         </article>
-    </main>
+    </div>
+    </div>
 
     @include('story-library._definition')
 
@@ -103,4 +108,4 @@
 
 @include('story-library._print', ['book' => $book])
 @include('story-library._script')
-@endsection
+</x-public-layout>

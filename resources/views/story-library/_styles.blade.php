@@ -8,23 +8,24 @@
       - the print rules (@page, hide-everything-else) can only ever apply
         to these pages.
 
-    Every selector starts at .sl (the <body> class of these pages) and
-    every class is prefixed sl-, so nothing leaks into or out of the app.
+    Every selector starts at .sl (the wrapper these pages put around
+    their content) and every class is prefixed sl-, so nothing leaks into
+    or out of the app. The pages sit inside the app's own layout: its nav
+    bar and page header are untouched.
 
     Pinyin is always in the HTML (<ruby>字<rt>zì</rt></ruby>) and hidden
-    by default. A data-pinyin attribute on a container decides what shows:
-    "all" = every word. No attribute or "none" = hidden.
+    by default. A data-pinyin attribute decides what shows: "all" = every
+    word; no attribute or "none" = hidden. On screen it sits on the .sl
+    wrapper itself; on a print sheet it sits on the sheet.
 --}}
 <style>
     .sl, .sl *, .sl *::before, .sl *::after { box-sizing: border-box; }
     .sl [hidden], .sl [x-cloak] { display: none !important; }
 
-    body.sl {
-        margin: 0; color: #192d2a; background: #fff;
-        font: 15px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    .sl {
+        color: #192d2a; font-size: 15px; line-height: normal;
         --sl-red: #b6201b; --sl-line: #deddd5; --sl-ink: #142e29; --sl-muted: #576762;
         --sl-han: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif;
-        -webkit-text-size-adjust: 100%;
     }
 
     .sl a { color: inherit; text-decoration: none; }
@@ -32,6 +33,8 @@
         cursor: pointer; font: inherit; color: inherit; background: #fff;
         border: 1px solid var(--sl-line); border-radius: 6px; padding: 9px 14px;
     }
+    .sl select { -webkit-appearance: menulist; appearance: auto; background-image: none; line-height: normal; }
+    .sl select:focus, .sl input:focus { box-shadow: none; border-color: #8a978f; }
     .sl button:hover, .sl select:hover { border-color: #8a978f; }
     .sl button:disabled { opacity: .35; cursor: default; }
     .sl .sl-word:focus-visible, .sl button:focus-visible, .sl a:focus-visible,
@@ -39,17 +42,23 @@
     .sl .sl-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
     /* ───────────── frame, header, title row ───────────── */
-    .sl .sl-frame { max-width: 1200px; padding: 0 4% 64px; margin: auto; }
-    .sl .sl-header, .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-tools {
+    /* Same width as the app's nav bar (max-w-7xl) and the side padding its
+       content pages use (px-2 / sm:px-6 / lg:px-8). */
+    .sl.sl-page { max-width: 80rem; margin: 0 auto; padding: 20px 8px 64px; }
+    @media (min-width: 640px) { .sl.sl-page { padding: 32px 24px 72px; } }
+    @media (min-width: 1024px) { .sl.sl-page { padding: 40px 32px 80px; } }
+
+    /* The app's white card (rounded-2xl bg-white shadow-sm ring-1 ring-gray-100). */
+    .sl .sl-frame { background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 0 0 1px #f3f4f6; padding: 6px 48px 48px; }
+    .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-tools, .sl .sl-crumbs {
         display: flex; align-items: center; justify-content: space-between; gap: 9px;
     }
-    .sl .sl-header { padding: 18px 0; border-bottom: 1px solid var(--sl-line); }
-    .sl .sl-header button, .sl .sl-tools { font-size: 13px; }
-    .sl .sl-brand { font: bold 20px Georgia, serif; letter-spacing: -.6px; display: flex; align-items: center; gap: 10px; color: #192d2a; }
-    .sl .sl-seal { background: var(--sl-red); color: #fff; border-radius: 5px; padding: 5px; font: 19px serif; letter-spacing: 0; }
-    .sl .sl-actions, .sl .sl-filters, .sl .sl-meta { display: flex; align-items: center; gap: 16px; }
-    .sl .sl-actions a, .sl .sl-meta, .sl .sl-shelfcount { font-size: 13px; color: var(--sl-muted); }
-    .sl .sl-actions a:hover { text-decoration: underline; }
+    .sl .sl-crumbs { padding: 0 8px 16px; font-size: 14px; }
+    .sl .sl-crumbs a { color: #6b7280; }
+    .sl .sl-crumbs a:hover { color: var(--sl-red); }
+    .sl .sl-crumbs button, .sl .sl-tools { font-size: 13px; }
+    .sl .sl-filters, .sl .sl-meta { display: flex; align-items: center; gap: 16px; }
+    .sl .sl-meta { font-size: 13px; color: var(--sl-muted); }
 
     .sl .sl-navhead { padding: 28px 0 25px; }
     .sl .sl-h1 { font: normal 42px Georgia, serif; letter-spacing: -1px; margin: 0; overflow-wrap: anywhere; }
@@ -77,7 +86,7 @@
     .sl .sl-pun { vertical-align: baseline; line-height: 1.2; }
     .sl ruby { ruby-align: center; }
     .sl rt { display: none; font: normal .43em/1.25 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #596a66; letter-spacing: 0; white-space: nowrap; padding: 0 .07em; }
-    .sl [data-pinyin="all"] rt { display: ruby-text; }
+    .sl[data-pinyin="all"] rt, .sl [data-pinyin="all"] rt { display: ruby-text; }
 
     /* ───────────── reader ───────────── */
     .sl .sl-spread { display: grid; grid-template-columns: 46% 1fr; gap: 5%; }
@@ -124,13 +133,13 @@
     .sl .sl-card p { font-size: 14px; line-height: 1.6; color: var(--sl-muted); margin: 10px 0 0; }
     .sl .sl-note { color: var(--sl-muted); font-size: 15px; line-height: 1.6; margin: 8px 0 0; }
     .sl .sl-note a { text-decoration: underline; text-underline-offset: 4px; }
+    .sl .sl-note-alone { padding-top: 40px; }
+    .sl .sl-navhead-end { justify-content: flex-end; }
     .sl .sl-pager { display: flex; align-items: center; justify-content: center; gap: 16px; padding-top: 34px; font-size: 13px; color: var(--sl-muted); }
     .sl .sl-pager a { border: 1px solid var(--sl-line); border-radius: 6px; padding: 8px 13px; color: #192d2a; }
     .sl .sl-pager a:hover { border-color: #8a978f; }
-    .sl .sl-foot { padding-top: 44px; font-size: 13px; color: var(--sl-muted); }
-    .sl .sl-foot a:hover { text-decoration: underline; }
 
-    .sl .sl-print { display: none; }
+    .sl.sl-print { display: none; }
 
     /* ───────────── smaller screens ───────────── */
     @media screen and (max-width: 980px) {
@@ -142,9 +151,8 @@
 
     @media screen and (max-width: 840px) {
         .sl .sl-spread { display: flex; flex-direction: column; }
-        .sl .sl-frame { max-width: 580px; }
-        .sl .sl-header { padding: 12px 0; }
-        .sl .sl-brand { font-size: 17px; }
+        .sl .sl-frame, .sl .sl-crumbs { max-width: 612px; margin-left: auto; margin-right: auto; }
+        .sl .sl-frame { padding: 2px 16px 28px; }
         .sl .sl-h1 { font-size: 28px; }
         .sl .sl-h1-zh, .sl .sl-h1-zh.sl-cn { display: none; }
         .sl .sl-navhead { padding: 16px 0; }
@@ -160,25 +168,22 @@
         .sl .sl-story { font-size: clamp(19px, 4.6vw, 24px); gap: 1px; }
         .sl .sl-row { display: block; line-height: 2.12; min-height: 1.8em; }
         .sl .sl-row .sl-pun { display: inline; }
-        .sl [data-pinyin="all"] .sl-story .sl-row { line-height: 2.45; }
+        .sl[data-pinyin="all"] .sl-story .sl-row { line-height: 2.45; }
         .sl .sl-h2 { font-size: 24px; }
         .sl .sl-tools { font-size: 12px; }
         .sl .sl-tools select { max-width: 109px; }
         .sl .sl-end button { padding: 9px 11px; }
         .sl .sl-controls { padding: 12px 0; }
-        .sl .sl-actions { gap: 9px; }
-        .sl .sl-actions button { padding: 8px; font-size: 12px; }
+        .sl .sl-crumbs button { padding: 8px; font-size: 12px; }
         .sl .sl-def { bottom: 12px; }
     }
 
     @media screen and (max-width: 590px) {
         .sl .sl-grid { grid-template-columns: 1fr; gap: 24px; }
-        .sl .sl-shelfcount { max-width: 105px; text-align: right; font-size: 12px; }
+        .sl .sl-frame { padding-left: 12px; padding-right: 12px; }
         .sl .sl-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 14px; }
         .sl .sl-filters input { grid-column: 1 / -1; width: 100%; }
         .sl .sl-filters select { min-width: 0; padding: 9px 7px; font-size: 13px; }
-        .sl .sl-actions a { font-size: 12px; }
-        .sl .sl-header { flex-wrap: wrap; }
         .sl .sl-controls { gap: 4px; flex-wrap: wrap; }
         .sl .sl-tools { gap: 4px; }
         .sl .sl-tools select { max-width: 108px; padding: 7px 5px; }
@@ -188,12 +193,10 @@
         .sl .sl-end button { font-size: 13px; padding: 10px; }
         .sl .sl-def { max-height: 45vh; overflow: auto; }
         .sl rt { font-size: .48em; }
-        .sl [data-pinyin="all"] .sl-story .sl-row { line-height: 2.55; }
+        .sl[data-pinyin="all"] .sl-story .sl-row { line-height: 2.55; }
     }
 
     @media screen and (max-width: 415px) {
-        .sl .sl-actions { flex: 1; justify-content: flex-end; }
-        .sl .sl-actions a { display: none; }
         .sl .sl-tools { font-size: 0; }
         .sl .sl-controls .sl-h2 { max-width: 63%; }
     }
@@ -201,7 +204,7 @@
     /* ───────────── print sheets ─────────────
        Two US Letter sheets per chapter. The sheet rules are not inside
        @media print, so the page can measure a sheet before printing. */
-    .sl .sl-print.is-measuring { display: block; position: absolute; left: -200in; top: 0; visibility: hidden; }
+    .sl.sl-print.is-measuring { display: block; position: absolute; left: -200in; top: 0; visibility: hidden; }
 
     .sl .sl-sheet {
         width: 8.5in; height: 11in; padding: .46in .58in; overflow: hidden;
@@ -238,8 +241,10 @@
     @page { size: letter; margin: 0; }
 
     @media print {
-        body.sl { background: #fff; }
-        .sl .sl-frame, .sl .sl-def { display: none !important; }
-        .sl .sl-print, .sl .sl-print.is-measuring { display: block; position: static; visibility: visible; }
+        /* The app's own chrome, the same way its other reading pages hide it. */
+        nav, header, #loading-modal, .no-print { display: none !important; }
+        body, body > div { background: #fff !important; }
+        .sl.sl-page { display: none !important; }
+        .sl.sl-print, .sl.sl-print.is-measuring { display: block; position: static; visibility: visible; }
     }
 </style>

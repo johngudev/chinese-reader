@@ -36,7 +36,9 @@ document.addEventListener('alpine:init', () => {
             this.showTranslation = false;
             this.def = null;
             this.announcement = 'Chapter ' + (index + 1) + ' of ' + this.count;
-            window.scrollTo(0, 0);
+
+            // Back to the top of the book, not the top of the app page.
+            if (this.$root.getBoundingClientRect().top < 0) this.$root.scrollIntoView({ block: 'start' });
         },
 
         next() {
