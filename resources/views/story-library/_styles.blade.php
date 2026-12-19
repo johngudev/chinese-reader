@@ -165,11 +165,11 @@
         .sl .sl-vrow .sl-sample { display: block; font-size: 16px; margin-top: 8px; }
         .sl .sl-vrow small { display: block; margin: 2px 0; font-size: 12px; }
         .sl .sl-hint { display: none; }
-        .sl .sl-story { font-size: clamp(19px, 4.6vw, 24px); gap: 1px; }
+        .sl .sl-story { font-size: 30px; gap: 1px; }
         .sl .sl-row { display: block; line-height: 2.12; min-height: 1.8em; }
         .sl .sl-row .sl-pun { display: inline; }
         .sl[data-pinyin="all"] .sl-story .sl-row { line-height: 2.45; }
-        .sl .sl-h2 { font-size: 24px; }
+        .sl .sl-h2 { font-size: 30px; }
         .sl .sl-tools { font-size: 12px; }
         .sl .sl-tools select { max-width: 109px; }
         .sl .sl-end button { padding: 9px 11px; }
@@ -188,7 +188,6 @@
         .sl .sl-tools { gap: 4px; }
         .sl .sl-tools select { max-width: 108px; padding: 7px 5px; }
         .sl .sl-h1 { font-size: 27px; }
-        .sl .sl-h2 { font-size: 21px; }
         .sl .sl-end { flex-wrap: wrap; }
         .sl .sl-end button { font-size: 13px; padding: 10px; }
         .sl .sl-def { max-height: 45vh; overflow: auto; }
