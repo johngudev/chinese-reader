@@ -7,8 +7,8 @@ return [
     | Storybook Library
     |--------------------------------------------------------------------------
     |
-    | A shared shelf of finished, illustrated stories. Every signed-in reader
-    | opens the same story files.
+    | A shared shelf of finished, illustrated stories. Public: every visitor,
+    | signed in or not, opens the same story files.
     |
     | The folder below IS the library. There is nothing to publish:
     |
@@ -25,7 +25,7 @@ return [
     'enabled' => (bool) env('STORY_LIBRARY_ENABLED', true),
 
     // The folder that holds one sub-folder per story. Outside the public
-    // web root; pictures are served through a signed-in route.
+    // web root; pictures are served through the library's own route.
     'path' => env('STORY_LIBRARY_PATH', base_path('content/stories')),
 
     // Cards per shelf page.

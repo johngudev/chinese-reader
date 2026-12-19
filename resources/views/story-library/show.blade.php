@@ -1,6 +1,8 @@
 {{--
     The reader: one book, one chapter on screen at a time.
 
+    Public, and open to search engines.
+
     Sits inside the app's own layout, under its nav bar. There is no page
     header bar here (the shelf has one): on a phone that space is better
     spent on the story.
@@ -22,7 +24,9 @@
 
 <x-public-layout :title="$book['english_title']">
 <x-slot name="meta">
-    <meta name="robots" content="noindex">
+    <meta name="description" content="{{ $book['teaser'] }}">
+    {{-- One address per story, whatever shelf filters came along in the link. --}}
+    <link rel="canonical" href="{{ route('story-library.show', ['slug' => $book['slug']]) }}">
     @include('story-library._styles')
 </x-slot>
 

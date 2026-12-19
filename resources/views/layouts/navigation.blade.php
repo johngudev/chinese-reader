@@ -29,7 +29,7 @@
                     </x-nav-link>
                     @if (config('story-library.enabled'))
                         <x-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
-                            {{ __('Storybook Library') }}
+                            {{ __('Stories') }}
                         </x-nav-link>
                     @endif
                     @if (auth()->user()->isBilled())
@@ -116,7 +116,7 @@
             </x-responsive-nav-link>
             @if (config('story-library.enabled'))
                 <x-responsive-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
-                    {{ __('Storybook Library') }}
+                    {{ __('Stories') }}
                 </x-responsive-nav-link>
             @endif
             @if (auth()->user()->isBilled())

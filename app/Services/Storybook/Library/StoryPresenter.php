@@ -76,6 +76,7 @@ final class StoryPresenter
             'slug'          => $slug,
             'english_title' => $story['english_title'],
             'titleUnits'    => TokenLayout::units($story['title']),
+            'teaser'        => $story['teaser'],
             'chapters'      => $chapters,
         ];
     }

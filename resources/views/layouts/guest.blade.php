@@ -36,6 +36,14 @@
             <div class="w-full sm:max-w-md mt-6 px-6 py-4 bg-white shadow-md overflow-hidden sm:rounded-lg">
                 {{ $slot }}
             </div>
+
+            {{-- The public pages a visitor can read without an account. --}}
+            @if (config('story-library.enabled'))
+                <div class="mt-6 flex items-center gap-4 text-sm text-gray-500">
+                    <a href="{{ url('/') }}" class="hover:text-gray-900">Home</a>
+                    <a href="{{ route('story-library.index') }}" class="hover:text-gray-900">Stories</a>
+                </div>
+            @endif
         </div>
     </body>
 </html>

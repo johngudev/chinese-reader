@@ -43,26 +43,34 @@
             @include('layouts.navigation')
             @include('layouts.loading-modal')
         @else
-            {{-- Guests get a simple bar: Home · Log in · Sign up. --}}
+            {{-- Guests get a simple bar: Home · Stories · Log in · Sign up.
+                 On a phone there is no room for all of it, so the site name
+                 and "Home" are left out there (the seal still leads home). --}}
             <nav class="border-b border-gray-100 bg-white">
                 <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                     <div class="flex h-16 items-center justify-between">
                         <a href="{{ url('/') }}" class="flex items-center gap-2">
                             <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
-                            <span class="font-serifsc text-lg text-gray-800">Let's Read Chinese</span>
+                            <span class="hidden font-serifsc text-lg text-gray-800 sm:flex">Let's Read Chinese</span>
                         </a>
 
                         <div class="flex items-center gap-2 sm:gap-3">
                             <a href="{{ url('/') }}"
-                               class="rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
+                               class="hidden rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900 sm:flex">
                                 Home
                             </a>
+                            @if (config('story-library.enabled'))
+                                <a href="{{ route('story-library.index') }}"
+                                   class="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
+                                    Stories
+                                </a>
+                            @endif
                             <a href="{{ route('login') }}"
-                               class="rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
+                               class="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
                                 Log in
                             </a>
                             <a href="{{ route('register') }}"
-                               class="inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-500">
+                               class="inline-flex items-center whitespace-nowrap rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-500">
                                 Sign up
                             </a>
                         </div>

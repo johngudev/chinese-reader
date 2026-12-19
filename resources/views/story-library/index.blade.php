@@ -8,13 +8,20 @@
     $filters  ['q' => string, 'length' => int|null]
     $pager    ['page', 'pages', 'previous', 'next']
 
-    Sits inside the app's own layout: its nav bar on top and its page
-    header ("中文 · English", like every other page). Cards are plain
+    Public, and open to search engines. Sits inside the app's own layout:
+    its nav bar on top (guests get the Home / Stories / Log in bar) and its
+    page header ("中文 · English", like every other page). Cards are plain
     links: no word lookups inside them.
 --}}
 <x-public-layout title="Storybook">
     <x-slot name="meta">
-        <meta name="robots" content="noindex">
+        <meta name="description" content="Short illustrated stories in Chinese for learners, with pinyin, word meanings and English translation. Free to read.">
+        @if ($filters['q'] !== '' || $filters['length'] !== null)
+            {{-- A search or filter result is a view of the shelf, not a page of its own. --}}
+            <meta name="robots" content="noindex, follow">
+        @else
+            <link rel="canonical" href="{{ route('story-library.index', $pager['page'] > 1 ? ['page' => $pager['page']] : []) }}">
+        @endif
         @include('story-library._styles')
     </x-slot>
 

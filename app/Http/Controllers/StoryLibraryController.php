@@ -14,8 +14,9 @@ use Symfony\Component\HttpFoundation\BinaryFileResponse;
 /**
  * Storybook Library: a shared shelf of finished, illustrated stories.
  *
- * Open to every signed-in reader. Each request reads the story folder as
- * it is right now (see StoryLibrary); nothing is stored per story.
+ * Public: anyone can browse and read, signed in or not. Each request
+ * reads the story folder as it is right now (see StoryLibrary); nothing
+ * is stored per story.
  */
 class StoryLibraryController extends Controller
 {
