@@ -16,7 +16,8 @@ use Illuminate\Support\Facades\Route;
 |   subscription.php  — Stripe webhook, billing, premium, checkout
 |   app.php           — dashboard, profile, story, characters, saved words,
 |                       newspaper articles
-|   storybook.php     — temporary multi-chapter story (admin-only)
+|   story-library.php — Storybook Library: shared illustrated stories read
+|                       from files (every signed-in reader)
 |
 */
 
@@ -60,4 +61,4 @@ Route::view('/privacy', 'privacy')->name('privacy');
 require __DIR__.'/auth.php';
 require __DIR__.'/subscription.php';
 require __DIR__.'/app.php';
-require __DIR__.'/storybook.php';
+require __DIR__.'/story-library.php';

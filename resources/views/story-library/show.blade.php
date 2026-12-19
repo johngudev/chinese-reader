@@ -1,0 +1,106 @@
+{{--
+    The reader: one book, one chapter on screen at a time.
+
+    $book      from StoryPresenter::book()
+    $shelfUrl  the shelf, with the filters the reader came from
+    $modes     pinyin choices for the selector, value => label
+    $mode      the choice the page opens with
+
+    Every chapter is already in the page, so the chapter buttons,
+    Back / Next and the arrow keys never ask the server for anything.
+    Alpine only keeps the small state (chapter, pinyin, translation,
+    selected word); all story text is written out here by Blade, escaped.
+--}}
+@extends('story-library.layout')
+
+@section('title', $book['english_title'])
+
+@section('content')
+@php
+    $chapters = $book['chapters'];
+    $count    = count($chapters);
+@endphp
+
+<div class="sl-frame"
+     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode]) }})"
+     data-pinyin="{{ $mode }}" :data-pinyin="mode"
+     @keydown.window="onKey($event)" @click.window="onClick($event)">
+
+    <header class="sl-header">
+        @include('story-library._brand', ['href' => $shelfUrl])
+        <div class="sl-actions">
+            <a href="{{ $shelfUrl }}">All stories</a>
+            <button type="button" @click="print()">Print / Save PDF</button>
+        </div>
+    </header>
+
+    <div class="sl-navhead">
+        <h1 class="sl-h1">{{ $book['english_title'] }}<span class="sl-h1-zh sl-cn" lang="zh-Hans">@include('story-library._tokens', ['units' => $book['titleUnits'], 'live' => true])</span></h1>
+
+        <nav class="sl-chapters" aria-label="Chapters">
+            <span class="sl-k" aria-hidden="true">Chapter</span>
+            @foreach ($chapters as $i => $chapter)
+                <button type="button" @click="go({{ $i }})"
+                        :aria-current="chapter === {{ $i }} ? 'step' : false" @if ($i === 0) aria-current="step" @endif
+                        aria-label="Chapter {{ $chapter['number'] }}: {{ $chapter['english_title'] }}"
+                        title="{{ $chapter['english_title'] }}">{{ $chapter['number'] }}</button>
+            @endforeach
+        </nav>
+    </div>
+
+    <main class="sl-spread">
+        <aside>
+            @foreach ($chapters as $i => $chapter)
+                <div x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>
+                    @include('story-library._art', ['picture' => $chapter['picture'], 'eager' => true])
+                    @include('story-library._notes', ['notes' => $chapter['notes'], 'live' => true])
+                </div>
+            @endforeach
+            <p class="sl-hint">Tap any word for its meaning.</p>
+        </aside>
+
+        <article>
+            <div class="sl-controls">
+                @foreach ($chapters as $i => $chapter)
+                    <h2 class="sl-h2 sl-cn" lang="zh-Hans" x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>@include('story-library._tokens', ['units' => $chapter['titleUnits'], 'live' => true])</h2>
+                @endforeach
+
+                <label class="sl-tools">Pinyin
+                    <select x-model="mode" aria-label="Pinyin">
+                        @foreach ($modes as $value => $label)
+                            <option value="{{ $value }}" @selected($value === $mode)>{{ $label }}</option>
+                        @endforeach
+                    </select>
+                </label>
+            </div>
+
+            @foreach ($chapters as $i => $chapter)
+                <div class="sl-story sl-cn" lang="zh-Hans" x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>
+                    @foreach ($chapter['lines'] as $line)
+                        <div class="sl-row">@include('story-library._tokens', ['units' => $line, 'live' => true])</div>
+                    @endforeach
+                </div>
+            @endforeach
+
+            <div class="sl-end">
+                <button type="button" @click="go(chapter - 1)" :disabled="chapter === 0" disabled>← Back</button>
+                <button type="button" @click="toggleTranslation()" :aria-expanded="showTranslation" aria-expanded="false" aria-controls="sl-translation">Translation</button>
+                <button type="button" class="sl-primary" @click="next()" x-text="chapter === count - 1 ? 'Restart ↺' : 'Next →'">{{ $count === 1 ? 'Restart ↺' : 'Next →' }}</button>
+            </div>
+
+            <div id="sl-translation">
+                @foreach ($chapters as $i => $chapter)
+                    <div class="sl-trans" lang="en" x-show="showTranslation && chapter === {{ $i }}" style="display: none">{{ $chapter['translation'] }}</div>
+                @endforeach
+            </div>
+        </article>
+    </main>
+
+    @include('story-library._definition')
+
+    <p class="sl-sr" aria-live="polite" x-text="announcement"></p>
+</div>
+
+@include('story-library._print', ['book' => $book])
+@include('story-library._script')
+@endsection

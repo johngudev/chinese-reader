@@ -27,9 +27,9 @@
                     <x-nav-link :href="route('saved-words')" :active="request()->routeIs('saved-words')">
                         {{ __('Saved Words') }}
                     </x-nav-link>
-                    @if (config('storybook.enabled') && auth()->user()->isAdmin())
-                        <x-nav-link :href="route('storybook')" :active="request()->routeIs('storybook')">
-                            {{ __('Storybook') }}
+                    @if (config('story-library.enabled'))
+                        <x-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
+                            {{ __('Storybook Library') }}
                         </x-nav-link>
                     @endif
                     @if (auth()->user()->isBilled())
@@ -114,9 +114,9 @@
             <x-responsive-nav-link :href="route('saved-words')" :active="request()->routeIs('saved-words')">
                 {{ __('Saved Words') }}
             </x-responsive-nav-link>
-            @if (config('storybook.enabled') && auth()->user()->isAdmin())
-                <x-responsive-nav-link :href="route('storybook')" :active="request()->routeIs('storybook')">
-                    {{ __('Storybook') }}
+            @if (config('story-library.enabled'))
+                <x-responsive-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
+                    {{ __('Storybook Library') }}
                 </x-responsive-nav-link>
             @endif
             @if (auth()->user()->isBilled())
