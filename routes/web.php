@@ -17,12 +17,14 @@ use Illuminate\Support\Facades\Route;
 |   app.php           — dashboard, profile, story, characters, saved words,
 |                       newspaper articles
 |   story-library.php — Storybook Library: shared illustrated stories read
-|                       from files (every signed-in reader)
+|                       from files (public)
 |
 */
 
-Route::get('/', function () {
-    return view('welcome', ['story' => session('story'), 'chinese' => session('chinese'), 'english' => session('english'), 'definitions' => session('definitions'), 'apiDuration' => session('apiDuration')]);
+// The home page. The previous one is kept as welcome-old: to put it back,
+// change 'welcome' to 'welcome-old' on the next lines.
+Route::get('/', function (\App\Services\Storybook\Library\StoryShowcase $showcase) {
+    return view('welcome', ['story' => session('story'), 'chinese' => session('chinese'), 'english' => session('english'), 'definitions' => session('definitions'), 'apiDuration' => session('apiDuration'), 'showcase' => $showcase->forHome()]);
 });
 
 Route::post('/', function () {

@@ -31,4 +31,8 @@ return [
     // Cards per shelf page.
     'per_page' => 24,
 
+    // The story shown at the top of the home page, by folder name. Empty,
+    // or a story that is no longer in the folder = the newest story.
+    'featured' => env('STORY_LIBRARY_FEATURED', '2026-12-19-a-picture-for-mom'),
+
 ];
