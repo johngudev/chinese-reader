@@ -1,0 +1,760 @@
+{
+  "english_title": "The US Attacks Venezuela and Captures Maduro",
+  "title": [
+    {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "United States"
+    },
+    {
+      "kind": "word",
+      "text": "袭击",
+      "py": [
+        "xí",
+        "jī"
+      ],
+      "gloss": "attack"
+    },
+    {
+      "kind": "word",
+      "text": "委内瑞拉",
+      "py": [
+        "wěi",
+        "nèi",
+        "ruì",
+        "lā"
+      ],
+      "gloss": "Venezuela"
+    },
+    {
+      "kind": "punct",
+      "text": "，",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "抓走",
+      "py": [
+        "zhuā",
+        "zǒu"
+      ],
+      "gloss": "capture and take away"
+    },
+    {
+      "kind": "word",
+      "text": "总统",
+      "py": [
+        "zǒng",
+        "tǒng"
+      ],
+      "gloss": "president"
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Maduro",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "date": "2026-01-03",
+  "teaser": "US forces captured Venezuela’s president and his wife in a nighttime attack and flew them to New York.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "United States"
+        },
+        {
+          "kind": "word",
+          "text": "袭击",
+          "py": [
+            "xí",
+            "jī"
+          ],
+          "gloss": "attack"
+        },
+        {
+          "kind": "word",
+          "text": "委内瑞拉",
+          "py": [
+            "wěi",
+            "nèi",
+            "ruì",
+            "lā"
+          ],
+          "gloss": "Venezuela"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "抓走",
+          "py": [
+            "zhuā",
+            "zǒu"
+          ],
+          "gloss": "capture and take away"
+        },
+        {
+          "kind": "word",
+          "text": "总统",
+          "py": [
+            "zǒng",
+            "tǒng"
+          ],
+          "gloss": "president"
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Maduro",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "The US Attacks Venezuela and Captures Maduro",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "美军",
+            "py": [
+              "měi",
+              "jūn"
+            ],
+            "gloss": "US forces"
+          },
+          {
+            "kind": "word",
+            "text": "袭击",
+            "py": [
+              "xí",
+              "jī"
+            ],
+            "gloss": "attack"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "委内瑞拉",
+            "py": [
+              "wěi",
+              "nèi",
+              "ruì",
+              "lā"
+            ],
+            "gloss": "Venezuela"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "抓走",
+            "py": [
+              "zhuā",
+              "zǒu"
+            ],
+            "gloss": "capture and take away"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "总统",
+            "py": [
+              "zǒng",
+              "tǒng"
+            ],
+            "gloss": "president"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Maduro",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "sky"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "没",
+            "py": [
+              "méi"
+            ],
+            "gloss": "not yet"
+          },
+          {
+            "kind": "word",
+            "text": "亮",
+            "py": [
+              "liàng"
+            ],
+            "gloss": "get light"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "首都",
+            "py": [
+              "shǒu",
+              "dū"
+            ],
+            "gloss": "capital city"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "居民",
+            "py": [
+              "jū",
+              "mín"
+            ],
+            "gloss": "residents"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "already, as early as that"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "marks the passive voice"
+          },
+          {
+            "kind": "word",
+            "text": "爆炸声",
+            "py": [
+              "bào",
+              "zhà",
+              "shēng"
+            ],
+            "gloss": "sound of explosions"
+          },
+          {
+            "kind": "word",
+            "text": "惊醒",
+            "py": [
+              "jīng",
+              "xǐng"
+            ],
+            "gloss": "wake with a start"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "飞机",
+            "py": [
+              "fēi",
+              "jī"
+            ],
+            "gloss": "aircraft"
+          },
+          {
+            "kind": "word",
+            "text": "从",
+            "py": [
+              "cóng"
+            ],
+            "gloss": "from"
+          },
+          {
+            "kind": "word",
+            "text": "城市",
+            "py": [
+              "chéng",
+              "shì"
+            ],
+            "gloss": "city"
+          },
+          {
+            "kind": "word",
+            "text": "上空",
+            "py": [
+              "shàng",
+              "kōng"
+            ],
+            "gloss": "sky above"
+          },
+          {
+            "kind": "word",
+            "text": "低低",
+            "py": [
+              "dī",
+              "dī"
+            ],
+            "gloss": "low"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a verb"
+          },
+          {
+            "kind": "word",
+            "text": "飞过",
+            "py": [
+              "fēi",
+              "guò"
+            ],
+            "gloss": "fly past"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "美军",
+            "py": [
+              "měi",
+              "jūn"
+            ],
+            "gloss": "US forces"
+          },
+          {
+            "kind": "word",
+            "text": "先",
+            "py": [
+              "xiān"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "marks the object being moved"
+          },
+          {
+            "kind": "word",
+            "text": "两人",
+            "py": [
+              "liǎng",
+              "rén"
+            ],
+            "gloss": "the two of them"
+          },
+          {
+            "kind": "word",
+            "text": "带",
+            "py": [
+              "dài"
+            ],
+            "gloss": "take"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "艘",
+            "py": [
+              "sōu"
+            ],
+            "gloss": "measure word for ships"
+          },
+          {
+            "kind": "word",
+            "text": "军舰",
+            "py": [
+              "jūn",
+              "jiàn"
+            ],
+            "gloss": "warship"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "aboard, on"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "后来",
+            "py": [
+              "hòu",
+              "lái"
+            ],
+            "gloss": "later"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
+              "yòng"
+            ],
+            "gloss": "use"
+          },
+          {
+            "kind": "word",
+            "text": "飞机",
+            "py": [
+              "fēi",
+              "jī"
+            ],
+            "gloss": "aircraft"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "marks the object being moved"
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they"
+          },
+          {
+            "kind": "word",
+            "text": "送",
+            "py": [
+              "sòng"
+            ],
+            "gloss": "send"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "纽约",
+            "py": [
+              "niǔ",
+              "yuē"
+            ],
+            "gloss": "New York"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "US forces attacked Venezuela\nand captured President Maduro and his wife.\nBefore dawn,\nthe sound of explosions woke people in the capital.\nAircraft flew low over the city.\nUS forces first took the couple aboard a warship\nand later flew them to New York.",
+      "focus": [
+        {
+          "term": "袭击",
+          "pinyin": [
+            "xí",
+            "jī"
+          ],
+          "meaning": "to attack",
+          "example": [
+            {
+              "kind": "word",
+              "text": "敌人",
+              "py": [
+                "dí",
+                "rén"
+              ],
+              "gloss": "enemy"
+            },
+            {
+              "kind": "word",
+              "text": "袭击",
+              "py": [
+                "xí",
+                "jī"
+              ],
+              "gloss": "attack"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "村子",
+              "py": [
+                "cūn",
+                "zi"
+              ],
+              "gloss": "village"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "总统",
+          "pinyin": [
+            "zǒng",
+            "tǒng"
+          ],
+          "meaning": "president",
+          "example": [
+            {
+              "kind": "word",
+              "text": "总统",
+              "py": [
+                "zǒng",
+                "tǒng"
+              ],
+              "gloss": "president"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "py": [
+                "míng",
+                "tiān"
+              ],
+              "gloss": "tomorrow"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "intend to"
+            },
+            {
+              "kind": "word",
+              "text": "讲话",
+              "py": [
+                "jiǎng",
+                "huà"
+              ],
+              "gloss": "speak"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
