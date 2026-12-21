@@ -1,0 +1,918 @@
+{
+  "english_title": "Iran Cracks Down on Protests",
+  "title": [
+    {
+      "kind": "name",
+      "text": "Iran",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "很",
+      "py": [
+        "hěn"
+      ],
+      "gloss": "very, used with 多 to mean many"
+    },
+    {
+      "kind": "word",
+      "text": "多",
+      "py": [
+        "duō"
+      ],
+      "gloss": "many"
+    },
+    {
+      "kind": "word",
+      "text": "人",
+      "py": [
+        "rén"
+      ],
+      "gloss": "people"
+    },
+    {
+      "kind": "word",
+      "text": "抗议",
+      "py": [
+        "kàng",
+        "yì"
+      ],
+      "gloss": "protest"
+    },
+    {
+      "kind": "punct",
+      "text": "，",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "几",
+      "py": [
+        "jǐ"
+      ],
+      "gloss": "several"
+    },
+    {
+      "kind": "word",
+      "text": "千",
+      "py": [
+        "qiān"
+      ],
+      "gloss": "thousand"
+    },
+    {
+      "kind": "word",
+      "text": "人",
+      "py": [
+        "rén"
+      ],
+      "gloss": "people"
+    },
+    {
+      "kind": "word",
+      "text": "被",
+      "py": [
+        "bèi"
+      ],
+      "gloss": "marks the passive voice"
+    },
+    {
+      "kind": "word",
+      "text": "抓走",
+      "py": [
+        "zhuā",
+        "zǒu"
+      ],
+      "gloss": "capture and take away"
+    }
+  ],
+  "date": "2026-01-14",
+  "teaser": "Protests that began in Tehran spread across Iran as the cost of food climbed.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "name",
+          "text": "Iran",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "py": [
+            "hěn"
+          ],
+          "gloss": "very, used with 多 to mean many"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "py": [
+            "duō"
+          ],
+          "gloss": "many"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "py": [
+            "rén"
+          ],
+          "gloss": "people"
+        },
+        {
+          "kind": "word",
+          "text": "抗议",
+          "py": [
+            "kàng",
+            "yì"
+          ],
+          "gloss": "protest"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "py": [
+            "jǐ"
+          ],
+          "gloss": "several"
+        },
+        {
+          "kind": "word",
+          "text": "千",
+          "py": [
+            "qiān"
+          ],
+          "gloss": "thousand"
+        },
+        {
+          "kind": "word",
+          "text": "人",
+          "py": [
+            "rén"
+          ],
+          "gloss": "people"
+        },
+        {
+          "kind": "word",
+          "text": "被",
+          "py": [
+            "bèi"
+          ],
+          "gloss": "marks the passive voice"
+        },
+        {
+          "kind": "word",
+          "text": "抓走",
+          "py": [
+            "zhuā",
+            "zǒu"
+          ],
+          "gloss": "capture and take away"
+        }
+      ],
+      "english_title": "Iran Cracks Down on Protests",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "name",
+            "text": "Iran",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very, used with 多 to mean many"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "街",
+            "py": [
+              "jiē"
+            ],
+            "gloss": "street"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "抗议",
+            "py": [
+              "kàng",
+              "yì"
+            ],
+            "gloss": "protest"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they"
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "抗议",
+            "py": [
+              "kàng",
+              "yì"
+            ],
+            "gloss": "protest"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "东西",
+            "py": [
+              "dōng",
+              "xi"
+            ],
+            "gloss": "goods, things"
+          },
+          {
+            "kind": "word",
+            "text": "越",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "increasingly"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "links the two parts of 越来越, more and more"
+          },
+          {
+            "kind": "word",
+            "text": "越",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "more and more"
+          },
+          {
+            "kind": "word",
+            "text": "贵",
+            "py": [
+              "guì"
+            ],
+            "gloss": "expensive"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "生活",
+            "py": [
+              "shēng",
+              "huó"
+            ],
+            "gloss": "daily life"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "越",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "increasingly"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "links the two parts of 越来越, more and more"
+          },
+          {
+            "kind": "word",
+            "text": "越",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "more and more"
+          },
+          {
+            "kind": "word",
+            "text": "难",
+            "py": [
+              "nán"
+            ],
+            "gloss": "hard"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "signals a new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "begin"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, when"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Tehran",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "出来",
+            "py": [
+              "chū",
+              "lái"
+            ],
+            "gloss": "come out"
+          },
+          {
+            "kind": "word",
+            "text": "抗议",
+            "py": [
+              "kàng",
+              "yì"
+            ],
+            "gloss": "protest"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "后来",
+            "py": [
+              "hòu",
+              "lái"
+            ],
+            "gloss": "later"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "别的",
+            "py": [
+              "bié",
+              "de"
+            ],
+            "gloss": "other"
+          },
+          {
+            "kind": "word",
+            "text": "城市",
+            "py": [
+              "chéng",
+              "shì"
+            ],
+            "gloss": "city"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "街",
+            "py": [
+              "jiē"
+            ],
+            "gloss": "street"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "several"
+          },
+          {
+            "kind": "word",
+            "text": "千",
+            "py": [
+              "qiān"
+            ],
+            "gloss": "thousand"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "marks the passive voice"
+          },
+          {
+            "kind": "word",
+            "text": "抓走",
+            "py": [
+              "zhuā",
+              "zǒu"
+            ],
+            "gloss": "capture and take away"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very, used with 多 to mean many"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "word",
+            "text": "上网",
+            "py": [
+              "shàng",
+              "wǎng"
+            ],
+            "gloss": "go online"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "signals a new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "In Iran, many people took to the streets in protest.\nWhy were they protesting?\nFood kept getting more expensive,\nand daily life was getting harder.\nThe protests began in Tehran.\nThen people took to the streets in other cities too.\nThousands of people were arrested.\nMany people also lost internet access.",
+      "focus": [
+        {
+          "term": "抗议",
+          "pinyin": [
+            "kàng",
+            "yì"
+          ],
+          "meaning": "to protest",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他们",
+              "py": [
+                "tā",
+                "men"
+              ],
+              "gloss": "they"
+            },
+            {
+              "kind": "word",
+              "text": "为什么",
+              "py": [
+                "wèi",
+                "shén",
+                "me"
+              ],
+              "gloss": "why"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "want to"
+            },
+            {
+              "kind": "word",
+              "text": "抗议",
+              "py": [
+                "kàng",
+                "yì"
+              ],
+              "gloss": "protest"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "抓走",
+          "pinyin": [
+            "zhuā",
+            "zǒu"
+          ],
+          "meaning": "to arrest and take away",
+          "example": [
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "把",
+              "py": [
+                "bǎ"
+              ],
+              "gloss": "marks the object being moved"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "抓走",
+              "py": [
+                "zhuā",
+                "zǒu"
+              ],
+              "gloss": "capture and take away"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
