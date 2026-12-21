@@ -23,6 +23,24 @@
     <!-- Scripts -->
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
+    {{-- The signed-out bar on phones and small tablets: its links sit
+         closer together (and, on narrow phones, a size smaller) so all of
+         them fit beside the logo, down to 320px. Nothing changes from
+         720px up. --}}
+    <style>
+        @media (max-width: 719px) {
+            .guest-bar-links { gap: .25rem; }
+            .guest-bar-links a { padding-left: .5rem; padding-right: .5rem; }
+        }
+        @media (max-width: 379px) {
+            .guest-bar-links { gap: .125rem; }
+            .guest-bar-links a { padding-left: .375rem; padding-right: .375rem; font-size: 13px; }
+        }
+        @media (max-width: 339px) {
+            .guest-bar-links a { padding-left: .25rem; padding-right: .25rem; }
+        }
+    </style>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CLDQDHQB7N"></script>
     <script>
@@ -43,7 +61,7 @@
             @include('layouts.navigation')
             @include('layouts.loading-modal')
         @else
-            {{-- Guests get a simple bar: Home · Stories · Log in · Sign up.
+            {{-- Guests get a simple bar: Home · Stories · News Articles · Log in · Sign up.
                  On a phone there is no room for all of it, so the site name
                  and "Home" are left out there (the seal still leads home). --}}
             <nav class="border-b border-gray-100 bg-white">
@@ -54,7 +72,7 @@
                             <span class="hidden font-serifsc text-lg text-gray-800 sm:flex">Let's Read Chinese</span>
                         </a>
 
-                        <div class="flex items-center gap-2 sm:gap-3">
+                        <div class="guest-bar-links flex items-center gap-2 sm:gap-3">
                             <a href="{{ url('/') }}"
                                class="hidden rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900 sm:flex">
                                 Home
@@ -63,6 +81,12 @@
                                 <a href="{{ route('story-library.index') }}"
                                    class="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
                                     Stories
+                                </a>
+                            @endif
+                            @if (config('news-articles.enabled'))
+                                <a href="{{ route('news-articles.index') }}"
+                                   class="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition hover:text-gray-900">
+                                    News Articles
                                 </a>
                             @endif
                             <a href="{{ route('login') }}"

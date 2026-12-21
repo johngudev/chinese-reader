@@ -121,6 +121,15 @@
         .sp-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500; }
         .sp-nav-link { padding: 12px 0; color: var(--ink); text-decoration: none; }
         .sp-nav-link:hover { color: var(--seal-deep); }
+        /* Phones: the links sit closer so they and the button stay on one row. */
+        @media (max-width: 479px) {
+            .sp-nav { gap: 8px 14px; font-size: 14px; }
+            .sp-nav .sp-btn-small { padding: 0 14px; }
+        }
+        @media (max-width: 379px) {
+            .sp-nav { gap: 8px 10px; font-size: 13px; }
+            .sp-nav .sp-btn-small { padding: 0 12px; }
+        }
 
         /* Hero */
         .sp-hero { position: relative; overflow: hidden; }
@@ -262,6 +271,9 @@
             <nav class="sp-nav" aria-label="Main">
                 @if (config('story-library.enabled'))
                     <a href="{{ route('story-library.index') }}" class="sp-nav-link">Stories</a>
+                @endif
+                @if (config('news-articles.enabled'))
+                    <a href="{{ route('news-articles.index') }}" class="sp-nav-link">News Articles</a>
                 @endif
                 @auth
                     <a href="{{ url('/dashboard') }}" class="sp-btn sp-btn-ink sp-btn-small">Dashboard</a>
@@ -508,7 +520,9 @@
                     @if (config('story-library.enabled'))
                         <a href="{{ route('story-library.index') }}">Stories</a>
                     @endif
-                    <a href="{{ route('articles.index') }}">Articles</a>
+                    @if (config('news-articles.enabled'))
+                        <a href="{{ route('news-articles.index') }}">News</a>
+                    @endif
                     <a href="{{ route('privacy') }}">Privacy</a>
                 </nav>
             </div>

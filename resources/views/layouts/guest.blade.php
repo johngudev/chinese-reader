@@ -38,10 +38,15 @@
             </div>
 
             {{-- The public pages a visitor can read without an account. --}}
-            @if (config('story-library.enabled'))
+            @if (config('story-library.enabled') || config('news-articles.enabled'))
                 <div class="mt-6 flex items-center gap-4 text-sm text-gray-500">
                     <a href="{{ url('/') }}" class="hover:text-gray-900">Home</a>
-                    <a href="{{ route('story-library.index') }}" class="hover:text-gray-900">Stories</a>
+                    @if (config('story-library.enabled'))
+                        <a href="{{ route('story-library.index') }}" class="hover:text-gray-900">Stories</a>
+                    @endif
+                    @if (config('news-articles.enabled'))
+                        <a href="{{ route('news-articles.index') }}" class="hover:text-gray-900">News</a>
+                    @endif
                 </div>
             @endif
         </div>

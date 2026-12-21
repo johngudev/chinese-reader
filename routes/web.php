@@ -18,6 +18,9 @@ use Illuminate\Support\Facades\Route;
 |                       newspaper articles
 |   story-library.php — Storybook Library: shared illustrated stories read
 |                       from files (public)
+|   news-articles.php — News: short illustrated news articles read from
+|                       files (public); its own feature, apart from the
+|                       Storybook Library and from the database articles
 |
 */
 
@@ -64,3 +67,4 @@ require __DIR__.'/auth.php';
 require __DIR__.'/subscription.php';
 require __DIR__.'/app.php';
 require __DIR__.'/story-library.php';
+require __DIR__.'/news-articles.php';

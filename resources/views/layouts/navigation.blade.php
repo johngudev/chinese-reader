@@ -1,3 +1,13 @@
+{{-- From the menu breakpoint (640px) up to 1152px the links sit closer
+     together, so that every label stays on one line from about 990px up
+     (tablets held sideways, small laptops). Wider screens keep the usual
+     spacing. --}}
+<style>
+    @media (min-width: 640px) and (max-width: 1151px) {
+        .app-nav-links > :not([hidden]) ~ :not([hidden]) { margin-left: .75rem; }
+    }
+</style>
+
 <nav x-data="{ open: false }" class="bg-white border-b border-gray-100">
     <!-- Primary Navigation Menu -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -11,7 +21,7 @@
                 </div>
 
                 <!-- Navigation Links -->
-                <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
+                <div class="app-nav-links hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
                     <x-nav-link :href="route('dash')" :active="request()->routeIs('dash')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
@@ -30,6 +40,11 @@
                     @if (config('story-library.enabled'))
                         <x-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
                             {{ __('Stories') }}
+                        </x-nav-link>
+                    @endif
+                    @if (config('news-articles.enabled'))
+                        <x-nav-link :href="route('news-articles.index')" :active="request()->routeIs('news-articles.*')">
+                            {{ __('News Articles') }}
                         </x-nav-link>
                     @endif
                     @if (auth()->user()->isBilled())
@@ -117,6 +132,11 @@
             @if (config('story-library.enabled'))
                 <x-responsive-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
                     {{ __('Stories') }}
+                </x-responsive-nav-link>
+            @endif
+            @if (config('news-articles.enabled'))
+                <x-responsive-nav-link :href="route('news-articles.index')" :active="request()->routeIs('news-articles.*')">
+                    {{ __('News Articles') }}
                 </x-responsive-nav-link>
             @endif
             @if (auth()->user()->isBilled())
