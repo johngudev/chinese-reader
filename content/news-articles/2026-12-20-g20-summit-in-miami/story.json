@@ -683,16 +683,13 @@
             "gloss": ""
           },
           {
-            "kind": "name",
-            "text": "US",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
           },
           {
             "kind": "word",
@@ -703,22 +700,13 @@
             "gloss": "and"
           },
           {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "name",
-            "text": "China",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "zhōng",
+              "guó"
+            ],
+            "gloss": "China"
           },
           {
             "kind": "word",

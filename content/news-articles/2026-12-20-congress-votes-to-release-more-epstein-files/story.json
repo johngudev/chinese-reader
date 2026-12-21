@@ -2,8 +2,23 @@
   "english_title": "Congress Votes to Release More Epstein Files",
   "title": [
     {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "United States"
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
       "kind": "name",
-      "text": "US Congress",
+      "text": "Congress",
       "py": [],
       "gloss": ""
     },
@@ -122,8 +137,23 @@
     {
       "title": [
         {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "United States"
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
           "kind": "name",
-          "text": "US Congress",
+          "text": "Congress",
           "py": [],
           "gloss": ""
         },
@@ -241,8 +271,23 @@
       "lines": [
         [
           {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "name",
-            "text": "US Congress",
+            "text": "Congress",
             "py": [],
             "gloss": ""
           },
@@ -458,8 +503,23 @@
             "gloss": ""
           },
           {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "name",
-            "text": "US Congress",
+            "text": "Congress",
             "py": [],
             "gloss": ""
           },
@@ -511,6 +571,15 @@
             "gloss": "in, at"
           },
           {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
             "kind": "space",
             "text": " ",
             "py": [],
@@ -518,7 +587,7 @@
           },
           {
             "kind": "name",
-            "text": "US House of Representatives",
+            "text": "House of Representatives",
             "py": [],
             "gloss": ""
           },
@@ -662,6 +731,15 @@
             "gloss": "in, at"
           },
           {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
             "kind": "space",
             "text": " ",
             "py": [],
@@ -669,7 +747,7 @@
           },
           {
             "kind": "name",
-            "text": "US Senate",
+            "text": "Senate",
             "py": [],
             "gloss": ""
           },
@@ -802,8 +880,23 @@
             "gloss": ""
           },
           {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "name",
-            "text": "US Department of Justice",
+            "text": "Department of Justice",
             "py": [],
             "gloss": ""
           },

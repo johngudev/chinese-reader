@@ -2,16 +2,13 @@
   "english_title": "Strong Earthquake off Northern Japan",
   "title": [
     {
-      "kind": "name",
-      "text": "Japan",
-      "py": [],
-      "gloss": ""
-    },
-    {
-      "kind": "space",
-      "text": " ",
-      "py": [],
-      "gloss": ""
+      "kind": "word",
+      "text": "日本",
+      "py": [
+        "rì",
+        "běn"
+      ],
+      "gloss": "Japan"
     },
     {
       "kind": "word",
@@ -73,16 +70,13 @@
     {
       "title": [
         {
-          "kind": "name",
-          "text": "Japan",
-          "py": [],
-          "gloss": ""
-        },
-        {
-          "kind": "space",
-          "text": " ",
-          "py": [],
-          "gloss": ""
+          "kind": "word",
+          "text": "日本",
+          "py": [
+            "rì",
+            "běn"
+          ],
+          "gloss": "Japan"
         },
         {
           "kind": "word",
@@ -143,16 +137,13 @@
       "lines": [
         [
           {
-            "kind": "name",
-            "text": "Japan",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "日本",
+            "py": [
+              "rì",
+              "běn"
+            ],
+            "gloss": "Japan"
           },
           {
             "kind": "word",
@@ -621,8 +612,23 @@
         ],
         [
           {
+            "kind": "word",
+            "text": "日本",
+            "py": [
+              "rì",
+              "běn"
+            ],
+            "gloss": "Japan"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "name",
-            "text": "Japan Meteorological Agency",
+            "text": "Meteorological Agency",
             "py": [],
             "gloss": ""
           },

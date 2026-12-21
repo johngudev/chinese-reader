@@ -123,22 +123,13 @@
             "gloss": "make, allow"
           },
           {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "name",
-            "text": "US",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
           },
           {
             "kind": "word",
@@ -218,22 +209,13 @@
             "gloss": "for, to"
           },
           {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "name",
-            "text": "US",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
           },
           {
             "kind": "word",
@@ -417,16 +399,13 @@
             "gloss": ""
           },
           {
-            "kind": "name",
-            "text": "US",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
           },
           {
             "kind": "word",
@@ -760,16 +739,13 @@
             "gloss": "choose"
           },
           {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "name",
-            "text": "US",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
           },
           {
             "kind": "punct",
