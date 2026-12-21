@@ -1,0 +1,1454 @@
+{
+  "english_title": "Just Three Characters",
+  "title": [
+    {
+      "kind": "word",
+      "text": "三",
+      "py": [
+        "sān"
+      ],
+      "gloss": "three"
+    },
+    {
+      "kind": "word",
+      "text": "个",
+      "py": [
+        "ge"
+      ],
+      "gloss": "general measure word"
+    },
+    {
+      "kind": "word",
+      "text": "字",
+      "py": [
+        "zì"
+      ],
+      "gloss": "written character"
+    }
+  ],
+  "date": "2026-12-21",
+  "teaser": "After twenty years of playing dead, a film extra finally gets a line just three Chinese characters long.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "这",
+          "py": [
+            "zhè"
+          ],
+          "gloss": "this"
+        },
+        {
+          "kind": "word",
+          "text": "次",
+          "py": [
+            "cì"
+          ],
+          "gloss": "time, occasion"
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "py": [
+            "nǐ"
+          ],
+          "gloss": "you"
+        },
+        {
+          "kind": "word",
+          "text": "来",
+          "py": [
+            "lái"
+          ],
+          "gloss": "take a turn at"
+        }
+      ],
+      "english_title": "Your Turn",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in"
+          },
+          {
+            "kind": "word",
+            "text": "电影",
+            "py": [
+              "diàn",
+              "yǐng"
+            ],
+            "gloss": "movie"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "死",
+            "py": [
+              "sǐ"
+            ],
+            "gloss": "die"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "百",
+            "py": [
+              "bǎi"
+            ],
+            "gloss": "hundred"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "more than"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "each"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "always"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "这样",
+            "py": [
+              "zhè",
+              "yàng"
+            ],
+            "gloss": "like this"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in"
+          },
+          {
+            "kind": "word",
+            "text": "床",
+            "py": [
+              "chuáng"
+            ],
+            "gloss": "bed"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一动不动",
+            "py": [
+              "yí",
+              "dòng",
+              "bú",
+              "dòng"
+            ],
+            "gloss": "perfectly still"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "大夫",
+            "py": [
+              "dài",
+              "fu"
+            ],
+            "gloss": "doctor"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "word",
+            "text": "进来",
+            "py": [
+              "jìn",
+              "lái"
+            ],
+            "gloss": "come in"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kan"
+            ],
+            "gloss": "repeated for a brief look"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "死",
+            "py": [
+              "sǐ"
+            ],
+            "gloss": "die"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老板",
+            "py": [
+              "lǎo",
+              "bǎn"
+            ],
+            "gloss": "boss"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "call, ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "进来",
+            "py": [
+              "jìn",
+              "lái"
+            ],
+            "gloss": "come in"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "take a turn at"
+          },
+          {
+            "kind": "word",
+            "text": "当",
+            "py": [
+              "dāng"
+            ],
+            "gloss": "play the part of"
+          },
+          {
+            "kind": "word",
+            "text": "大夫",
+            "py": [
+              "dài",
+              "fu"
+            ],
+            "gloss": "doctor"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "then, in that case"
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "take a turn at"
+          },
+          {
+            "kind": "word",
+            "text": "死",
+            "py": [
+              "sǐ"
+            ],
+            "gloss": "die"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I’ve died in the movies more than a hundred times.\nFor twenty years it’s always gone the same way.\nI lie perfectly still in bed.\nA doctor walks in, takes a look at me\nand tells everyone, “He’s dead.”\nToday the boss called me in and said,\n“This time you get to play the doctor.”\n“Me? Then who’s going to die?”",
+      "focus": [
+        {
+          "term": "电影",
+          "pinyin": [
+            "diàn",
+            "yǐng"
+          ],
+          "meaning": "movie",
+          "example": [
+            {
+              "kind": "word",
+              "text": "电影",
+              "py": [
+                "diàn",
+                "yǐng"
+              ],
+              "gloss": "movie"
+            },
+            {
+              "kind": "word",
+              "text": "好看",
+              "py": [
+                "hǎo",
+                "kàn"
+              ],
+              "gloss": "good, enjoyable to watch"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "py": [
+                "ma"
+              ],
+              "gloss": "question particle"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "死",
+          "pinyin": [
+            "sǐ"
+          ],
+          "meaning": "to die",
+          "example": [
+            {
+              "kind": "word",
+              "text": "树",
+              "py": [
+                "shù"
+              ],
+              "gloss": "tree"
+            },
+            {
+              "kind": "word",
+              "text": "死",
+              "py": [
+                "sǐ"
+              ],
+              "gloss": "die"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a change or new situation"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "半天",
+          "py": [
+            "bàn",
+            "tiān"
+          ],
+          "gloss": "a long time"
+        }
+      ],
+      "english_title": "A Long Silence",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "床",
+            "py": [
+              "chuáng"
+            ],
+            "gloss": "bed"
+          },
+          {
+            "kind": "word",
+            "text": "边",
+            "py": [
+              "biān"
+            ],
+            "gloss": "side"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "床",
+            "py": [
+              "chuáng"
+            ],
+            "gloss": "bed"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "那个",
+            "py": [
+              "nà",
+              "ge"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "一动不动",
+            "py": [
+              "yí",
+              "dòng",
+              "bú",
+              "dòng"
+            ],
+            "gloss": "perfectly still"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kan"
+            ],
+            "gloss": "repeated for a brief look"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "then, in turn"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kan"
+            ],
+            "gloss": "repeated for a brief look"
+          },
+          {
+            "kind": "word",
+            "text": "老板",
+            "py": [
+              "lǎo",
+              "bǎn"
+            ],
+            "gloss": "boss"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing action"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "those"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "字",
+            "py": [
+              "zì"
+            ],
+            "gloss": "written character"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "明明",
+            "py": [
+              "míng",
+              "míng"
+            ],
+            "gloss": "clearly"
+          },
+          {
+            "kind": "word",
+            "text": "记得",
+            "py": [
+              "jì",
+              "de"
+            ],
+            "gloss": "remember"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "字",
+            "py": [
+              "zì"
+            ],
+            "gloss": "written character"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "even"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bu"
+            ],
+            "gloss": "marks inability in a potential complement"
+          },
+          {
+            "kind": "word",
+            "text": "出来",
+            "py": [
+              "chū",
+              "lái"
+            ],
+            "gloss": "out"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "半天",
+            "py": [
+              "bàn",
+              "tiān"
+            ],
+            "gloss": "a long time"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "那个",
+            "py": [
+              "nà",
+              "ge"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "起来",
+            "py": [
+              "qǐ",
+              "lái"
+            ],
+            "gloss": "up"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "it would be better if"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "take a turn at"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "死",
+            "py": [
+              "sǐ"
+            ],
+            "gloss": "die"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I walked over to the bed.\nThe man in it lay perfectly still.\nI looked at him, then at the boss.\nEveryone was looking at me.\nI knew those three characters perfectly well,\nbut I couldn’t get a single one out.\nI stood there for what felt like ages.\nThe man sat up and said,\n“I’d better say it myself. I’m dead.”",
+      "focus": [
+        {
+          "term": "吧",
+          "pinyin": [
+            "ba"
+          ],
+          "meaning": "softens a suggestion",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we"
+            },
+            {
+              "kind": "word",
+              "text": "走",
+              "py": [
+                "zǒu"
+              ],
+              "gloss": "walk"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "py": [
+                "ba"
+              ],
+              "gloss": "softens a suggestion"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "半天",
+          "pinyin": [
+            "bàn",
+            "tiān"
+          ],
+          "meaning": "a long time",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "py": [
+                "kàn"
+              ],
+              "gloss": "look at"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "半天",
+              "py": [
+                "bàn",
+                "tiān"
+              ],
+              "gloss": "a long time"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
