@@ -192,6 +192,56 @@
           },
           {
             "kind": "word",
+            "text": "通过",
+            "py": [
+              "tōng",
+              "guò"
+            ],
+            "gloss": "pass a bill"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "项",
+            "py": [
+              "xiàng"
+            ],
+            "gloss": "measure word for proposals"
+          },
+          {
+            "kind": "word",
+            "text": "法案",
+            "py": [
+              "fǎ",
+              "àn"
+            ],
+            "gloss": "bill"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
             "text": "要求",
             "py": [
               "yāo",
@@ -216,9 +266,7 @@
               "kāi"
             ],
             "gloss": "make public"
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "更多",
@@ -227,7 +275,9 @@
               "duō"
             ],
             "gloss": "more"
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "和",
@@ -291,71 +341,6 @@
           {
             "kind": "punct",
             "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "六",
-            "py": [
-              "liù"
-            ],
-            "gloss": "six"
-          },
-          {
-            "kind": "word",
-            "text": "日",
-            "py": [
-              "rì"
-            ],
-            "gloss": "day of the month"
-          },
-          {
-            "kind": "word",
-            "text": "晚上",
-            "py": [
-              "wǎn",
-              "shang"
-            ],
-            "gloss": "evening"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
             "py": [],
             "gloss": ""
           }
@@ -682,7 +667,7 @@
           }
         ]
       ],
-      "translation": "The U.S. Congress called on the government to make public\nmore documents related to the Epstein case.\nOn the evening of December 16,\nPresident Trump vetoed the bill.\nThe next day, both houses of Congress voted again.\nIn each house, more than two-thirds of the members supported the bill.\nThat’s how the bill became law.",
+      "translation": "The U.S. Congress passed a bill\nrequiring the government to release more documents\nrelated to the Epstein case.\nPresident Trump vetoed the bill.\nThe next day, both houses of Congress voted again.\nIn each house, more than two-thirds of the members supported the bill.\nThat’s how the bill became law.",
       "focus": [
         {
           "term": "公开",

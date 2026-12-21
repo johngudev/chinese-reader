@@ -104,112 +104,6 @@
         [
           {
             "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "八",
-            "py": [
-              "bā"
-            ],
-            "gloss": "eight"
-          },
-          {
-            "kind": "word",
-            "text": "日",
-            "py": [
-              "rì"
-            ],
-            "gloss": "day of the month"
-          },
-          {
-            "kind": "word",
-            "text": "晚上",
-            "py": [
-              "wǎn",
-              "shang"
-            ],
-            "gloss": "evening"
-          },
-          {
-            "kind": "word",
-            "text": "快",
-            "py": [
-              "kuài"
-            ],
-            "gloss": "nearly"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "点",
-            "py": [
-              "diǎn"
-            ],
-            "gloss": "o’clock"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "时候",
-            "py": [
-              "shí",
-              "hou"
-            ],
-            "gloss": "time, when"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
             "text": "日本",
             "py": [
               "rì",
@@ -287,6 +181,104 @@
               "zhèn"
             ],
             "gloss": "earthquake"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "地震",
+            "py": [
+              "dì",
+              "zhèn"
+            ],
+            "gloss": "earthquake"
+          },
+          {
+            "kind": "word",
+            "text": "发生",
+            "py": [
+              "fā",
+              "shēng"
+            ],
+            "gloss": "happen, occur"
+          },
+          {
+            "kind": "word",
+            "text": "时",
+            "py": [
+              "shí"
+            ],
+            "gloss": "when"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "快",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "nearly"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "reach a time"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
           },
           {
             "kind": "punct",
@@ -598,7 +590,7 @@
           }
         ]
       ],
-      "translation": "Shortly before ten on the evening of December 18,\na strong earthquake struck beneath the sea east of Hokkaido, Japan.\nPeople in many places felt the shaking.\nThe U.S. Geological Survey said\nthe earthquake had a magnitude of 7.1.\nJapan’s Meteorological Agency issued no tsunami warning\nbut urged people to be alert for aftershocks.",
+      "translation": "A strong earthquake struck beneath the sea east of Hokkaido, Japan.\nIt was almost ten at night when the quake hit.\nPeople in many places felt the shaking.\nThe U.S. Geological Survey said\nthe earthquake had a magnitude of 7.1.\nJapan’s Meteorological Agency issued no tsunami warning\nbut urged people to be alert for aftershocks.",
       "focus": [
         {
           "term": "地震",

@@ -84,60 +84,6 @@
         [
           {
             "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "八",
-            "py": [
-              "bā"
-            ],
-            "gloss": "eight"
-          },
-          {
-            "kind": "word",
-            "text": "日",
-            "py": [
-              "rì"
-            ],
-            "gloss": "day of the month"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "新",
             "py": [
               "xīn"
@@ -152,9 +98,7 @@
               "yǐng"
             ],
             "gloss": "film"
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "《",
@@ -676,7 +620,7 @@
           }
         ]
       ],
-      "translation": "On December 18, the new film\nAvengers: Doomsday opened in theaters.\nMany people went to see it this weekend.\nOne actor in the film is familiar to everyone.\nRobert Downey Jr. used to play\nIron Man, a hero who often saved people.\nThis time, though, he plays a villain.\nThe heroes have to work together to find a way to defeat him.",
+      "translation": "The new film Avengers: Doomsday opened in theaters.\nMany people went to see it this weekend.\nOne actor in the film is familiar to everyone.\nRobert Downey Jr. used to play\nIron Man, a hero who often saved people.\nThis time, though, he plays a villain.\nThe heroes have to work together to find a way to defeat him.",
       "focus": [
         {
           "term": "上映",

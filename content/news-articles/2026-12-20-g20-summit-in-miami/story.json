@@ -126,60 +126,6 @@
         [
           {
             "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "四",
-            "py": [
-              "sì"
-            ],
-            "gloss": "four"
-          },
-          {
-            "kind": "word",
-            "text": "日",
-            "py": [
-              "rì"
-            ],
-            "gloss": "day of the month"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "世界",
             "py": [
               "shì",
@@ -213,9 +159,7 @@
               "rén"
             ],
             "gloss": "leader"
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "来到",
@@ -738,7 +682,7 @@
           }
         ]
       ],
-      "translation": "On December 14, leaders from around the world\ncame to Miami in the United States\nto attend the G20 summit held there.\nThey spent two days in meetings,\ndiscussing trade between countries\nand the war in Ukraine.\nU.S. President Trump and Chinese President Xi Jinping\nmet at the summit.\nTrump said the two countries would work together on artificial intelligence.",
+      "translation": "Leaders from around the world came to Miami in the United States\nto attend the G20 summit held there.\nThey spent two days in meetings,\ndiscussing trade between countries\nand the war in Ukraine.\nU.S. President Trump and Chinese President Xi Jinping\nmet at the summit.\nTrump said the two countries would work together on artificial intelligence.",
       "focus": [
         {
           "term": "举行",

@@ -68,161 +68,6 @@
         [
           {
             "kind": "word",
-            "text": "据",
-            "py": [
-              "jù"
-            ],
-            "gloss": "according to"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "七",
-            "py": [
-              "qī"
-            ],
-            "gloss": "seven"
-          },
-          {
-            "kind": "word",
-            "text": "日",
-            "py": [
-              "rì"
-            ],
-            "gloss": "day of the month"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "报道",
-            "py": [
-              "bào",
-              "dào"
-            ],
-            "gloss": "reports"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "in, at"
-          },
-          {
-            "kind": "word",
-            "text": "过去",
-            "py": [
-              "guò",
-              "qù"
-            ],
-            "gloss": "previous"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "十",
-            "py": [
-              "shí"
-            ],
-            "gloss": "ten"
-          },
-          {
-            "kind": "word",
-            "text": "四",
-            "py": [
-              "sì"
-            ],
-            "gloss": "four"
-          },
-          {
-            "kind": "word",
-            "text": "小时",
-            "py": [
-              "xiǎo",
-              "shí"
-            ],
-            "gloss": "hours"
-          },
-          {
-            "kind": "word",
-            "text": "内",
-            "py": [
-              "nèi"
-            ],
-            "gloss": "within"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
             "text": "伊朗",
             "py": [
               "yī",
@@ -297,6 +142,132 @@
               "lún"
             ],
             "gloss": "oil tanker"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "据",
+            "py": [
+              "jù"
+            ],
+            "gloss": "according to"
+          },
+          {
+            "kind": "word",
+            "text": "报道",
+            "py": [
+              "bào",
+              "dào"
+            ],
+            "gloss": "reports"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这些",
+            "py": [
+              "zhè",
+              "xiē"
+            ],
+            "gloss": "these"
+          },
+          {
+            "kind": "word",
+            "text": "袭击",
+            "py": [
+              "xí",
+              "jī"
+            ],
+            "gloss": "attack"
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "发生",
+            "py": [
+              "fā",
+              "shēng"
+            ],
+            "gloss": "happen, occur"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "短短",
+            "py": [
+              "duǎn",
+              "duǎn"
+            ],
+            "gloss": "just, as little as"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "四",
+            "py": [
+              "sì"
+            ],
+            "gloss": "four"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hours"
+          },
+          {
+            "kind": "word",
+            "text": "内",
+            "py": [
+              "nèi"
+            ],
+            "gloss": "within"
           },
           {
             "kind": "punct",
@@ -610,7 +581,7 @@
           }
         ]
       ],
-      "translation": "According to reports on December 17,\nin the previous 24 hours,\nIran attacked at least eight oil tankers in the Middle East.\nIran said two of the tankers hit naval mines\nand both ships caught fire.\nAt the time, the crews were transferring oil\nfrom one ship to the other.",
+      "translation": "Iran attacked at least eight oil tankers in the Middle East.\nAccording to reports, the attacks\nall took place within just 24 hours.\nIran said two of the tankers hit naval mines\nand both ships caught fire.\nAt the time, the crews were transferring oil\nfrom one ship to the other.",
       "focus": [
         {
           "term": "油轮",
