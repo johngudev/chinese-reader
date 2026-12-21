@@ -1,0 +1,836 @@
+{
+  "english_title": "Winter Olympics Open in Italy",
+  "title": [
+    {
+      "kind": "name",
+      "text": "Winter Olympics",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "在",
+      "py": [
+        "zài"
+      ],
+      "gloss": "in, at"
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Italy",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "开始",
+      "py": [
+        "kāi",
+        "shǐ"
+      ],
+      "gloss": "begin"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action"
+    }
+  ],
+  "date": "2026-02-06",
+  "teaser": "Two athletes lit the Olympic flame in Milan. Far away in Cortina, another crowd was watching the same thing happen.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "name",
+          "text": "Winter Olympics",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "py": [
+            "zài"
+          ],
+          "gloss": "in, at"
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Italy",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "开始",
+          "py": [
+            "kāi",
+            "shǐ"
+          ],
+          "gloss": "begin"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action"
+        }
+      ],
+      "english_title": "Winter Olympics Open in Italy",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "name",
+            "text": "Winter Olympics",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Italy",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "begin"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very, used with 多 to mean many"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "运动员",
+            "py": [
+              "yùn",
+              "dòng",
+              "yuán"
+            ],
+            "gloss": "athlete"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "参加",
+            "py": [
+              "cān",
+              "jiā"
+            ],
+            "gloss": "take part in"
+          },
+          {
+            "kind": "word",
+            "text": "比赛",
+            "py": [
+              "bǐ",
+              "sài"
+            ],
+            "gloss": "competition"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今年",
+            "py": [
+              "jīn",
+              "nián"
+            ],
+            "gloss": "this year"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "哪里",
+            "py": [
+              "nǎ",
+              "lǐ"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "word",
+            "text": "点燃",
+            "py": [
+              "diǎn",
+              "rán"
+            ],
+            "gloss": "light, set alight"
+          },
+          {
+            "kind": "word",
+            "text": "圣火",
+            "py": [
+              "shèng",
+              "huǒ"
+            ],
+            "gloss": "Olympic flame"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Milan",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "polite measure word for people"
+          },
+          {
+            "kind": "word",
+            "text": "运动员",
+            "py": [
+              "yùn",
+              "dòng",
+              "yuán"
+            ],
+            "gloss": "athlete"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "点燃",
+            "py": [
+              "diǎn",
+              "rán"
+            ],
+            "gloss": "light, set alight"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "圣火",
+            "py": [
+              "shèng",
+              "huǒ"
+            ],
+            "gloss": "Olympic flame"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "离",
+            "py": [
+              "lí"
+            ],
+            "gloss": "be at a distance from"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Milan",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "远",
+            "py": [
+              "yuǎn"
+            ],
+            "gloss": "far away"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Cortina",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "polite measure word for people"
+          },
+          {
+            "kind": "word",
+            "text": "运动员",
+            "py": [
+              "yùn",
+              "dòng",
+              "yuán"
+            ],
+            "gloss": "athlete"
+          },
+          {
+            "kind": "word",
+            "text": "点燃",
+            "py": [
+              "diǎn",
+              "rán"
+            ],
+            "gloss": "light, set alight"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "圣火",
+            "py": [
+              "shèng",
+              "huǒ"
+            ],
+            "gloss": "Olympic flame"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Winter Olympics",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal marker"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "城市",
+            "py": [
+              "chéng",
+              "shì"
+            ],
+            "gloss": "city"
+          },
+          {
+            "kind": "word",
+            "text": "点燃",
+            "py": [
+              "diǎn",
+              "rán"
+            ],
+            "gloss": "light, set alight"
+          },
+          {
+            "kind": "word",
+            "text": "圣火",
+            "py": [
+              "shèng",
+              "huǒ"
+            ],
+            "gloss": "Olympic flame"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The Winter Olympics opened in Italy.\nAthletes from many countries came to compete.\nWhere was the Olympic flame lit this year?\nIn Milan, two athletes lit the Olympic flame together.\nFar from Milan, in Cortina, another athlete lit the Olympic flame too.\nIt was the first time the Winter Olympics opened with the flame lit in two host cities.",
+      "focus": [
+        {
+          "term": "圣火",
+          "pinyin": [
+            "shèng",
+            "huǒ"
+          ],
+          "meaning": "the Olympic flame",
+          "example": [
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "in, at"
+            },
+            {
+              "kind": "word",
+              "text": "哪里",
+              "py": [
+                "nǎ",
+                "lǐ"
+              ],
+              "gloss": "where"
+            },
+            {
+              "kind": "word",
+              "text": "看见",
+              "py": [
+                "kàn",
+                "jiàn"
+              ],
+              "gloss": "see"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "圣火",
+              "py": [
+                "shèng",
+                "huǒ"
+              ],
+              "gloss": "Olympic flame"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "点燃",
+          "pinyin": [
+            "diǎn",
+            "rán"
+          ],
+          "meaning": "to light",
+          "example": [
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "点燃",
+              "py": [
+                "diǎn",
+                "rán"
+              ],
+              "gloss": "light, set alight"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "圣火",
+              "py": [
+                "shèng",
+                "huǒ"
+              ],
+              "gloss": "Olympic flame"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
