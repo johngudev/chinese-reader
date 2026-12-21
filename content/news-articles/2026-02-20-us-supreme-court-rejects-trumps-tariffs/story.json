@@ -1,0 +1,996 @@
+{
+  "english_title": "US Supreme Court Rejects Trump’s Tariffs Under Emergency Law",
+  "title": [
+    {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "United States"
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Supreme Court",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "说",
+      "py": [
+        "shuō"
+      ],
+      "gloss": "say"
+    },
+    {
+      "kind": "punct",
+      "text": "，",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Trump",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "不",
+      "py": [
+        "bù"
+      ],
+      "gloss": "not"
+    },
+    {
+      "kind": "word",
+      "text": "能",
+      "py": [
+        "néng"
+      ],
+      "gloss": "be able to"
+    },
+    {
+      "kind": "word",
+      "text": "这样",
+      "py": [
+        "zhè",
+        "yàng"
+      ],
+      "gloss": "in this way"
+    },
+    {
+      "kind": "word",
+      "text": "加",
+      "py": [
+        "jiā"
+      ],
+      "gloss": "impose, add"
+    },
+    {
+      "kind": "word",
+      "text": "关税",
+      "py": [
+        "guān",
+        "shuì"
+      ],
+      "gloss": "tariff, tax on imported goods"
+    }
+  ],
+  "date": "2026-02-20",
+  "teaser": "A pair of shoes helps explain the tariffs at the center of a six-to-three Supreme Court ruling.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "United States"
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Supreme Court",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "说",
+          "py": [
+            "shuō"
+          ],
+          "gloss": "say"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Trump",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "不",
+          "py": [
+            "bù"
+          ],
+          "gloss": "not"
+        },
+        {
+          "kind": "word",
+          "text": "能",
+          "py": [
+            "néng"
+          ],
+          "gloss": "be able to"
+        },
+        {
+          "kind": "word",
+          "text": "这样",
+          "py": [
+            "zhè",
+            "yàng"
+          ],
+          "gloss": "in this way"
+        },
+        {
+          "kind": "word",
+          "text": "加",
+          "py": [
+            "jiā"
+          ],
+          "gloss": "impose, add"
+        },
+        {
+          "kind": "word",
+          "text": "关税",
+          "py": [
+            "guān",
+            "shuì"
+          ],
+          "gloss": "tariff, tax on imported goods"
+        }
+      ],
+      "english_title": "US Supreme Court Rejects Trump’s Tariffs Under Emergency Law",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Supreme Court",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Trump",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
+              "yòng"
+            ],
+            "gloss": "use"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "IEEPA",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "条",
+            "py": [
+              "tiáo"
+            ],
+            "gloss": "measure word for legal provisions"
+          },
+          {
+            "kind": "word",
+            "text": "法律",
+            "py": [
+              "fǎ",
+              "lǜ"
+            ],
+            "gloss": "law"
+          },
+          {
+            "kind": "word",
+            "text": "加",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "impose, add"
+          },
+          {
+            "kind": "word",
+            "text": "关税",
+            "py": [
+              "guān",
+              "shuì"
+            ],
+            "gloss": "tariff, tax on imported goods"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "六",
+            "py": [
+              "liù"
+            ],
+            "gloss": "six"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "同意",
+            "py": [
+              "tóng",
+              "yì"
+            ],
+            "gloss": "agree"
+          },
+          {
+            "kind": "word",
+            "text": "这个",
+            "py": [
+              "zhè",
+              "ge"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "决定",
+            "py": [
+              "jué",
+              "dìng"
+            ],
+            "gloss": "decision"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "同意",
+            "py": [
+              "tóng",
+              "yì"
+            ],
+            "gloss": "agree"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "关税",
+            "py": [
+              "guān",
+              "shuì"
+            ],
+            "gloss": "tariff, tax on imported goods"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "比如",
+            "py": [
+              "bǐ",
+              "rú"
+            ],
+            "gloss": "for example"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for companies"
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company"
+          },
+          {
+            "kind": "word",
+            "text": "从",
+            "py": [
+              "cóng"
+            ],
+            "gloss": "from"
+          },
+          {
+            "kind": "word",
+            "text": "别的",
+            "py": [
+              "bié",
+              "de"
+            ],
+            "gloss": "other"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "鞋",
+            "py": [
+              "xié"
+            ],
+            "gloss": "shoes"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "鞋",
+            "py": [
+              "xié"
+            ],
+            "gloss": "shoes"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive in"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "可能",
+            "py": [
+              "kě",
+              "néng"
+            ],
+            "gloss": "may, might"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "will, would"
+          },
+          {
+            "kind": "word",
+            "text": "向",
+            "py": [
+              "xiàng"
+            ],
+            "gloss": "from"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for companies"
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company"
+          },
+          {
+            "kind": "word",
+            "text": "收",
+            "py": [
+              "shōu"
+            ],
+            "gloss": "collect"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "笔",
+            "py": [
+              "bǐ"
+            ],
+            "gloss": "measure word for sums of money"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "precisely"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "be called"
+          },
+          {
+            "kind": "word",
+            "text": "关税",
+            "py": [
+              "guān",
+              "shuì"
+            ],
+            "gloss": "tariff, tax on imported goods"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The US Supreme Court ruled that\nTrump could not use a law called IEEPA to impose tariffs.\nOf the nine justices, six agreed with the decision and three disagreed.\nWhat is a tariff?\nSay a US company buys shoes from another country.\nWhen the shoes arrive in the US,\nthe US may charge the company a fee.\nThat charge is called a tariff.",
+      "focus": [
+        {
+          "term": "关税",
+          "pinyin": [
+            "guān",
+            "shuì"
+          ],
+          "meaning": "tariff, a tax on imported goods",
+          "example": [
+            {
+              "kind": "word",
+              "text": "关税",
+              "py": [
+                "guān",
+                "shuì"
+              ],
+              "gloss": "tariff, tax on imported goods"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "收",
+              "py": [
+                "shōu"
+              ],
+              "gloss": "collect"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "marks how something was done"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "法律",
+          "pinyin": [
+            "fǎ",
+            "lǜ"
+          ],
+          "meaning": "law",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "条",
+              "py": [
+                "tiáo"
+              ],
+              "gloss": "measure word for legal provisions"
+            },
+            {
+              "kind": "word",
+              "text": "法律",
+              "py": [
+                "fǎ",
+                "lǜ"
+              ],
+              "gloss": "law"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "py": [
+                "shén",
+                "me"
+              ],
+              "gloss": "what"
+            },
+            {
+              "kind": "word",
+              "text": "时候",
+              "py": [
+                "shí",
+                "hou"
+              ],
+              "gloss": "time, when"
+            },
+            {
+              "kind": "word",
+              "text": "开始",
+              "py": [
+                "kāi",
+                "shǐ"
+              ],
+              "gloss": "begin"
+            },
+            {
+              "kind": "word",
+              "text": "用",
+              "py": [
+                "yòng"
+              ],
+              "gloss": "use"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "marks how something was done"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
