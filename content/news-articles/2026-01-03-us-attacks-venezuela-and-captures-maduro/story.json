@@ -12,12 +12,19 @@
     },
     {
       "kind": "word",
-      "text": "袭击",
+      "text": "打",
       "py": [
-        "xí",
-        "jī"
+        "dǎ"
       ],
       "gloss": "attack"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action"
     },
     {
       "kind": "space",
@@ -45,6 +52,14 @@
         "zǒu"
       ],
       "gloss": "capture and take away"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action"
     },
     {
       "kind": "space",
@@ -75,12 +90,19 @@
         },
         {
           "kind": "word",
-          "text": "袭击",
+          "text": "打",
           "py": [
-            "xí",
-            "jī"
+            "dǎ"
           ],
           "gloss": "attack"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action"
         },
         {
           "kind": "space",
@@ -110,6 +132,14 @@
           "gloss": "capture and take away"
         },
         {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action"
+        },
+        {
           "kind": "space",
           "text": " ",
           "py": [],
@@ -137,10 +167,9 @@
           },
           {
             "kind": "word",
-            "text": "袭击",
+            "text": "打",
             "py": [
-              "xí",
-              "jī"
+              "dǎ"
             ],
             "gloss": "attack"
           },
@@ -233,10 +262,10 @@
           },
           {
             "kind": "word",
-            "text": "妻子",
+            "text": "太太",
             "py": [
-              "qī",
-              "zi"
+              "tài",
+              "tai"
             ],
             "gloss": "wife"
           },
@@ -594,10 +623,10 @@
           },
           {
             "kind": "word",
-            "text": "妻子",
+            "text": "太太",
             "py": [
-              "qī",
-              "zi"
+              "tài",
+              "tai"
             ],
             "gloss": "wife"
           },
@@ -776,30 +805,70 @@
       "translation": "US forces attacked Venezuela\nand captured President Maduro and his wife.\nThat night,\nmany people in Caracas were still asleep\nwhen they suddenly heard a loud noise outside.\nSome also saw aircraft flying overhead.\nMaduro and his wife were first taken aboard a ship.\nThey were then put on a plane and flown to New York.",
       "focus": [
         {
-          "term": "袭击",
+          "term": "太太",
           "pinyin": [
-            "xí",
-            "jī"
+            "tài",
+            "tai"
           ],
-          "meaning": "to attack",
+          "meaning": "wife",
           "example": [
             {
               "kind": "word",
-              "text": "他们",
+              "text": "他",
               "py": [
-                "tā",
-                "men"
+                "tā"
               ],
-              "gloss": "they"
+              "gloss": "he"
             },
             {
               "kind": "word",
-              "text": "袭击",
+              "text": "和",
               "py": [
-                "xí",
-                "jī"
+                "hé"
               ],
-              "gloss": "attack"
+              "gloss": "and"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "marks possession"
+            },
+            {
+              "kind": "word",
+              "text": "太太",
+              "py": [
+                "tài",
+                "tai"
+              ],
+              "gloss": "wife"
+            },
+            {
+              "kind": "word",
+              "text": "一起",
+              "py": [
+                "yì",
+                "qǐ"
+              ],
+              "gloss": "together"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "py": [
+                "lái"
+              ],
+              "gloss": "come"
             },
             {
               "kind": "word",
@@ -808,24 +877,6 @@
                 "le"
               ],
               "gloss": "marks a completed action"
-            },
-            {
-              "kind": "word",
-              "text": "这个",
-              "py": [
-                "zhè",
-                "ge"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "城市",
-              "py": [
-                "chéng",
-                "shì"
-              ],
-              "gloss": "city"
             },
             {
               "kind": "punct",
