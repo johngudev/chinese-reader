@@ -2,22 +2,51 @@
   "english_title": "Strong Earthquake off Northern Japan",
   "title": [
     {
-      "kind": "word",
-      "text": "日本",
-      "py": [
-        "rì",
-        "běn"
-      ],
-      "gloss": "Japan"
+      "kind": "name",
+      "text": "Japan",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
     },
     {
       "kind": "word",
-      "text": "北部",
+      "text": "的",
       "py": [
-        "běi",
-        "bù"
+        "de"
       ],
-      "gloss": "northern part"
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Hokkaido",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "附近",
+      "py": [
+        "fù",
+        "jìn"
+      ],
+      "gloss": "near"
     },
     {
       "kind": "word",
@@ -30,15 +59,6 @@
     },
     {
       "kind": "word",
-      "text": "强烈",
-      "py": [
-        "qiáng",
-        "liè"
-      ],
-      "gloss": "strong, intense"
-    },
-    {
-      "kind": "word",
       "text": "地震",
       "py": [
         "dì",
@@ -48,27 +68,56 @@
     }
   ],
   "date": "2026-12-20",
-  "teaser": "A Friday night quake off Hokkaido shook communities across northern Japan.",
+  "teaser": "A strong earthquake off Hokkaido shook northern Japan late in the evening.",
   "chapters": [
     {
       "title": [
         {
-          "kind": "word",
-          "text": "日本",
-          "py": [
-            "rì",
-            "běn"
-          ],
-          "gloss": "Japan"
+          "kind": "name",
+          "text": "Japan",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
         },
         {
           "kind": "word",
-          "text": "北部",
+          "text": "的",
           "py": [
-            "běi",
-            "bù"
+            "de"
           ],
-          "gloss": "northern part"
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Hokkaido",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "附近",
+          "py": [
+            "fù",
+            "jìn"
+          ],
+          "gloss": "near"
         },
         {
           "kind": "word",
@@ -78,15 +127,6 @@
             "shēng"
           ],
           "gloss": "happen, occur"
-        },
-        {
-          "kind": "word",
-          "text": "强烈",
-          "py": [
-            "qiáng",
-            "liè"
-          ],
-          "gloss": "strong, intense"
         },
         {
           "kind": "word",
@@ -103,32 +143,16 @@
       "lines": [
         [
           {
-            "kind": "word",
-            "text": "日本",
-            "py": [
-              "rì",
-              "běn"
-            ],
-            "gloss": "Japan"
+            "kind": "name",
+            "text": "Japan",
+            "py": [],
+            "gloss": ""
           },
           {
-            "kind": "word",
-            "text": "北海道",
-            "py": [
-              "běi",
-              "hǎi",
-              "dào"
-            ],
-            "gloss": "Hokkaido"
-          },
-          {
-            "kind": "word",
-            "text": "以东",
-            "py": [
-              "yǐ",
-              "dōng"
-            ],
-            "gloss": "east of"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -139,13 +163,31 @@
             "gloss": "links a description to a noun"
           },
           {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Hokkaido",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "word",
-            "text": "海底",
+            "text": "附近",
             "py": [
-              "hǎi",
-              "dǐ"
+              "fù",
+              "jìn"
             ],
-            "gloss": "seabed"
+            "gloss": "near"
           },
           {
             "kind": "word",
@@ -163,15 +205,6 @@
               "le"
             ],
             "gloss": "marks a completed action"
-          },
-          {
-            "kind": "word",
-            "text": "强烈",
-            "py": [
-              "qiáng",
-              "liè"
-            ],
-            "gloss": "strong, intense"
           },
           {
             "kind": "word",
@@ -210,11 +243,20 @@
           },
           {
             "kind": "word",
-            "text": "时",
+            "text": "的",
             "py": [
-              "shí"
+              "de"
             ],
-            "gloss": "when"
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, when"
           },
           {
             "kind": "punct",
@@ -245,7 +287,7 @@
             "py": [
               "dào"
             ],
-            "gloss": "reach a time"
+            "gloss": "to, reach"
           },
           {
             "kind": "word",
@@ -290,9 +332,16 @@
         [
           {
             "kind": "word",
-            "text": "很多",
+            "text": "很",
             "py": [
-              "hěn",
+              "hěn"
+            ],
+            "gloss": "very, used with 多 to mean many"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
               "duō"
             ],
             "gloss": "many"
@@ -332,20 +381,12 @@
           },
           {
             "kind": "word",
-            "text": "感觉",
+            "text": "感到",
             "py": [
               "gǎn",
-              "jué"
-            ],
-            "gloss": "feel"
-          },
-          {
-            "kind": "word",
-            "text": "到",
-            "py": [
               "dào"
             ],
-            "gloss": "marks successful perception"
+            "gloss": "feel"
           },
           {
             "kind": "word",
@@ -355,53 +396,6 @@
             ],
             "gloss": "marks a completed action"
           },
-          {
-            "kind": "word",
-            "text": "摇晃",
-            "py": [
-              "yáo",
-              "huàng"
-            ],
-            "gloss": "shaking, sway"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "美国地质调查局",
-            "py": [
-              "měi",
-              "guó",
-              "dì",
-              "zhì",
-              "diào",
-              "chá",
-              "jú"
-            ],
-            "gloss": "U.S. Geological Survey"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
           {
             "kind": "word",
             "text": "这",
@@ -428,12 +422,70 @@
             "gloss": "earthquake"
           },
           {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "USGS",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
             "kind": "word",
             "text": "是",
             "py": [
               "shì"
             ],
             "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
           },
           {
             "kind": "word",
@@ -468,67 +520,21 @@
             "gloss": "magnitude level"
           },
           {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
             "kind": "word",
-            "text": "日本",
+            "text": "的",
             "py": [
-              "rì",
-              "běn"
+              "de"
             ],
-            "gloss": "Japan"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "word",
-            "text": "气象厅",
+            "text": "地震",
             "py": [
-              "qì",
-              "xiàng",
-              "tīng"
+              "dì",
+              "zhèn"
             ],
-            "gloss": "Meteorological Agency"
-          },
-          {
-            "kind": "word",
-            "text": "没有",
-            "py": [
-              "méi",
-              "yǒu"
-            ],
-            "gloss": "did not"
-          },
-          {
-            "kind": "word",
-            "text": "发出",
-            "py": [
-              "fā",
-              "chū"
-            ],
-            "gloss": "issue"
-          },
-          {
-            "kind": "word",
-            "text": "海啸",
-            "py": [
-              "hǎi",
-              "xiào"
-            ],
-            "gloss": "tsunami"
-          },
-          {
-            "kind": "word",
-            "text": "警报",
-            "py": [
-              "jǐng",
-              "bào"
-            ],
-            "gloss": "warning"
+            "gloss": "earthquake"
           },
           {
             "kind": "punct",
@@ -540,20 +546,190 @@
         [
           {
             "kind": "word",
-            "text": "但",
+            "text": "发生",
             "py": [
-              "dàn"
+              "fā",
+              "shēng"
             ],
-            "gloss": "but"
+            "gloss": "happen, occur"
           },
           {
             "kind": "word",
-            "text": "提醒",
+            "text": "在",
             "py": [
-              "tí",
-              "xǐng"
+              "zài"
             ],
-            "gloss": "remind"
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Hokkaido",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "附近",
+            "py": [
+              "fù",
+              "jìn"
+            ],
+            "gloss": "near"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "海",
+            "py": [
+              "hǎi"
+            ],
+            "gloss": "sea"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "during"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Japan Meteorological Agency",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "a few"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "days"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "可能",
+            "py": [
+              "kě",
+              "néng"
+            ],
+            "gloss": "may, might"
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "发生",
+            "py": [
+              "fā",
+              "shēng"
+            ],
+            "gloss": "happen, occur"
+          },
+          {
+            "kind": "word",
+            "text": "地震",
+            "py": [
+              "dì",
+              "zhèn"
+            ],
+            "gloss": "earthquake"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please"
           },
           {
             "kind": "word",
@@ -575,12 +751,12 @@
           },
           {
             "kind": "word",
-            "text": "余震",
+            "text": "安全",
             "py": [
-              "yú",
-              "zhèn"
+              "ān",
+              "quán"
             ],
-            "gloss": "aftershock"
+            "gloss": "security"
           },
           {
             "kind": "punct",
@@ -590,7 +766,7 @@
           }
         ]
       ],
-      "translation": "A strong earthquake struck beneath the sea east of Hokkaido, Japan.\nIt was almost ten at night when the quake hit.\nPeople in many places felt the shaking.\nThe U.S. Geological Survey said\nthe earthquake had a magnitude of 7.1.\nJapan’s Meteorological Agency issued no tsunami warning\nbut urged people to be alert for aftershocks.",
+      "translation": "An earthquake struck near Hokkaido, Japan.\nIt was almost ten at night when it happened.\nPeople in many places felt the quake.\nThe US Geological Survey said it was a magnitude 7.1 earthquake\nthat struck at sea near Hokkaido.\nThe Japan Meteorological Agency said\nmore earthquakes could hit in the next few days\nand urged everyone to stay safe.",
       "focus": [
         {
           "term": "地震",
@@ -662,55 +838,60 @@
           ]
         },
         {
-          "term": "提醒",
+          "term": "级",
           "pinyin": [
-            "tí",
-            "xǐng"
+            "jí"
           ],
-          "meaning": "to remind",
+          "meaning": "level on a scale",
           "example": [
             {
               "kind": "word",
-              "text": "请",
+              "text": "那",
               "py": [
-                "qǐng"
+                "nà"
               ],
-              "gloss": "please"
+              "gloss": "that"
             },
             {
               "kind": "word",
-              "text": "提醒",
+              "text": "次",
               "py": [
-                "tí",
-                "xǐng"
+                "cì"
               ],
-              "gloss": "remind"
+              "gloss": "time, occasion"
             },
             {
               "kind": "word",
-              "text": "我",
+              "text": "地震",
               "py": [
-                "wǒ"
+                "dì",
+                "zhèn"
               ],
-              "gloss": "I, me"
+              "gloss": "earthquake"
             },
             {
               "kind": "word",
-              "text": "明天",
+              "text": "是",
               "py": [
-                "míng",
-                "tiān"
+                "shì"
               ],
-              "gloss": "tomorrow"
+              "gloss": "be"
             },
             {
               "kind": "word",
-              "text": "开会",
+              "text": "五",
               "py": [
-                "kāi",
-                "huì"
+                "wǔ"
               ],
-              "gloss": "hold a meeting"
+              "gloss": "five"
+            },
+            {
+              "kind": "word",
+              "text": "级",
+              "py": [
+                "jí"
+              ],
+              "gloss": "magnitude level"
             },
             {
               "kind": "punct",

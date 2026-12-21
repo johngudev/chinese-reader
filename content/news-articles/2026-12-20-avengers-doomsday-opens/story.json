@@ -38,7 +38,7 @@
     }
   ],
   "date": "2026-12-20",
-  "teaser": "Robert Downey Jr. is back in the new Avengers film, this time on the other side of the fight.",
+  "teaser": "Robert Downey Jr. returns in the new Avengers movie. This time, he plays the villain.",
   "chapters": [
     {
       "title": [
@@ -168,9 +168,16 @@
           },
           {
             "kind": "word",
-            "text": "很多",
+            "text": "很",
             "py": [
-              "hěn",
+              "hěn"
+            ],
+            "gloss": "very, used with 多 to mean many"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
               "duō"
             ],
             "gloss": "many"
@@ -211,28 +218,80 @@
           },
           {
             "kind": "word",
-            "text": "这",
-            "py": [
-              "zhè"
-            ],
-            "gloss": "this"
-          },
-          {
-            "kind": "word",
-            "text": "部",
-            "py": [
-              "bù"
-            ],
-            "gloss": "measure word for films"
-          },
-          {
-            "kind": "word",
             "text": "电影",
             "py": [
               "diàn",
               "yǐng"
             ],
             "gloss": "film"
+          },
+          {
+            "kind": "word",
+            "text": "时",
+            "py": [
+              "shí"
+            ],
+            "gloss": "when"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "发现",
+            "py": [
+              "fā",
+              "xiàn"
+            ],
+            "gloss": "discover"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Robert Downey Jr.",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "回来",
+            "py": [
+              "huí",
+              "lái"
+            ],
+            "gloss": "come back"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
           },
           {
             "kind": "punct",
@@ -244,39 +303,6 @@
         [
           {
             "kind": "word",
-            "text": "片中",
-            "py": [
-              "piàn",
-              "zhōng"
-            ],
-            "gloss": "in the film"
-          },
-          {
-            "kind": "word",
-            "text": "有",
-            "py": [
-              "yǒu"
-            ],
-            "gloss": "there is"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one"
-          },
-          {
-            "kind": "word",
-            "text": "个",
-            "py": [
-              "ge"
-            ],
-            "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
             "text": "大家",
             "py": [
               "dà",
@@ -286,28 +312,36 @@
           },
           {
             "kind": "word",
-            "text": "都",
+            "text": "还",
             "py": [
-              "dōu"
+              "hái"
             ],
-            "gloss": "all"
+            "gloss": "still"
           },
           {
             "kind": "word",
-            "text": "很",
+            "text": "记得",
             "py": [
-              "hěn"
+              "jì",
+              "de"
             ],
-            "gloss": "very"
+            "gloss": "remember"
           },
           {
             "kind": "word",
-            "text": "熟悉",
+            "text": "他",
             "py": [
-              "shú",
-              "xī"
+              "tā"
             ],
-            "gloss": "be familiar with"
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "演",
+            "py": [
+              "yǎn"
+            ],
+            "gloss": "play a role"
           },
           {
             "kind": "word",
@@ -318,17 +352,34 @@
             "gloss": "links a description to a noun"
           },
           {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Iron Man",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "word",
-            "text": "演员",
+            "text": "吗",
             "py": [
-              "yǎn",
-              "yuán"
+              "ma"
             ],
-            "gloss": "actor"
+            "gloss": "question particle"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "？",
             "py": [],
             "gloss": ""
           }
@@ -350,16 +401,187 @@
             "gloss": ""
           },
           {
-            "kind": "name",
-            "text": "Robert Downey Jr.",
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "常常",
+            "py": [
+              "cháng",
+              "cháng"
+            ],
+            "gloss": "often"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "电影",
+            "py": [
+              "diàn",
+              "yǐng"
+            ],
+            "gloss": "film"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in"
+          },
+          {
+            "kind": "word",
+            "text": "帮助",
+            "py": [
+              "bāng",
+              "zhù"
+            ],
+            "gloss": "help"
+          },
+          {
+            "kind": "word",
+            "text": "别人",
+            "py": [
+              "bié",
+              "rén"
+            ],
+            "gloss": "other people"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
           {
-            "kind": "space",
-            "text": " ",
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "张",
+            "py": [
+              "zhāng"
+            ],
+            "gloss": "measure word for faces"
+          },
+          {
+            "kind": "word",
+            "text": "脸",
+            "py": [
+              "liǎn"
+            ],
+            "gloss": "face"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
             "py": [],
             "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
           },
           {
             "kind": "word",
@@ -384,78 +606,6 @@
               "shì"
             ],
             "gloss": "be"
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "常常",
-            "py": [
-              "cháng",
-              "cháng"
-            ],
-            "gloss": "often"
-          },
-          {
-            "kind": "word",
-            "text": "救",
-            "py": [
-              "jiù"
-            ],
-            "gloss": "save"
-          },
-          {
-            "kind": "word",
-            "text": "人",
-            "py": [
-              "rén"
-            ],
-            "gloss": "people"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "英雄",
-            "py": [
-              "yīng",
-              "xióng"
-            ],
-            "gloss": "hero"
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "name",
-            "text": "Iron Man",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "这",
-            "py": [
-              "zhè"
-            ],
-            "gloss": "this"
           },
           {
             "kind": "word",
@@ -463,61 +613,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one"
-          },
-          {
-            "kind": "word",
-            "text": "次",
-            "py": [
-              "cì"
-            ],
-            "gloss": "time, occasion"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "他",
-            "py": [
-              "tā"
-            ],
-            "gloss": "he, him"
-          },
-          {
-            "kind": "word",
-            "text": "却",
-            "py": [
-              "què"
-            ],
-            "gloss": "however"
-          },
-          {
-            "kind": "word",
-            "text": "演",
-            "py": [
-              "yǎn"
-            ],
-            "gloss": "play a role"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one"
+            "gloss": "one, a"
           },
           {
             "kind": "word",
@@ -529,88 +625,35 @@
           },
           {
             "kind": "word",
-            "text": "坏人",
+            "text": "很",
             "py": [
-              "huài",
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "坏",
+            "py": [
+              "huài"
+            ],
+            "gloss": "bad"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
               "rén"
             ],
-            "gloss": "villain"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "英雄",
-            "py": [
-              "yīng",
-              "xióng"
-            ],
-            "gloss": "hero"
-          },
-          {
-            "kind": "word",
-            "text": "们",
-            "py": [
-              "men"
-            ],
-            "gloss": "plural marker for people"
-          },
-          {
-            "kind": "word",
-            "text": "得",
-            "py": [
-              "děi"
-            ],
-            "gloss": "have to"
-          },
-          {
-            "kind": "word",
-            "text": "一起",
-            "py": [
-              "yì",
-              "qǐ"
-            ],
-            "gloss": "together"
-          },
-          {
-            "kind": "word",
-            "text": "想",
-            "py": [
-              "xiǎng"
-            ],
-            "gloss": "think of"
-          },
-          {
-            "kind": "word",
-            "text": "办法",
-            "py": [
-              "bàn",
-              "fǎ"
-            ],
-            "gloss": "way, solution"
-          },
-          {
-            "kind": "word",
-            "text": "打败",
-            "py": [
-              "dǎ",
-              "bài"
-            ],
-            "gloss": "defeat"
-          },
-          {
-            "kind": "word",
-            "text": "他",
-            "py": [
-              "tā"
-            ],
-            "gloss": "he, him"
+            "gloss": "people"
           },
           {
             "kind": "punct",
@@ -620,7 +663,7 @@
           }
         ]
       ],
-      "translation": "The new film Avengers: Doomsday opened in theaters.\nMany people went to see it this weekend.\nOne actor in the film is familiar to everyone.\nRobert Downey Jr. used to play\nIron Man, a hero who often saved people.\nThis time, though, he plays a villain.\nThe heroes have to work together to find a way to defeat him.",
+      "translation": "The new movie Avengers: Doomsday opened in theaters.\nThis weekend, many people went to the movies\nand discovered that Robert Downey Jr. was back.\nDo you remember when he played Iron Man?\nIn his earlier movies, he often helped others.\nNow we see the same familiar face,\nbut this time he plays a villain.",
       "focus": [
         {
           "term": "上映",
@@ -674,12 +717,11 @@
           ]
         },
         {
-          "term": "英雄",
+          "term": "演",
           "pinyin": [
-            "yīng",
-            "xióng"
+            "yǎn"
           ],
-          "meaning": "hero",
+          "meaning": "to play a role",
           "example": [
             {
               "kind": "word",
@@ -691,11 +733,36 @@
             },
             {
               "kind": "word",
-              "text": "是",
+              "text": "在",
               "py": [
-                "shì"
+                "zài"
               ],
-              "gloss": "be"
+              "gloss": "in, at"
+            },
+            {
+              "kind": "word",
+              "text": "电影",
+              "py": [
+                "diàn",
+                "yǐng"
+              ],
+              "gloss": "film"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in"
+            },
+            {
+              "kind": "word",
+              "text": "演",
+              "py": [
+                "yǎn"
+              ],
+              "gloss": "play a role"
             },
             {
               "kind": "word",
@@ -715,12 +782,12 @@
             },
             {
               "kind": "word",
-              "text": "英雄",
+              "text": "哥哥",
               "py": [
-                "yīng",
-                "xióng"
+                "gē",
+                "ge"
               ],
-              "gloss": "hero"
+              "gloss": "older brother"
             },
             {
               "kind": "punct",

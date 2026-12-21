@@ -31,19 +31,20 @@
       "gloss": "buy, acquire"
     },
     {
-      "kind": "word",
-      "text": "格陵兰岛",
-      "py": [
-        "gé",
-        "líng",
-        "lán",
-        "dǎo"
-      ],
-      "gloss": "Greenland"
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "name",
+      "text": "Greenland",
+      "py": [],
+      "gloss": ""
     }
   ],
   "date": "2026-01-21",
-  "teaser": "Trump wants the US to buy Greenland. The island’s prime minister says he would choose Denmark.",
+  "teaser": "Trump wants the US to buy Greenland. Greenland’s prime minister says he would choose Denmark.",
   "chapters": [
     {
       "title": [
@@ -77,45 +78,22 @@
           "gloss": "buy, acquire"
         },
         {
-          "kind": "word",
-          "text": "格陵兰岛",
-          "py": [
-            "gé",
-            "líng",
-            "lán",
-            "dǎo"
-          ],
-          "gloss": "Greenland"
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "name",
+          "text": "Greenland",
+          "py": [],
+          "gloss": ""
         }
       ],
       "english_title": "Trump Wants Greenland",
       "image": "01.webp",
       "lines": [
         [
-          {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
-          },
-          {
-            "kind": "word",
-            "text": "总统",
-            "py": [
-              "zǒng",
-              "tǒng"
-            ],
-            "gloss": "president"
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
           {
             "kind": "name",
             "text": "Trump",
@@ -138,6 +116,32 @@
           },
           {
             "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "make, allow"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
             "text": "买下",
             "py": [
               "mǎi",
@@ -146,75 +150,16 @@
             "gloss": "buy, acquire"
           },
           {
-            "kind": "word",
-            "text": "格陵兰岛",
-            "py": [
-              "gé",
-              "líng",
-              "lán",
-              "dǎo"
-            ],
-            "gloss": "Greenland"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
+            "kind": "space",
+            "text": " ",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "让",
-            "py": [
-              "ràng"
-            ],
-            "gloss": "make, allow"
           },
           {
-            "kind": "word",
-            "text": "它",
-            "py": [
-              "tā"
-            ],
-            "gloss": "it"
-          },
-          {
-            "kind": "word",
-            "text": "成为",
-            "py": [
-              "chéng",
-              "wéi"
-            ],
-            "gloss": "become"
-          },
-          {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "一部分",
-            "py": [
-              "yí",
-              "bù",
-              "fen"
-            ],
-            "gloss": "part of a whole"
+            "kind": "name",
+            "text": "Greenland",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "punct",
@@ -248,27 +193,21 @@
           },
           {
             "kind": "word",
-            "text": "这",
+            "text": "这个",
             "py": [
-              "zhè"
+              "zhè",
+              "ge"
             ],
             "gloss": "this"
           },
           {
             "kind": "word",
-            "text": "座",
+            "text": "地方",
             "py": [
-              "zuò"
+              "dì",
+              "fang"
             ],
-            "gloss": "measure word for islands"
-          },
-          {
-            "kind": "word",
-            "text": "岛",
-            "py": [
-              "dǎo"
-            ],
-            "gloss": "island"
+            "gloss": "places"
           },
           {
             "kind": "word",
@@ -279,13 +218,22 @@
             "gloss": "for, to"
           },
           {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -348,6 +296,24 @@
           },
           {
             "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "可以",
+            "py": [
+              "kě",
+              "yǐ"
+            ],
+            "gloss": "can"
+          },
+          {
+            "kind": "word",
             "text": "马上",
             "py": [
               "mǎ",
@@ -357,30 +323,77 @@
           },
           {
             "kind": "word",
-            "text": "开始",
+            "text": "坐",
             "py": [
-              "kāi",
-              "shǐ"
+              "zuò"
             ],
-            "gloss": "begin"
+            "gloss": "sit"
           },
           {
             "kind": "word",
-            "text": "谈判",
+            "text": "下来",
             "py": [
-              "tán",
-              "pàn"
+              "xià",
+              "lai"
             ],
-            "gloss": "negotiations"
+            "gloss": "down"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "talk"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuo"
+            ],
+            "gloss": "repeated for a brief discussion"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "件",
+            "py": [
+              "jiàn"
+            ],
+            "gloss": "measure word for matters"
+          },
+          {
+            "kind": "word",
+            "text": "事",
+            "py": [
+              "shì"
+            ],
+            "gloss": "matter, event"
           },
           {
             "kind": "punct",
-            "text": "，",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
         ],
         [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
           {
             "kind": "word",
             "text": "还",
@@ -396,6 +409,24 @@
               "shuō"
             ],
             "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -415,20 +446,12 @@
           },
           {
             "kind": "word",
-            "text": "用",
+            "text": "动武",
             "py": [
-              "yòng"
+              "dòng",
+              "wǔ"
             ],
-            "gloss": "use"
-          },
-          {
-            "kind": "word",
-            "text": "武力",
-            "py": [
-              "wǔ",
-              "lì"
-            ],
-            "gloss": "military force"
+            "gloss": "use force"
           },
           {
             "kind": "punct",
@@ -440,12 +463,12 @@
         [
           {
             "kind": "word",
-            "text": "可是",
+            "text": "那么",
             "py": [
-              "kě",
-              "shì"
+              "nà",
+              "me"
             ],
-            "gloss": "but"
+            "gloss": "then, in that case"
           },
           {
             "kind": "punct",
@@ -454,15 +477,16 @@
             "gloss": ""
           },
           {
-            "kind": "word",
-            "text": "格陵兰岛",
-            "py": [
-              "gé",
-              "líng",
-              "lán",
-              "dǎo"
-            ],
-            "gloss": "Greenland"
+            "kind": "name",
+            "text": "Greenland",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -474,12 +498,107 @@
           },
           {
             "kind": "word",
-            "text": "总理",
+            "text": "人",
             "py": [
-              "zǒng",
-              "lǐ"
+              "rén"
             ],
-            "gloss": "prime minister"
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "愿意",
+            "py": [
+              "yuàn",
+              "yì"
+            ],
+            "gloss": "be willing"
+          },
+          {
+            "kind": "word",
+            "text": "这样",
+            "py": [
+              "zhè",
+              "yàng"
+            ],
+            "gloss": "in this way"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Greenland",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Prime Minister Nielsen",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "long before"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "as early as"
           },
           {
             "kind": "word",
@@ -488,6 +607,14 @@
               "shuō"
             ],
             "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "marks a past experience"
           },
           {
             "kind": "punct",
@@ -508,63 +635,21 @@
           },
           {
             "kind": "word",
-            "text": "一定",
+            "text": "现在",
             "py": [
-              "yí",
-              "dìng"
-            ],
-            "gloss": "necessarily"
-          },
-          {
-            "kind": "word",
-            "text": "要",
-            "py": [
-              "yào"
-            ],
-            "gloss": "have to"
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
+              "xiàn",
               "zài"
             ],
-            "gloss": "in, at"
+            "gloss": "now"
           },
           {
             "kind": "word",
-            "text": "美国",
+            "text": "只能",
             "py": [
-              "měi",
-              "guó"
+              "zhǐ",
+              "néng"
             ],
-            "gloss": "United States"
-          },
-          {
-            "kind": "word",
-            "text": "和",
-            "py": [
-              "hé"
-            ],
-            "gloss": "and"
-          },
-          {
-            "kind": "word",
-            "text": "丹麦",
-            "py": [
-              "dān",
-              "mài"
-            ],
-            "gloss": "Denmark"
-          },
-          {
-            "kind": "word",
-            "text": "之间",
-            "py": [
-              "zhī",
-              "jiān"
-            ],
-            "gloss": "between"
+            "gloss": "can only"
           },
           {
             "kind": "word",
@@ -573,6 +658,31 @@
               "xuǎn"
             ],
             "gloss": "choose"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
           },
           {
             "kind": "punct",
@@ -601,21 +711,65 @@
           },
           {
             "kind": "word",
-            "text": "选择",
+            "text": "选",
             "py": [
-              "xuǎn",
-              "zé"
+              "xuǎn"
             ],
             "gloss": "choose"
           },
           {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Denmark",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "word",
-            "text": "丹麦",
+            "text": "不",
             "py": [
-              "dān",
-              "mài"
+              "bú"
             ],
-            "gloss": "Denmark"
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "will, would"
+          },
+          {
+            "kind": "word",
+            "text": "选",
+            "py": [
+              "xuǎn"
+            ],
+            "gloss": "choose"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "punct",
@@ -625,22 +779,49 @@
           }
         ]
       ],
-      "translation": "US President Trump wants to buy Greenland\nand make it part of the United States.\nHe said the island is very important to US security.\nHe wants talks to begin right away\nand said he would not use force.\nBut Greenland’s prime minister said\nthat if they had to choose between the US and Denmark,\nthey would choose Denmark.",
+      "translation": "Trump wants the US to buy Greenland.\nHe says it’s very important to US security.\nHe hopes everyone can sit down and talk about it right away.\nHe also says the US won’t use force.\nSo would the people of Greenland agree to this?\nGreenland’s Prime Minister Nielsen had already said\nthat if they could choose only one country right now,\nthey would choose Denmark over the US.",
       "focus": [
         {
-          "term": "岛",
+          "term": "买下",
           "pinyin": [
-            "dǎo"
+            "mǎi",
+            "xià"
           ],
-          "meaning": "island",
+          "meaning": "to buy and take ownership of",
           "example": [
             {
               "kind": "word",
-              "text": "我",
+              "text": "她",
               "py": [
-                "wǒ"
+                "tā"
               ],
-              "gloss": "I, me"
+              "gloss": "she"
+            },
+            {
+              "kind": "word",
+              "text": "买下",
+              "py": [
+                "mǎi",
+                "xià"
+              ],
+              "gloss": "buy, acquire"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "自己",
+              "py": [
+                "zì",
+                "jǐ"
+              ],
+              "gloss": "oneself"
             },
             {
               "kind": "word",
@@ -652,51 +833,20 @@
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "的",
               "py": [
-                "zài"
+                "de"
               ],
-              "gloss": "in, at"
+              "gloss": "links a description to a noun"
             },
             {
               "kind": "word",
-              "text": "一",
+              "text": "房子",
               "py": [
-                "yí"
+                "fáng",
+                "zi"
               ],
-              "gloss": "one"
-            },
-            {
-              "kind": "word",
-              "text": "座",
-              "py": [
-                "zuò"
-              ],
-              "gloss": "measure word for islands"
-            },
-            {
-              "kind": "word",
-              "text": "小",
-              "py": [
-                "xiǎo"
-              ],
-              "gloss": "small"
-            },
-            {
-              "kind": "word",
-              "text": "岛",
-              "py": [
-                "dǎo"
-              ],
-              "gloss": "island"
-            },
-            {
-              "kind": "word",
-              "text": "上",
-              "py": [
-                "shàng"
-              ],
-              "gloss": "on"
+              "gloss": "house"
             },
             {
               "kind": "punct",
@@ -707,48 +857,79 @@
           ]
         },
         {
-          "term": "谈判",
+          "term": "动武",
           "pinyin": [
-            "tán",
-            "pàn"
+            "dòng",
+            "wǔ"
           ],
-          "meaning": "negotiations",
+          "meaning": "to use force",
           "example": [
             {
               "kind": "word",
-              "text": "双方",
+              "text": "我们",
               "py": [
-                "shuāng",
-                "fāng"
+                "wǒ",
+                "men"
               ],
-              "gloss": "both sides"
+              "gloss": "we"
             },
             {
               "kind": "word",
-              "text": "明天",
+              "text": "可以",
               "py": [
-                "míng",
-                "tiān"
+                "kě",
+                "yǐ"
               ],
-              "gloss": "tomorrow"
+              "gloss": "can"
             },
             {
               "kind": "word",
-              "text": "开始",
+              "text": "坐",
               "py": [
-                "kāi",
-                "shǐ"
+                "zuò"
               ],
-              "gloss": "begin"
+              "gloss": "sit"
             },
             {
               "kind": "word",
-              "text": "谈判",
+              "text": "下来",
               "py": [
-                "tán",
-                "pàn"
+                "xià",
+                "lai"
               ],
-              "gloss": "negotiations"
+              "gloss": "down"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "py": [
+                "shuō"
+              ],
+              "gloss": "say"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "不要",
+              "py": [
+                "bú",
+                "yào"
+              ],
+              "gloss": "do not"
+            },
+            {
+              "kind": "word",
+              "text": "动武",
+              "py": [
+                "dòng",
+                "wǔ"
+              ],
+              "gloss": "use force"
             },
             {
               "kind": "punct",

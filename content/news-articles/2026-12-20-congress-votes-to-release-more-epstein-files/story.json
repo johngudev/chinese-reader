@@ -2,49 +2,74 @@
   "english_title": "Congress Votes to Release More Epstein Files",
   "title": [
     {
-      "kind": "word",
-      "text": "美国",
-      "py": [
-        "měi",
-        "guó"
-      ],
-      "gloss": "United States"
+      "kind": "name",
+      "text": "US Congress",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
     },
     {
       "kind": "word",
-      "text": "国会",
+      "text": "决定",
       "py": [
-        "guó",
-        "huì"
+        "jué",
+        "dìng"
       ],
-      "gloss": "Congress"
+      "gloss": "decide"
     },
     {
       "kind": "word",
-      "text": "要求",
+      "text": "让",
       "py": [
-        "yāo",
-        "qiú"
+        "ràng"
       ],
-      "gloss": "require"
+      "gloss": "make, allow"
     },
     {
       "kind": "word",
-      "text": "公开",
+      "text": "大家",
       "py": [
-        "gōng",
-        "kāi"
+        "dà",
+        "jiā"
       ],
-      "gloss": "make public"
+      "gloss": "everyone"
     },
     {
       "kind": "word",
-      "text": "更多",
+      "text": "看",
       "py": [
-        "gèng",
-        "duō"
+        "kàn"
+      ],
+      "gloss": "watch"
+    },
+    {
+      "kind": "word",
+      "text": "更",
+      "py": [
+        "gèng"
       ],
       "gloss": "more"
+    },
+    {
+      "kind": "word",
+      "text": "多",
+      "py": [
+        "duō"
+      ],
+      "gloss": "many, much"
+    },
+    {
+      "kind": "word",
+      "text": "和",
+      "py": [
+        "hé"
+      ],
+      "gloss": "with"
     },
     {
       "kind": "space",
@@ -66,11 +91,20 @@
     },
     {
       "kind": "word",
-      "text": "案",
+      "text": "有关",
       "py": [
-        "àn"
+        "yǒu",
+        "guān"
       ],
-      "gloss": "case"
+      "gloss": "related to"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
     },
     {
       "kind": "word",
@@ -83,54 +117,79 @@
     }
   ],
   "date": "2026-12-20",
-  "teaser": "The president said no. A second vote in Congress made the bill law the very next day.",
+  "teaser": "Trump vetoed a bill to release more Epstein files. The next day, Congress voted again.",
   "chapters": [
     {
       "title": [
         {
-          "kind": "word",
-          "text": "美国",
-          "py": [
-            "měi",
-            "guó"
-          ],
-          "gloss": "United States"
+          "kind": "name",
+          "text": "US Congress",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
         },
         {
           "kind": "word",
-          "text": "国会",
+          "text": "决定",
           "py": [
-            "guó",
-            "huì"
+            "jué",
+            "dìng"
           ],
-          "gloss": "Congress"
+          "gloss": "decide"
         },
         {
           "kind": "word",
-          "text": "要求",
+          "text": "让",
           "py": [
-            "yāo",
-            "qiú"
+            "ràng"
           ],
-          "gloss": "require"
+          "gloss": "make, allow"
         },
         {
           "kind": "word",
-          "text": "公开",
+          "text": "大家",
           "py": [
-            "gōng",
-            "kāi"
+            "dà",
+            "jiā"
           ],
-          "gloss": "make public"
+          "gloss": "everyone"
         },
         {
           "kind": "word",
-          "text": "更多",
+          "text": "看",
           "py": [
-            "gèng",
-            "duō"
+            "kàn"
+          ],
+          "gloss": "watch"
+        },
+        {
+          "kind": "word",
+          "text": "更",
+          "py": [
+            "gèng"
           ],
           "gloss": "more"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "py": [
+            "duō"
+          ],
+          "gloss": "many, much"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "py": [
+            "hé"
+          ],
+          "gloss": "with"
         },
         {
           "kind": "space",
@@ -152,11 +211,20 @@
         },
         {
           "kind": "word",
-          "text": "案",
+          "text": "有关",
           "py": [
-            "àn"
+            "yǒu",
+            "guān"
           ],
-          "gloss": "case"
+          "gloss": "related to"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
         },
         {
           "kind": "word",
@@ -173,108 +241,74 @@
       "lines": [
         [
           {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
-          },
-          {
-            "kind": "word",
-            "text": "国会",
-            "py": [
-              "guó",
-              "huì"
-            ],
-            "gloss": "Congress"
-          },
-          {
-            "kind": "word",
-            "text": "通过",
-            "py": [
-              "tōng",
-              "guò"
-            ],
-            "gloss": "pass a bill"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one"
-          },
-          {
-            "kind": "word",
-            "text": "项",
-            "py": [
-              "xiàng"
-            ],
-            "gloss": "measure word for proposals"
-          },
-          {
-            "kind": "word",
-            "text": "法案",
-            "py": [
-              "fǎ",
-              "àn"
-            ],
-            "gloss": "bill"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
+            "kind": "name",
+            "text": "US Congress",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
-            "kind": "word",
-            "text": "要求",
-            "py": [
-              "yāo",
-              "qiú"
-            ],
-            "gloss": "require"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
-            "text": "政府",
+            "text": "决定",
             "py": [
-              "zhèng",
-              "fǔ"
+              "jué",
+              "dìng"
             ],
-            "gloss": "government"
+            "gloss": "decide"
           },
           {
             "kind": "word",
-            "text": "公开",
+            "text": "让",
             "py": [
-              "gōng",
-              "kāi"
+              "ràng"
             ],
-            "gloss": "make public"
+            "gloss": "make, allow"
           },
           {
             "kind": "word",
-            "text": "更多",
+            "text": "大家",
             "py": [
-              "gèng",
-              "duō"
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "indicates the result of seeing"
+          },
+          {
+            "kind": "word",
+            "text": "更",
+            "py": [
+              "gèng"
             ],
             "gloss": "more"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
           }
         ],
         [
@@ -303,14 +337,6 @@
             "text": " ",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "案",
-            "py": [
-              "àn"
-            ],
-            "gloss": "case"
           },
           {
             "kind": "word",
@@ -347,21 +373,6 @@
         ],
         [
           {
-            "kind": "word",
-            "text": "总统",
-            "py": [
-              "zǒng",
-              "tǒng"
-            ],
-            "gloss": "president"
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "name",
             "text": "Trump",
             "py": [],
@@ -375,45 +386,38 @@
           },
           {
             "kind": "word",
-            "text": "否决",
+            "text": "不",
             "py": [
-              "fǒu",
-              "jué"
+              "bù"
             ],
-            "gloss": "veto"
+            "gloss": "not"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "同意",
             "py": [
-              "le"
+              "tóng",
+              "yì"
             ],
-            "gloss": "marks a completed action"
+            "gloss": "agree"
           },
           {
             "kind": "word",
-            "text": "这",
+            "text": "这个",
             "py": [
-              "zhè"
+              "zhè",
+              "ge"
             ],
             "gloss": "this"
           },
           {
             "kind": "word",
-            "text": "项",
+            "text": "决定",
             "py": [
-              "xiàng"
+              "jué",
+              "dìng"
             ],
-            "gloss": "measure word for proposals"
-          },
-          {
-            "kind": "word",
-            "text": "法案",
-            "py": [
-              "fǎ",
-              "àn"
-            ],
-            "gloss": "bill"
+            "gloss": "decision"
           },
           {
             "kind": "punct",
@@ -425,13 +429,27 @@
         [
           {
             "kind": "word",
-            "text": "第二天",
+            "text": "第",
             "py": [
-              "dì",
-              "èr",
+              "dì"
+            ],
+            "gloss": "ordinal marker"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "the next day"
+            "gloss": "day"
           },
           {
             "kind": "punct",
@@ -440,22 +458,16 @@
             "gloss": ""
           },
           {
-            "kind": "word",
-            "text": "国会",
-            "py": [
-              "guó",
-              "huì"
-            ],
-            "gloss": "Congress"
+            "kind": "name",
+            "text": "US Congress",
+            "py": [],
+            "gloss": ""
           },
           {
-            "kind": "word",
-            "text": "两院",
-            "py": [
-              "liǎng",
-              "yuàn"
-            ],
-            "gloss": "both houses"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -492,113 +504,146 @@
         [
           {
             "kind": "word",
-            "text": "两院",
+            "text": "在",
             "py": [
-              "liǎng",
-              "yuàn"
+              "zài"
             ],
-            "gloss": "both houses"
+            "gloss": "in, at"
           },
           {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "all"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
+          {
+            "kind": "name",
+            "text": "US House of Representatives",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "有",
             "py": [
               "yǒu"
             ],
-            "gloss": "there is"
+            "gloss": "there were"
           },
           {
             "kind": "word",
-            "text": "超过",
+            "text": "四",
             "py": [
-              "chāo",
-              "guò"
+              "sì"
             ],
-            "gloss": "more than"
+            "gloss": "four"
           },
           {
             "kind": "word",
-            "text": "三",
+            "text": "百",
             "py": [
-              "sān"
+              "bǎi"
             ],
-            "gloss": "three"
+            "gloss": "hundred"
           },
           {
             "kind": "word",
-            "text": "分之",
+            "text": "一",
             "py": [
-              "fēn",
-              "zhī"
+              "yī"
             ],
-            "gloss": "out of, fraction marker"
+            "gloss": "one"
           },
           {
             "kind": "word",
-            "text": "二",
+            "text": "十",
             "py": [
-              "èr"
+              "shí"
             ],
-            "gloss": "two"
+            "gloss": "ten"
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "五",
             "py": [
-              "de"
+              "wǔ"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "five"
           },
           {
             "kind": "word",
-            "text": "议员",
+            "text": "人",
             "py": [
-              "yì",
-              "yuán"
+              "rén"
             ],
-            "gloss": "members of Congress"
+            "gloss": "people"
           },
           {
             "kind": "word",
-            "text": "支持",
+            "text": "同意",
             "py": [
-              "zhī",
-              "chí"
+              "tóng",
+              "yì"
             ],
-            "gloss": "support"
+            "gloss": "agree"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only"
           },
           {
             "kind": "word",
-            "text": "这",
+            "text": "五",
             "py": [
-              "zhè"
+              "wǔ"
             ],
-            "gloss": "this"
+            "gloss": "five"
           },
           {
             "kind": "word",
-            "text": "项",
+            "text": "人",
             "py": [
-              "xiàng"
+              "rén"
             ],
-            "gloss": "measure word for proposals"
+            "gloss": "people"
           },
           {
             "kind": "word",
-            "text": "法案",
+            "text": "不",
             "py": [
-              "fǎ",
-              "àn"
+              "bù"
             ],
-            "gloss": "bill"
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "同意",
+            "py": [
+              "tóng",
+              "yì"
+            ],
+            "gloss": "agree"
           },
           {
             "kind": "punct",
@@ -610,54 +655,283 @@
         [
           {
             "kind": "word",
-            "text": "法案",
+            "text": "在",
             "py": [
-              "fǎ",
-              "àn"
+              "zài"
             ],
-            "gloss": "bill"
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US Senate",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
-            "text": "就",
+            "text": "有",
             "py": [
-              "jiù"
+              "yǒu"
             ],
-            "gloss": "then"
+            "gloss": "there were"
           },
           {
             "kind": "word",
-            "text": "这样",
+            "text": "九",
             "py": [
-              "zhè",
-              "yàng"
+              "jiǔ"
             ],
-            "gloss": "in this way"
+            "gloss": "nine"
           },
           {
             "kind": "word",
-            "text": "成",
+            "text": "十",
             "py": [
-              "chéng"
+              "shí"
             ],
-            "gloss": "become"
+            "gloss": "ten"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "八",
             "py": [
-              "le"
+              "bā"
             ],
-            "gloss": "marks a completed action"
+            "gloss": "eight"
           },
           {
             "kind": "word",
-            "text": "法律",
+            "text": "人",
             "py": [
-              "fǎ",
-              "lǜ"
+              "rén"
             ],
-            "gloss": "law"
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "同意",
+            "py": [
+              "tóng",
+              "yì"
+            ],
+            "gloss": "agree"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "同意",
+            "py": [
+              "tóng",
+              "yì"
+            ],
+            "gloss": "agree"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "最后",
+            "py": [
+              "zuì",
+              "hòu"
+            ],
+            "gloss": "in the end"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "US Department of Justice",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "děi"
+            ],
+            "gloss": "have to"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "make, allow"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "indicates the result of seeing"
+          },
+          {
+            "kind": "word",
+            "text": "更",
+            "py": [
+              "gèng"
+            ],
+            "gloss": "more"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "with"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Epstein",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有关",
+            "py": [
+              "yǒu",
+              "guān"
+            ],
+            "gloss": "related to"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "文件",
+            "py": [
+              "wén",
+              "jiàn"
+            ],
+            "gloss": "documents"
           },
           {
             "kind": "punct",
@@ -667,50 +941,31 @@
           }
         ]
       ],
-      "translation": "The U.S. Congress passed a bill\nrequiring the government to release more documents\nrelated to the Epstein case.\nPresident Trump vetoed the bill.\nThe next day, both houses of Congress voted again.\nIn each house, more than two-thirds of the members supported the bill.\nThat’s how the bill became law.",
+      "translation": "The US Congress decided to let the public see more\ndocuments related to Epstein.\nTrump opposed the decision.\nThe next day, Congress voted again.\nIn the US House of Representatives,\n415 voted in favor\nand only five voted against.\nIn the US Senate, 98 voted in favor\nand only one voted against.\nIn the end, the US Department of Justice still had to let the public\nsee more documents related to Epstein.",
       "focus": [
         {
-          "term": "公开",
+          "term": "文件",
           "pinyin": [
-            "gōng",
-            "kāi"
+            "wén",
+            "jiàn"
           ],
-          "meaning": "to make public",
+          "meaning": "document",
           "example": [
             {
               "kind": "word",
-              "text": "政府",
+              "text": "请",
               "py": [
-                "zhèng",
-                "fǔ"
+                "qǐng"
               ],
-              "gloss": "government"
+              "gloss": "please"
             },
             {
               "kind": "word",
-              "text": "已经",
+              "text": "把",
               "py": [
-                "yǐ",
-                "jīng"
+                "bǎ"
               ],
-              "gloss": "already"
-            },
-            {
-              "kind": "word",
-              "text": "公开",
-              "py": [
-                "gōng",
-                "kāi"
-              ],
-              "gloss": "make public"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action"
+              "gloss": "marks the object being moved"
             },
             {
               "kind": "word",
@@ -720,6 +975,32 @@
                 "jiàn"
               ],
               "gloss": "documents"
+            },
+            {
+              "kind": "word",
+              "text": "送",
+              "py": [
+                "sòng"
+              ],
+              "gloss": "send"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "py": [
+                "dào"
+              ],
+              "gloss": "to, reach"
+            },
+            {
+              "kind": "word",
+              "text": "办公室",
+              "py": [
+                "bàn",
+                "gōng",
+                "shì"
+              ],
+              "gloss": "office"
             },
             {
               "kind": "punct",

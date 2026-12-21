@@ -15,15 +15,6 @@
     },
     {
       "kind": "word",
-      "text": "峰会",
-      "py": [
-        "fēng",
-        "huì"
-      ],
-      "gloss": "summit"
-    },
-    {
-      "kind": "word",
       "text": "在",
       "py": [
         "zài"
@@ -50,16 +41,16 @@
     },
     {
       "kind": "word",
-      "text": "举行",
+      "text": "开会",
       "py": [
-        "jǔ",
-        "xíng"
+        "kāi",
+        "huì"
       ],
-      "gloss": "hold an event"
+      "gloss": "hold a meeting"
     }
   ],
   "date": "2026-12-20",
-  "teaser": "World leaders gathered in Miami for two days of talks on trade and the war in Ukraine.",
+  "teaser": "World leaders met in Miami for two days of talks about trade, Ukraine and AI.",
   "chapters": [
     {
       "title": [
@@ -74,15 +65,6 @@
           "text": " ",
           "py": [],
           "gloss": ""
-        },
-        {
-          "kind": "word",
-          "text": "峰会",
-          "py": [
-            "fēng",
-            "huì"
-          ],
-          "gloss": "summit"
         },
         {
           "kind": "word",
@@ -112,12 +94,12 @@
         },
         {
           "kind": "word",
-          "text": "举行",
+          "text": "开会",
           "py": [
-            "jǔ",
-            "xíng"
+            "kāi",
+            "huì"
           ],
-          "gloss": "hold an event"
+          "gloss": "hold a meeting"
         }
       ],
       "english_title": "G20 Leaders Meet in Miami",
@@ -126,21 +108,28 @@
         [
           {
             "kind": "word",
-            "text": "世界",
+            "text": "很",
             "py": [
-              "shì",
-              "jiè"
+              "hěn"
             ],
-            "gloss": "world"
+            "gloss": "very, used with 多 to mean many"
           },
           {
             "kind": "word",
-            "text": "各地",
+            "text": "多",
             "py": [
-              "gè",
-              "dì"
+              "duō"
             ],
-            "gloss": "various places"
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
           },
           {
             "kind": "word",
@@ -162,21 +151,11 @@
           },
           {
             "kind": "word",
-            "text": "来到",
+            "text": "到",
             "py": [
-              "lái",
               "dào"
             ],
-            "gloss": "arrive in"
-          },
-          {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
+            "gloss": "go to"
           },
           {
             "kind": "space",
@@ -191,13 +170,11 @@
             "gloss": ""
           },
           {
-            "kind": "punct",
-            "text": "，",
+            "kind": "space",
+            "text": " ",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "参加",
@@ -206,40 +183,6 @@
               "jiā"
             ],
             "gloss": "attend"
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "in, at"
-          },
-          {
-            "kind": "word",
-            "text": "这里",
-            "py": [
-              "zhè",
-              "lǐ"
-            ],
-            "gloss": "here"
-          },
-          {
-            "kind": "word",
-            "text": "举行",
-            "py": [
-              "jǔ",
-              "xíng"
-            ],
-            "gloss": "hold an event"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
           },
           {
             "kind": "space",
@@ -261,12 +204,12 @@
           },
           {
             "kind": "word",
-            "text": "峰会",
+            "text": "会议",
             "py": [
-              "fēng",
-              "huì"
+              "huì",
+              "yì"
             ],
-            "gloss": "summit"
+            "gloss": "meeting"
           },
           {
             "kind": "punct",
@@ -278,21 +221,11 @@
         [
           {
             "kind": "word",
-            "text": "大家",
+            "text": "会",
             "py": [
-              "dà",
-              "jiā"
+              "huì"
             ],
-            "gloss": "everyone"
-          },
-          {
-            "kind": "word",
-            "text": "一起",
-            "py": [
-              "yì",
-              "qǐ"
-            ],
-            "gloss": "together"
+            "gloss": "meeting"
           },
           {
             "kind": "word",
@@ -327,28 +260,35 @@
             "gloss": "days"
           },
           {
-            "kind": "word",
-            "text": "会",
-            "py": [
-              "huì"
-            ],
-            "gloss": "meeting"
-          },
-          {
             "kind": "punct",
-            "text": "，",
+            "text": "。",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
-            "text": "谈",
+            "text": "大家",
             "py": [
-              "tán"
+              "dà",
+              "jiā"
             ],
-            "gloss": "discuss"
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "introduces a topic"
           },
           {
             "kind": "word",
@@ -360,21 +300,61 @@
           },
           {
             "kind": "word",
-            "text": "各国",
+            "text": "一",
             "py": [
-              "gè",
-              "guó"
+              "yí"
             ],
-            "gloss": "various countries"
+            "gloss": "one, a"
           },
           {
             "kind": "word",
-            "text": "之间",
+            "text": "个",
             "py": [
-              "zhī",
-              "jiān"
+              "ge"
             ],
-            "gloss": "between"
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "问题",
+            "py": [
+              "wèn",
+              "tí"
+            ],
+            "gloss": "question"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
           },
           {
             "kind": "word",
@@ -386,21 +366,133 @@
           },
           {
             "kind": "word",
-            "text": "贸易",
+            "text": "公司",
             "py": [
-              "mào",
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company"
+          },
+          {
+            "kind": "word",
+            "text": "怎样",
+            "py": [
+              "zěn",
+              "yàng"
+            ],
+            "gloss": "how"
+          },
+          {
+            "kind": "word",
+            "text": "才",
+            "py": [
+              "cái"
+            ],
+            "gloss": "only then"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "word",
+            "text": "更",
+            "py": [
+              "gèng"
+            ],
+            "gloss": "more"
+          },
+          {
+            "kind": "word",
+            "text": "容易",
+            "py": [
+              "róng",
               "yì"
             ],
-            "gloss": "trade"
+            "gloss": "easy"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a verb"
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "marks the object being moved"
+          },
+          {
+            "kind": "word",
+            "text": "东西",
+            "py": [
+              "dōng",
+              "xi"
+            ],
+            "gloss": "goods, things"
+          },
+          {
+            "kind": "word",
+            "text": "卖",
+            "py": [
+              "mài"
+            ],
+            "gloss": "sell"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "别的",
+            "py": [
+              "bié",
+              "de"
+            ],
+            "gloss": "other"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
           },
           {
             "kind": "punct",
-            "text": "，",
+            "text": "？",
             "py": [],
             "gloss": ""
           }
         ],
         [
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they"
+          },
           {
             "kind": "word",
             "text": "也",
@@ -411,11 +503,19 @@
           },
           {
             "kind": "word",
-            "text": "谈",
+            "text": "说",
             "py": [
-              "tán"
+              "shuō"
             ],
-            "gloss": "discuss"
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "introduces a topic"
           },
           {
             "kind": "word",
@@ -426,14 +526,22 @@
             "gloss": "marks a completed action"
           },
           {
-            "kind": "word",
-            "text": "乌克兰",
-            "py": [
-              "wū",
-              "kè",
-              "lán"
-            ],
-            "gloss": "Ukraine"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Ukraine",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -461,30 +569,6 @@
         ],
         [
           {
-            "kind": "word",
-            "text": "美国",
-            "py": [
-              "měi",
-              "guó"
-            ],
-            "gloss": "United States"
-          },
-          {
-            "kind": "word",
-            "text": "总统",
-            "py": [
-              "zǒng",
-              "tǒng"
-            ],
-            "gloss": "president"
-          },
-          {
-            "kind": "space",
-            "text": " ",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "name",
             "text": "Trump",
             "py": [],
@@ -502,27 +586,7 @@
             "py": [
               "hé"
             ],
-            "gloss": "with"
-          },
-          {
-            "kind": "word",
-            "text": "中国",
-            "py": [
-              "zhōng",
-              "guó"
-            ],
-            "gloss": "China"
-          },
-          {
-            "kind": "word",
-            "text": "国家主席",
-            "py": [
-              "guó",
-              "jiā",
-              "zhǔ",
-              "xí"
-            ],
-            "gloss": "president of China"
+            "gloss": "and"
           },
           {
             "kind": "space",
@@ -535,9 +599,21 @@
             "text": "Xi Jinping",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
           {
             "kind": "word",
             "text": "在",
@@ -548,27 +624,21 @@
           },
           {
             "kind": "word",
-            "text": "会",
+            "text": "这里",
             "py": [
-              "huì"
+              "zhè",
+              "lǐ"
             ],
-            "gloss": "meeting"
+            "gloss": "here"
           },
           {
             "kind": "word",
-            "text": "上",
+            "text": "见面",
             "py": [
-              "shàng"
+              "jiàn",
+              "miàn"
             ],
-            "gloss": "at"
-          },
-          {
-            "kind": "word",
-            "text": "见",
-            "py": [
-              "jiàn"
-            ],
-            "gloss": "see, meet"
+            "gloss": "meet"
           },
           {
             "kind": "word",
@@ -577,14 +647,6 @@
               "le"
             ],
             "gloss": "marks a completed action"
-          },
-          {
-            "kind": "word",
-            "text": "面",
-            "py": [
-              "miàn"
-            ],
-            "gloss": "face, as in meet in person"
           },
           {
             "kind": "punct",
@@ -621,13 +683,42 @@
             "gloss": ""
           },
           {
+            "kind": "name",
+            "text": "US",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "word",
-            "text": "两国",
+            "text": "和",
             "py": [
-              "liǎng",
-              "guó"
+              "hé"
             ],
-            "gloss": "both countries"
+            "gloss": "and"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "China",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -639,40 +730,33 @@
           },
           {
             "kind": "word",
-            "text": "在",
+            "text": "一起",
             "py": [
-              "zài"
+              "yì",
+              "qǐ"
             ],
-            "gloss": "in, at"
+            "gloss": "together"
           },
           {
             "kind": "word",
-            "text": "人工智能",
+            "text": "发展",
             "py": [
-              "rén",
-              "gōng",
-              "zhì",
-              "néng"
+              "fā",
+              "zhǎn"
             ],
-            "gloss": "artificial intelligence"
+            "gloss": "develop"
           },
           {
-            "kind": "word",
-            "text": "方面",
-            "py": [
-              "fāng",
-              "miàn"
-            ],
-            "gloss": "area, field"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
-            "kind": "word",
-            "text": "合作",
-            "py": [
-              "hé",
-              "zuò"
-            ],
-            "gloss": "cooperate"
+            "kind": "name",
+            "text": "AI",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "punct",
@@ -682,84 +766,32 @@
           }
         ]
       ],
-      "translation": "Leaders from around the world came to Miami in the United States\nto attend the G20 summit held there.\nThey spent two days in meetings,\ndiscussing trade between countries\nand the war in Ukraine.\nU.S. President Trump and Chinese President Xi Jinping\nmet at the summit.\nTrump said the two countries would work together on artificial intelligence.",
+      "translation": "Leaders from many countries came to Miami for the G20 meeting.\nThe meeting lasted two days. The leaders discussed this question.\nHow could companies in one country more easily\nsell goods to other countries?\nThe leaders also talked about the war in Ukraine.\nTrump and Xi Jinping met there, too.\nTrump said the US and China would work together on AI.",
       "focus": [
         {
-          "term": "举行",
+          "term": "领导人",
           "pinyin": [
-            "jǔ",
-            "xíng"
+            "lǐng",
+            "dǎo",
+            "rén"
           ],
-          "meaning": "to hold an event",
+          "meaning": "leader",
           "example": [
             {
               "kind": "word",
-              "text": "学校",
+              "text": "两",
               "py": [
-                "xué",
-                "xiào"
+                "liǎng"
               ],
-              "gloss": "school"
+              "gloss": "two"
             },
             {
               "kind": "word",
-              "text": "明天",
+              "text": "位",
               "py": [
-                "míng",
-                "tiān"
+                "wèi"
               ],
-              "gloss": "tomorrow"
-            },
-            {
-              "kind": "word",
-              "text": "举行",
-              "py": [
-                "jǔ",
-                "xíng"
-              ],
-              "gloss": "hold an event"
-            },
-            {
-              "kind": "word",
-              "text": "比赛",
-              "py": [
-                "bǐ",
-                "sài"
-              ],
-              "gloss": "competition"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "贸易",
-          "pinyin": [
-            "mào",
-            "yì"
-          ],
-          "meaning": "trade",
-          "example": [
-            {
-              "kind": "word",
-              "text": "两国",
-              "py": [
-                "liǎng",
-                "guó"
-              ],
-              "gloss": "both countries"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
+              "gloss": "polite measure word for people"
             },
             {
               "kind": "word",
@@ -773,11 +805,29 @@
             },
             {
               "kind": "word",
-              "text": "谈",
+              "text": "在",
               "py": [
-                "tán"
+                "zài"
               ],
-              "gloss": "discuss"
+              "gloss": "in, at"
+            },
+            {
+              "kind": "word",
+              "text": "这里",
+              "py": [
+                "zhè",
+                "lǐ"
+              ],
+              "gloss": "here"
+            },
+            {
+              "kind": "word",
+              "text": "见面",
+              "py": [
+                "jiàn",
+                "miàn"
+              ],
+              "gloss": "meet"
             },
             {
               "kind": "word",
@@ -788,13 +838,73 @@
               "gloss": "marks a completed action"
             },
             {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "战争",
+          "pinyin": [
+            "zhàn",
+            "zhēng"
+          ],
+          "meaning": "war",
+          "example": [
+            {
               "kind": "word",
-              "text": "贸易",
+              "text": "大家",
               "py": [
-                "mào",
-                "yì"
+                "dà",
+                "jiā"
               ],
-              "gloss": "trade"
+              "gloss": "everyone"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "py": [
+                "dōu"
+              ],
+              "gloss": "all"
+            },
+            {
+              "kind": "word",
+              "text": "希望",
+              "py": [
+                "xī",
+                "wàng"
+              ],
+              "gloss": "hope"
+            },
+            {
+              "kind": "word",
+              "text": "战争",
+              "py": [
+                "zhàn",
+                "zhēng"
+              ],
+              "gloss": "war"
+            },
+            {
+              "kind": "word",
+              "text": "马上",
+              "py": [
+                "mǎ",
+                "shàng"
+              ],
+              "gloss": "right away"
+            },
+            {
+              "kind": "word",
+              "text": "结束",
+              "py": [
+                "jié",
+                "shù"
+              ],
+              "gloss": "end"
             },
             {
               "kind": "punct",

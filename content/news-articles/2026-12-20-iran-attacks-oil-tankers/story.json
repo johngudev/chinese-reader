@@ -2,13 +2,16 @@
   "english_title": "Iran Attacks Oil Tankers",
   "title": [
     {
-      "kind": "word",
-      "text": "伊朗",
-      "py": [
-        "yī",
-        "lǎng"
-      ],
-      "gloss": "Iran"
+      "kind": "name",
+      "text": "Iran",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
     },
     {
       "kind": "word",
@@ -21,12 +24,44 @@
     },
     {
       "kind": "word",
-      "text": "油轮",
+      "text": "了",
       "py": [
-        "yóu",
-        "lún"
+        "le"
       ],
-      "gloss": "oil tanker"
+      "gloss": "marks a completed action"
+    },
+    {
+      "kind": "word",
+      "text": "送",
+      "py": [
+        "sòng"
+      ],
+      "gloss": "send"
+    },
+    {
+      "kind": "word",
+      "text": "石油",
+      "py": [
+        "shí",
+        "yóu"
+      ],
+      "gloss": "oil, petroleum"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "船",
+      "py": [
+        "chuán"
+      ],
+      "gloss": "ship"
     }
   ],
   "date": "2026-12-20",
@@ -35,13 +70,16 @@
     {
       "title": [
         {
-          "kind": "word",
-          "text": "伊朗",
-          "py": [
-            "yī",
-            "lǎng"
-          ],
-          "gloss": "Iran"
+          "kind": "name",
+          "text": "Iran",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
         },
         {
           "kind": "word",
@@ -54,12 +92,44 @@
         },
         {
           "kind": "word",
-          "text": "油轮",
+          "text": "了",
           "py": [
-            "yóu",
-            "lún"
+            "le"
           ],
-          "gloss": "oil tanker"
+          "gloss": "marks a completed action"
+        },
+        {
+          "kind": "word",
+          "text": "送",
+          "py": [
+            "sòng"
+          ],
+          "gloss": "send"
+        },
+        {
+          "kind": "word",
+          "text": "石油",
+          "py": [
+            "shí",
+            "yóu"
+          ],
+          "gloss": "oil, petroleum"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "船",
+          "py": [
+            "chuán"
+          ],
+          "gloss": "ship"
         }
       ],
       "english_title": "Iran Attacks Oil Tankers",
@@ -67,13 +137,16 @@
       "lines": [
         [
           {
-            "kind": "word",
-            "text": "伊朗",
-            "py": [
-              "yī",
-              "lǎng"
-            ],
-            "gloss": "Iran"
+            "kind": "name",
+            "text": "Iran",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -84,13 +157,22 @@
             "gloss": "in, at"
           },
           {
-            "kind": "word",
-            "text": "中东",
-            "py": [
-              "zhōng",
-              "dōng"
-            ],
-            "gloss": "Middle East"
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Middle East",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -111,37 +193,36 @@
           },
           {
             "kind": "word",
-            "text": "至少",
+            "text": "送",
             "py": [
-              "zhì",
-              "shǎo"
+              "sòng"
             ],
-            "gloss": "at least"
+            "gloss": "send"
           },
           {
             "kind": "word",
-            "text": "八",
+            "text": "石油",
             "py": [
-              "bā"
+              "shí",
+              "yóu"
             ],
-            "gloss": "eight"
+            "gloss": "oil, petroleum"
           },
           {
             "kind": "word",
-            "text": "艘",
+            "text": "的",
             "py": [
-              "sōu"
+              "de"
             ],
-            "gloss": "measure word for ships"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "word",
-            "text": "油轮",
+            "text": "船",
             "py": [
-              "yóu",
-              "lún"
+              "chuán"
             ],
-            "gloss": "oil tanker"
+            "gloss": "ship"
           },
           {
             "kind": "punct",
@@ -153,35 +234,53 @@
         [
           {
             "kind": "word",
-            "text": "据",
+            "text": "有",
             "py": [
-              "jù"
+              "yǒu"
             ],
-            "gloss": "according to"
+            "gloss": "there is"
           },
           {
             "kind": "word",
-            "text": "报道",
+            "text": "多少",
             "py": [
-              "bào",
+              "duō",
+              "shao"
+            ],
+            "gloss": "how many"
+          },
+          {
+            "kind": "word",
+            "text": "条",
+            "py": [
+              "tiáo"
+            ],
+            "gloss": "measure word for boats"
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "ship"
+          },
+          {
+            "kind": "word",
+            "text": "受到",
+            "py": [
+              "shòu",
               "dào"
             ],
-            "gloss": "reports"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "gloss": "be subjected to"
           },
           {
             "kind": "word",
-            "text": "这些",
+            "text": "了",
             "py": [
-              "zhè",
-              "xiē"
+              "le"
             ],
-            "gloss": "these"
+            "gloss": "marks a completed action"
           },
           {
             "kind": "word",
@@ -191,26 +290,23 @@
               "jī"
             ],
             "gloss": "attack"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "all"
-          },
-          {
-            "kind": "word",
-            "text": "发生",
-            "py": [
-              "fā",
-              "shēng"
-            ],
-            "gloss": "happen, occur"
-          },
           {
             "kind": "word",
             "text": "在",
@@ -218,15 +314,6 @@
               "zài"
             ],
             "gloss": "in, at"
-          },
-          {
-            "kind": "word",
-            "text": "短短",
-            "py": [
-              "duǎn",
-              "duǎn"
-            ],
-            "gloss": "just, as little as"
           },
           {
             "kind": "word",
@@ -254,6 +341,14 @@
           },
           {
             "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "measure word for hours"
+          },
+          {
+            "kind": "word",
             "text": "小时",
             "py": [
               "xiǎo",
@@ -263,11 +358,58 @@
           },
           {
             "kind": "word",
-            "text": "内",
+            "text": "里",
             "py": [
-              "nèi"
+              "lǐ"
             ],
-            "gloss": "within"
+            "gloss": "during"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "八",
+            "py": [
+              "bā"
+            ],
+            "gloss": "eight"
+          },
+          {
+            "kind": "word",
+            "text": "条",
+            "py": [
+              "tiáo"
+            ],
+            "gloss": "measure word for boats"
+          },
+          {
+            "kind": "word",
+            "text": "以上",
+            "py": [
+              "yǐ",
+              "shàng"
+            ],
+            "gloss": "or more"
           },
           {
             "kind": "punct",
@@ -278,13 +420,24 @@
         ],
         [
           {
+            "kind": "name",
+            "text": "Iran",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
             "kind": "word",
-            "text": "伊朗",
+            "text": "还",
             "py": [
-              "yī",
-              "lǎng"
+              "hái"
             ],
-            "gloss": "Iran"
+            "gloss": "also"
           },
           {
             "kind": "word",
@@ -295,53 +448,12 @@
             "gloss": "say"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
-            "text": "其中",
+            "text": "到",
             "py": [
-              "qí",
-              "zhōng"
-            ],
-            "gloss": "among them"
-          },
-          {
-            "kind": "word",
-            "text": "两",
-            "py": [
-              "liǎng"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "word",
-            "text": "艘",
-            "py": [
-              "sōu"
-            ],
-            "gloss": "measure word for ships"
-          },
-          {
-            "kind": "word",
-            "text": "油轮",
-            "py": [
-              "yóu",
-              "lún"
-            ],
-            "gloss": "oil tanker"
-          },
-          {
-            "kind": "word",
-            "text": "碰到",
-            "py": [
-              "pèng",
               "dào"
             ],
-            "gloss": "hit"
+            "gloss": "introduces a topic"
           },
           {
             "kind": "word",
@@ -353,23 +465,6 @@
           },
           {
             "kind": "word",
-            "text": "水雷",
-            "py": [
-              "shuǐ",
-              "léi"
-            ],
-            "gloss": "naval mine"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
             "text": "两",
             "py": [
               "liǎng"
@@ -378,11 +473,11 @@
           },
           {
             "kind": "word",
-            "text": "艘",
+            "text": "条",
             "py": [
-              "sōu"
+              "tiáo"
             ],
-            "gloss": "measure word for ships"
+            "gloss": "measure word for boats"
           },
           {
             "kind": "word",
@@ -394,28 +489,36 @@
           },
           {
             "kind": "word",
-            "text": "都",
+            "text": "上",
             "py": [
-              "dōu"
+              "shàng"
             ],
-            "gloss": "all"
+            "gloss": "on"
           },
           {
             "kind": "word",
-            "text": "起火",
+            "text": "发生",
             "py": [
-              "qǐ",
-              "huǒ"
+              "fā",
+              "shēng"
             ],
-            "gloss": "catch fire"
+            "gloss": "happen, occur"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "的",
             "py": [
-              "le"
+              "de"
             ],
-            "gloss": "marks a completed action"
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "事",
+            "py": [
+              "shì"
+            ],
+            "gloss": "matter, event"
           },
           {
             "kind": "punct",
@@ -427,12 +530,134 @@
         [
           {
             "kind": "word",
-            "text": "当时",
+            "text": "这",
             "py": [
-              "dāng",
-              "shí"
+              "zhè"
             ],
-            "gloss": "at the time"
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "条",
+            "py": [
+              "tiáo"
+            ],
+            "gloss": "measure word for boats"
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "ship"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "海",
+            "py": [
+              "hǎi"
+            ],
+            "gloss": "sea"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "离",
+            "py": [
+              "lí"
+            ],
+            "gloss": "be at a distance from"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to a description"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "近",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "close"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "受到",
+            "py": [
+              "shòu",
+              "dào"
+            ],
+            "gloss": "be subjected to"
+          },
+          {
+            "kind": "word",
+            "text": "袭击",
+            "py": [
+              "xí",
+              "jī"
+            ],
+            "gloss": "attack"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, when"
           },
           {
             "kind": "punct",
@@ -442,21 +667,54 @@
           },
           {
             "kind": "word",
-            "text": "船员",
+            "text": "一",
             "py": [
-              "chuán",
-              "yuán"
+              "yì"
             ],
-            "gloss": "crew members"
+            "gloss": "one"
           },
           {
             "kind": "word",
-            "text": "们",
+            "text": "条",
             "py": [
-              "men"
+              "tiáo"
             ],
-            "gloss": "plural marker for people"
+            "gloss": "measure word for boats"
           },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "ship"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "正在",
@@ -482,40 +740,6 @@
               "yóu"
             ],
             "gloss": "oil, petroleum"
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "从",
-            "py": [
-              "cóng"
-            ],
-            "gloss": "from"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yì"
-            ],
-            "gloss": "one"
-          },
-          {
-            "kind": "word",
-            "text": "艘",
-            "py": [
-              "sōu"
-            ],
-            "gloss": "measure word for ships"
-          },
-          {
-            "kind": "word",
-            "text": "船",
-            "py": [
-              "chuán"
-            ],
-            "gloss": "ship"
           },
           {
             "kind": "word",
@@ -531,31 +755,24 @@
             "py": [
               "dào"
             ],
-            "gloss": "to"
+            "gloss": "to, reach"
           },
           {
             "kind": "word",
-            "text": "另",
+            "text": "旁边",
             "py": [
-              "lìng"
+              "páng",
+              "biān"
             ],
-            "gloss": "another"
+            "gloss": "next to"
           },
           {
             "kind": "word",
-            "text": "一",
+            "text": "的",
             "py": [
-              "yì"
+              "de"
             ],
-            "gloss": "one"
-          },
-          {
-            "kind": "word",
-            "text": "艘",
-            "py": [
-              "sōu"
-            ],
-            "gloss": "measure word for ships"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "word",
@@ -571,7 +788,7 @@
             "py": [
               "shàng"
             ],
-            "gloss": "at"
+            "gloss": "on"
           },
           {
             "kind": "punct",
@@ -581,48 +798,118 @@
           }
         ]
       ],
-      "translation": "Iran attacked at least eight oil tankers in the Middle East.\nAccording to reports, the attacks\nall took place within just 24 hours.\nIran said two of the tankers hit naval mines\nand both ships caught fire.\nAt the time, the crews were transferring oil\nfrom one ship to the other.",
+      "translation": "Iran attacked ships carrying oil in the Middle East.\nHow many ships were attacked?\nAt least eight in just 24 hours.\nIran also described what happened on two of the ships.\nThe two ships were very close together at sea.\nWhen the attack came, people on one ship\nwere moving oil to the ship next to it.",
       "focus": [
         {
-          "term": "油轮",
+          "term": "袭击",
           "pinyin": [
-            "yóu",
-            "lún"
+            "xí",
+            "jī"
           ],
-          "meaning": "oil tanker",
+          "meaning": "to attack",
           "example": [
             {
               "kind": "word",
-              "text": "油轮",
+              "text": "这",
               "py": [
-                "yóu",
-                "lún"
+                "zhè"
               ],
-              "gloss": "oil tanker"
+              "gloss": "this"
             },
             {
               "kind": "word",
-              "text": "可以",
+              "text": "条",
               "py": [
-                "kě",
-                "yǐ"
+                "tiáo"
               ],
-              "gloss": "can"
+              "gloss": "measure word for boats"
             },
             {
               "kind": "word",
-              "text": "运送",
+              "text": "船",
               "py": [
-                "yùn",
-                "sòng"
+                "chuán"
               ],
-              "gloss": "transport"
+              "gloss": "ship"
             },
             {
               "kind": "word",
-              "text": "很多",
+              "text": "受到",
               "py": [
-                "hěn",
+                "shòu",
+                "dào"
+              ],
+              "gloss": "be subjected to"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "袭击",
+              "py": [
+                "xí",
+                "jī"
+              ],
+              "gloss": "attack"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "石油",
+          "pinyin": [
+            "shí",
+            "yóu"
+          ],
+          "meaning": "oil, petroleum",
+          "example": [
+            {
+              "kind": "word",
+              "text": "船",
+              "py": [
+                "chuán"
+              ],
+              "gloss": "ship"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "there is"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very, used with 多 to mean many"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "py": [
                 "duō"
               ],
               "gloss": "many"
@@ -635,47 +922,6 @@
                 "yóu"
               ],
               "gloss": "oil, petroleum"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "起火",
-          "pinyin": [
-            "qǐ",
-            "huǒ"
-          ],
-          "meaning": "to catch fire",
-          "example": [
-            {
-              "kind": "word",
-              "text": "船",
-              "py": [
-                "chuán"
-              ],
-              "gloss": "ship"
-            },
-            {
-              "kind": "word",
-              "text": "起火",
-              "py": [
-                "qǐ",
-                "huǒ"
-              ],
-              "gloss": "catch fire"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action"
             },
             {
               "kind": "punct",
