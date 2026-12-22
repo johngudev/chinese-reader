@@ -1,0 +1,18 @@
+IMAGES FOR: The First to Look (谁先看手机), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a family of four: Mom with a high bun and a red sweater, Dad with a beard, a teenage girl with headphones round her neck and a boy of about ten; Grandma, tiny and fierce, with white curls, a purple coat and three big bags; five phones in a row on a table.
+
+PICTURE 1, saved as 01.webp (chapter 1: Mom’s Rule)
+Scene: a dark living room in winter, with a single lamp. The four family members sit around the table with their hands pressed flat on their knees, sweating, and stare at the row of phones in the middle. One phone is lit up and vibrating so hard that it almost jumps. The boy bites his lip; the girl holds her own wrist; Dad has closed his eyes.
+Important: like a tense duel in a western film. The phone screens cannot be read.
+
+PICTURE 2, saved as 02.webp (chapter 2: Knock, Knock)
+Scene: the open front door on a snowy night. Tiny Grandma in the purple coat, snow on her white curls, three big bags at her feet, points a finger at the family like a general. The four of them stand in a row in front of her in their slippers, heads bowed, guilty as schoolchildren. On the table behind them, five phones glow in the dark.
+Important: Grandma is the smallest and the most frightening person in the picture. Comic, not harsh.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

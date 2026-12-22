@@ -1,0 +1,18 @@
+IMAGES FOR: What the Cat Didn’t Teach (猫老师的最后一课), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the cat, small, white and orange, elegant, with round spectacles; the tiger, huge, young and strong, with big paws; a forest in the mountains with one enormous old tree. The style of an old folk tale.
+
+PICTURE 1, saved as 01.webp (chapter 1: A Patient Teacher)
+Scene: a clearing in a mountain forest in the morning mist. The small cat with the round spectacles shows a perfect leap over a log, one paw raised like a ballet teacher. The huge young tiger copies her with great effort, all four paws in the air. But his eyes are not on the log: he looks at the cat out of the corner of his eye, and his tongue is just licking his lips.
+Important: the hungry sideways look is the clue. Playful, not bloody.
+
+PICTURE 2, saved as 02.webp (chapter 2: Up the Tree)
+Scene: the enormous old tree, seen from below. High up on a branch sits the small cat with the round spectacles, her tail curled neatly around her paws, smiling down like a teacher at the end of a good lesson. At the foot of the tree, the huge tiger hugs the trunk with all four paws, half a metre above the ground, already sliding down, looking up in dismay.
+Important: the cat is completely safe and completely calm. No blood, no fear.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

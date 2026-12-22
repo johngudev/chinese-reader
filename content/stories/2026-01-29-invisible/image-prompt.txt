@@ -1,0 +1,18 @@
+IMAGES FOR: Invisible (看不见的人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a quiet, ordinary man of about thirty-five with a grey sweater and tired eyes; when he is invisible, he is drawn only as a faint, transparent outline; his dog, a fluffy golden dog with a red collar; a grey city in winter.
+
+PICTURE 1, saved as 01.webp (chapter 1: Nobody Noticed)
+Scene: a grey meeting room. Around a long table sit eight colleagues, busy with their laptops; none of them looks up. On one chair sits only a faint, transparent outline of a man, light as breath on glass, with a coffee cup floating in front of him. The manager counts the people with a pen and nods, satisfied.
+Important: the transparent man looks sad, not spooky. The floating cup makes him easy to find. No readable screens.
+
+PICTURE 2, saved as 02.webp (chapter 2: Somebody Knew)
+Scene: a small hallway glowing with warm light. The man kneels on the floor and hugs his fluffy golden dog, which licks his face and wags its tail wildly. Where the dog touches him, his faint outline is filling with colour again: his hands, his grey sweater, his smiling, tearful face. In the tall mirror beside them, both of them can be seen clearly.
+Important: colour returns to him from the dog outward. The mirror shows man and dog together.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

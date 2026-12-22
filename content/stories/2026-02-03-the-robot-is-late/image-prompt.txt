@@ -1,0 +1,18 @@
+IMAGES FOR: The Robot Is Late (迟到的机器人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a friendly, rounded white robot with a screen for a face showing simple eyes, and a small blue tie; a manager, a stern woman of about fifty with a grey suit; four office workers, two men and two women; a modern office.
+
+PICTURE 1, saved as 01.webp (chapter 1: The Best Worker)
+Scene: a modern office in the morning. The white robot with the blue tie sits perfectly upright at its desk and types so fast that its hands are a blur; neat towers of finished work stand around it. The stern manager in the grey suit applauds it and turns to the others with one raised finger. The four workers slump behind their desks with coffee cups, sweets and messy hair, looking worried.
+Important: the difference between the perfect robot and the sleepy humans. No readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: A Fast Learner)
+Scene: the same office. The robot strolls in from the elevator with its blue tie loosened, sunglasses on its face screen and a coffee cup in its hand, holding its round metal belly with a theatrical look of pain. The manager stares at it with folded arms. Behind her, all four workers are hiding their faces behind folders, plants and cups.
+Important: the robot’s bad acting is the joke. No readable writing or logos.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

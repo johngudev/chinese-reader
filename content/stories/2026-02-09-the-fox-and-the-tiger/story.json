@@ -1,0 +1,1344 @@
+{
+  "english_title": "The Fox and the Tiger",
+  "title": [
+    {
+      "kind": "word",
+      "text": "狐狸",
+      "py": [
+        "hú",
+        "li"
+      ],
+      "gloss": "fox"
+    },
+    {
+      "kind": "word",
+      "text": "和",
+      "py": [
+        "hé"
+      ],
+      "gloss": "and"
+    },
+    {
+      "kind": "word",
+      "text": "老虎",
+      "py": [
+        "lǎo",
+        "hǔ"
+      ],
+      "gloss": "tiger"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-02-09",
+  "teaser": "A tiger catches a fox. The fox tells him that every animal in the forest is afraid of her.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "跟",
+          "py": [
+            "gēn"
+          ],
+          "gloss": "with"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "py": [
+            "zài"
+          ],
+          "gloss": "be at, be in"
+        },
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "后面",
+          "py": [
+            "hòu",
+            "miàn"
+          ],
+          "gloss": "behind, at the back"
+        }
+      ],
+      "english_title": "Walk Behind Me",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "抓",
+            "py": [
+              "zhuā"
+            ],
+            "gloss": "catch, grab"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "firmly, tightly (after a verb)"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure word for animals"
+          },
+          {
+            "kind": "word",
+            "text": "狐狸",
+            "py": [
+              "hú",
+              "li"
+            ],
+            "gloss": "fox"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "狐狸",
+            "py": [
+              "hú",
+              "li"
+            ],
+            "gloss": "fox"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "敢",
+            "py": [
+              "gǎn"
+            ],
+            "gloss": "dare"
+          },
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "所有",
+            "py": [
+              "suǒ",
+              "yǒu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "动物",
+            "py": [
+              "dòng",
+              "wù"
+            ],
+            "gloss": "animal"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "相信",
+            "py": [
+              "xiāng",
+              "xìn"
+            ],
+            "gloss": "believe"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "跟",
+            "py": [
+              "gēn"
+            ],
+            "gloss": "with"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "后面",
+            "py": [
+              "hòu",
+              "miàn"
+            ],
+            "gloss": "behind, at the back"
+          },
+          {
+            "kind": "word",
+            "text": "看看",
+            "py": [
+              "kàn",
+              "kan"
+            ],
+            "gloss": "take a look"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "森林",
+            "py": [
+              "sēn",
+              "lín"
+            ],
+            "gloss": "forest"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "动物",
+            "py": [
+              "dòng",
+              "wù"
+            ],
+            "gloss": "animal"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "它们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them (animals, things)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "以为",
+            "py": [
+              "yǐ",
+              "wéi"
+            ],
+            "gloss": "think (wrongly)"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "狐狸",
+            "py": [
+              "hú",
+              "li"
+            ],
+            "gloss": "fox"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "其实",
+            "py": [
+              "qí",
+              "shí"
+            ],
+            "gloss": "actually, in fact"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "A tiger caught a fox. The fox said,\n“You dare to eat me? All the animals are afraid of me!\nIf you don’t believe me, walk behind me and see.”\nWhen the animals in the forest saw them, they all ran away.\nThe tiger thought they were afraid of the fox,\nbut in fact they were afraid of the tiger.",
+      "focus": [
+        {
+          "term": "狐狸",
+          "pinyin": [
+            "hú",
+            "li"
+          ],
+          "meaning": "fox",
+          "example": [
+            {
+              "kind": "word",
+              "text": "狐狸",
+              "py": [
+                "hú",
+                "li"
+              ],
+              "gloss": "fox"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "聪明",
+              "py": [
+                "cōng",
+                "ming"
+              ],
+              "gloss": "clever"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "动物",
+              "py": [
+                "dòng",
+                "wù"
+              ],
+              "gloss": "animal"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "抓",
+          "pinyin": [
+            "zhuā"
+          ],
+          "meaning": "catch, grab",
+          "example": [
+            {
+              "kind": "word",
+              "text": "猫",
+              "py": [
+                "māo"
+              ],
+              "gloss": "cat"
+            },
+            {
+              "kind": "word",
+              "text": "会",
+              "py": [
+                "huì"
+              ],
+              "gloss": "can, know how to"
+            },
+            {
+              "kind": "word",
+              "text": "抓",
+              "py": [
+                "zhuā"
+              ],
+              "gloss": "catch, grab"
+            },
+            {
+              "kind": "word",
+              "text": "鱼",
+              "py": [
+                "yú"
+              ],
+              "gloss": "fish"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "经理",
+          "py": [
+            "jīng",
+            "lǐ"
+          ],
+          "gloss": "manager"
+        },
+        {
+          "kind": "word",
+          "text": "说",
+          "py": [
+            "shuō"
+          ],
+          "gloss": "say, speak"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "stresses who, when, where or how"
+        }
+      ],
+      "english_title": "The Manager Said So",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company, office"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "小伙子",
+            "py": [
+              "xiǎo",
+              "huǒ",
+              "zi"
+            ],
+            "gloss": "young man"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "聪明",
+            "py": [
+              "cōng",
+              "ming"
+            ],
+            "gloss": "clever"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "总是",
+            "py": [
+              "zǒng",
+              "shì"
+            ],
+            "gloss": "always"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "tell, ask (someone to do something)"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "帮",
+            "py": [
+              "bāng"
+            ],
+            "gloss": "help"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "复印",
+            "py": [
+              "fù",
+              "yìn"
+            ],
+            "gloss": "photocopy"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "tell, ask (someone to do something)"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡",
+            "py": [
+              "kā",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "敢",
+            "py": [
+              "gǎn"
+            ],
+            "gloss": "dare"
+          },
+          {
+            "kind": "word",
+            "text": "拒绝",
+            "py": [
+              "jù",
+              "jué"
+            ],
+            "gloss": "refuse, turn down"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "这么",
+            "py": [
+              "zhè",
+              "me"
+            ],
+            "gloss": "so, like this"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, moment"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "正好",
+            "py": [
+              "zhèng",
+              "hǎo"
+            ],
+            "gloss": "exactly, just right; as it happens"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "后面",
+            "py": [
+              "hòu",
+              "miàn"
+            ],
+            "gloss": "behind, at the back"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "marks a past experience"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The new young man at our company is very clever.\nHe always says, “The manager wants you to make copies for me.”\n“The manager wants you to buy me a coffee.”\nNobody dared to refuse.\nOne day, when he said it again,\nthe manager happened to be standing right behind him. “Did I say that?”",
+      "focus": [
+        {
+          "term": "小伙子",
+          "pinyin": [
+            "xiǎo",
+            "huǒ",
+            "zi"
+          ],
+          "meaning": "young man",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "小伙子",
+              "py": [
+                "xiǎo",
+                "huǒ",
+                "zi"
+              ],
+              "gloss": "young man"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "热情",
+              "py": [
+                "rè",
+                "qíng"
+              ],
+              "gloss": "warm, enthusiastic"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "复印",
+          "pinyin": [
+            "fù",
+            "yìn"
+          ],
+          "meaning": "photocopy",
+          "example": [
+            {
+              "kind": "word",
+              "text": "请",
+              "py": [
+                "qǐng"
+              ],
+              "gloss": "please; invite"
+            },
+            {
+              "kind": "word",
+              "text": "帮",
+              "py": [
+                "bāng"
+              ],
+              "gloss": "help"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "复印",
+              "py": [
+                "fù",
+                "yìn"
+              ],
+              "gloss": "photocopy"
+            },
+            {
+              "kind": "word",
+              "text": "一下",
+              "py": [
+                "yí",
+                "xià"
+              ],
+              "gloss": "briefly (softens a request)"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

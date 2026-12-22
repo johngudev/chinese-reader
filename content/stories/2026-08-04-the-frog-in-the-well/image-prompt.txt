@@ -1,0 +1,18 @@
+IMAGES FOR: The Frog in the Well (青蛙和天), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1: a round green frog with a very satisfied face, a small blue bird, an old stone well. Chapter 2 is set today: a boy of about twelve with a bow tie and a proud chin, his older sister, about twenty, with a denim jacket, and a big concert hall.
+
+PICTURE 1, saved as 01.webp (chapter 1: How Big Is the Sky?)
+Scene: looking up from the bottom of an old stone well. In front sits the round green frog on a mossy stone, his arms folded behind his head like a king in an armchair. High above him is a small bright circle of blue sky, and on the edge of the well sits the little blue bird, looking down with its head on one side.
+Important: the small round piece of sky is the centre of the picture.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Best Singer)
+Scene: the back of a train or bus at night, with a huge sky full of stars outside the big window. The boy with the bow tie, now loosened, presses his forehead against the glass and looks up at the stars with wide, thoughtful eyes and the beginning of a smile. Beside him, his sister in the denim jacket watches him with quiet pride. A sheet of music lies on his knees.
+Important: the enormous sky in the window, in contrast to the small round sky in the first picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

@@ -1,0 +1,18 @@
+IMAGES FOR: The Guest in Room 8 (八号房间的客人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the narrator, a hotel maid of about twenty-two with a black dress, a white apron and freckles; an old woman of about seventy with a grey bun, a flowered headscarf and rolled-up sleeves; the owner, a busy, round-faced man of about forty-five with two phones and a loosened tie; a small old hotel with a wooden staircase.
+
+PICTURE 1, saved as 01.webp (chapter 1: A Strange Guest)
+Scene: a hotel room in the morning light. The young maid stands in the doorway with her cleaning cart and a duster, astonished. Inside, everything is already perfect: the bed is as smooth as glass, the towels are folded into swans, and the old woman with the flowered headscarf is on tiptoe, polishing the lamp.
+Important: the maid’s surprise and the old woman’s energy are the joke. No readable room numbers.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Owner’s Mother)
+Scene: the hotel kitchen in the evening. The owner, his tie over his shoulder and his sleeves rolled up, stands at the sink up to his elbows in foam and washes a mountain of dishes; both his phones lie forgotten in a fruit bowl. His mother sits beside him on a stool with a cup of tea, content, and dries one plate. Behind the door, the young maid peeps in and smiles.
+Important: mother and son are happy together. That is the centre of the picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

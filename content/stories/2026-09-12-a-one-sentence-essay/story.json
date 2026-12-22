@@ -1,0 +1,1391 @@
+{
+  "english_title": "A One-Sentence Essay",
+  "title": [
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yí"
+      ],
+      "gloss": "one, a"
+    },
+    {
+      "kind": "word",
+      "text": "句",
+      "py": [
+        "jù"
+      ],
+      "gloss": "measure word for sentences"
+    },
+    {
+      "kind": "word",
+      "text": "话",
+      "py": [
+        "huà"
+      ],
+      "gloss": "words, talk"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "作文",
+      "py": [
+        "zuò",
+        "wén"
+      ],
+      "gloss": "essay"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-09-12",
+  "teaser": "One student finishes his essay in a minute and gets full marks. The next year, everyone copies him.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "什么",
+          "py": [
+            "shén",
+            "me"
+          ],
+          "gloss": "what"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "py": [
+            "shì"
+          ],
+          "gloss": "be"
+        },
+        {
+          "kind": "word",
+          "text": "勇敢",
+          "py": [
+            "yǒng",
+            "gǎn"
+          ],
+          "gloss": "brave"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "What Is Courage?",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "考试",
+            "py": [
+              "kǎo",
+              "shì"
+            ],
+            "gloss": "exam; take an exam"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "作文",
+            "py": [
+              "zuò",
+              "wén"
+            ],
+            "gloss": "essay"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "题目",
+            "py": [
+              "tí",
+              "mù"
+            ],
+            "gloss": "title, topic"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "勇敢",
+            "py": [
+              "yǒng",
+              "gǎn"
+            ],
+            "gloss": "brave"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "同学",
+            "py": [
+              "tóng",
+              "xué"
+            ],
+            "gloss": "classmate"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "makes a word for people plural"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "紧张",
+            "py": [
+              "jǐn",
+              "zhāng"
+            ],
+            "gloss": "nervous"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "分钟",
+            "py": [
+              "fēn",
+              "zhōng"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "纸",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "paper"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "word",
+            "text": "话",
+            "py": [
+              "huà"
+            ],
+            "gloss": "words, talk"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "just, exactly"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "勇敢",
+            "py": [
+              "yǒng",
+              "gǎn"
+            ],
+            "gloss": "brave"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "考虑",
+            "py": [
+              "kǎo",
+              "lǜ"
+            ],
+            "gloss": "think over, consider"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "久",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "long (time)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "一百",
+            "py": [
+              "yì",
+              "bǎi"
+            ],
+            "gloss": "one hundred"
+          },
+          {
+            "kind": "word",
+            "text": "分",
+            "py": [
+              "fēn"
+            ],
+            "gloss": "point, mark"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "In today’s exam, the essay topic was “What Is Courage?”\nHis classmates were all writing nervously,\nbut he was finished in one minute.\nThere was only one sentence on his paper:\n“This is courage.”\nThe teacher thought about it for a long time and gave him a hundred points.",
+      "focus": [
+        {
+          "term": "题目",
+          "pinyin": [
+            "tí",
+            "mù"
+          ],
+          "meaning": "title, topic",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "题目",
+              "py": [
+                "tí",
+                "mù"
+              ],
+              "gloss": "title, topic"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "难",
+              "py": [
+                "nán"
+              ],
+              "gloss": "difficult"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "勇敢",
+          "pinyin": [
+            "yǒng",
+            "gǎn"
+          ],
+          "meaning": "brave",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yí"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "py": [
+                "ge"
+              ],
+              "gloss": "general measure word"
+            },
+            {
+              "kind": "word",
+              "text": "勇敢",
+              "py": [
+                "yǒng",
+                "gǎn"
+              ],
+              "gloss": "brave"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "孩子",
+              "py": [
+                "hái",
+                "zi"
+              ],
+              "gloss": "child"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "什么",
+          "py": [
+            "shén",
+            "me"
+          ],
+          "gloss": "what"
+        },
+        {
+          "kind": "word",
+          "text": "是",
+          "py": [
+            "shì"
+          ],
+          "gloss": "be"
+        },
+        {
+          "kind": "word",
+          "text": "懒",
+          "py": [
+            "lǎn"
+          ],
+          "gloss": "lazy"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "What Is Laziness?",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "第二",
+            "py": [
+              "dì",
+              "èr"
+            ],
+            "gloss": "second"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "作文",
+            "py": [
+              "zuò",
+              "wén"
+            ],
+            "gloss": "essay"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "题目",
+            "py": [
+              "tí",
+              "mù"
+            ],
+            "gloss": "title, topic"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "懒",
+            "py": [
+              "lǎn"
+            ],
+            "gloss": "lazy"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "同学",
+            "py": [
+              "tóng",
+              "xué"
+            ],
+            "gloss": "classmate"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "makes a word for people plural"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "分钟",
+            "py": [
+              "fēn",
+              "zhōng"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "全",
+            "py": [
+              "quán"
+            ],
+            "gloss": "whole, entire"
+          },
+          {
+            "kind": "word",
+            "text": "班",
+            "py": [
+              "bān"
+            ],
+            "gloss": "class; measure word for scheduled trains"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "张",
+            "py": [
+              "zhāng"
+            ],
+            "gloss": "measure word for flat things like paper"
+          },
+          {
+            "kind": "word",
+            "text": "纸",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "paper"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "word",
+            "text": "话",
+            "py": [
+              "huà"
+            ],
+            "gloss": "words, talk"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "just, exactly"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "懒",
+            "py": [
+              "lǎn"
+            ],
+            "gloss": "lazy"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "word",
+            "text": "话",
+            "py": [
+              "huà"
+            ],
+            "gloss": "words, talk"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "重新",
+            "py": [
+              "chóng",
+              "xīn"
+            ],
+            "gloss": "again, from the start"
+          },
+          {
+            "kind": "word",
+            "text": "考试",
+            "py": [
+              "kǎo",
+              "shì"
+            ],
+            "gloss": "exam; take an exam"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "just, exactly"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "后悔",
+            "py": [
+              "hòu",
+              "huǐ"
+            ],
+            "gloss": "regret"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The next year, the essay topic was “What Is Laziness?”\nAll the students smiled.\nA minute later, the whole class was finished.\nOn every paper was a single sentence: “This is laziness.”\nThe teacher wrote only one sentence, too:\n“New exam tomorrow. This is regret.”",
+      "focus": [
+        {
+          "term": "懒",
+          "pinyin": [
+            "lǎn"
+          ],
+          "meaning": "lazy",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "py": [
+                "tài"
+              ],
+              "gloss": "too, so"
+            },
+            {
+              "kind": "word",
+              "text": "热",
+              "py": [
+                "rè"
+              ],
+              "gloss": "hot"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "有点儿",
+              "py": [
+                "yǒu",
+                "diǎn",
+                "r"
+              ],
+              "gloss": "a little, somewhat"
+            },
+            {
+              "kind": "word",
+              "text": "懒",
+              "py": [
+                "lǎn"
+              ],
+              "gloss": "lazy"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "后悔",
+          "pinyin": [
+            "hòu",
+            "huǐ"
+          ],
+          "meaning": "regret",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "后悔",
+              "py": [
+                "hòu",
+                "huǐ"
+              ],
+              "gloss": "regret"
+            },
+            {
+              "kind": "word",
+              "text": "没",
+              "py": [
+                "méi"
+              ],
+              "gloss": "did not, have not"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

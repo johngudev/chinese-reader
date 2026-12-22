@@ -1,0 +1,1316 @@
+{
+  "english_title": "The Office Plant",
+  "title": [
+    {
+      "kind": "word",
+      "text": "办公室",
+      "py": [
+        "bàn",
+        "gōng",
+        "shì"
+      ],
+      "gloss": "office"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "植物",
+      "py": [
+        "zhí",
+        "wù"
+      ],
+      "gloss": "plant"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-03-14",
+  "teaser": "For three years, someone has secretly taken care of the plant by the window.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "秘密",
+          "py": [
+            "mì",
+            "mì"
+          ],
+          "gloss": "secret"
+        }
+      ],
+      "english_title": "My Secret",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "办公室",
+            "py": [
+              "bàn",
+              "gōng",
+              "shì"
+            ],
+            "gloss": "office"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "窗户",
+            "py": [
+              "chuāng",
+              "hu"
+            ],
+            "gloss": "window"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "盆",
+            "py": [
+              "pén"
+            ],
+            "gloss": "measure word for potted plants"
+          },
+          {
+            "kind": "word",
+            "text": "漂亮",
+            "py": [
+              "piào",
+              "liang"
+            ],
+            "gloss": "pretty"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "植物",
+            "py": [
+              "zhí",
+              "wù"
+            ],
+            "gloss": "plant"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "早上",
+            "py": [
+              "zǎo",
+              "shang"
+            ],
+            "gloss": "morning"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "浇水",
+            "py": [
+              "jiāo",
+              "shuǐ"
+            ],
+            "gloss": "water (plants)"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "叶子",
+            "py": [
+              "yè",
+              "zi"
+            ],
+            "gloss": "leaf"
+          },
+          {
+            "kind": "word",
+            "text": "一直",
+            "py": [
+              "yì",
+              "zhí"
+            ],
+            "gloss": "all the time, continuously"
+          },
+          {
+            "kind": "word",
+            "text": "那么",
+            "py": [
+              "nà",
+              "me"
+            ],
+            "gloss": "so, like that"
+          },
+          {
+            "kind": "word",
+            "text": "绿",
+            "py": [
+              "lǜ"
+            ],
+            "gloss": "green"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "连",
+            "py": [
+              "lián"
+            ],
+            "gloss": "even"
+          },
+          {
+            "kind": "word",
+            "text": "冬天",
+            "py": [
+              "dōng",
+              "tiān"
+            ],
+            "gloss": "winter"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "掉",
+            "py": [
+              "diào"
+            ],
+            "gloss": "fall, drop"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "marks a past experience"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "片",
+            "py": [
+              "piàn"
+            ],
+            "gloss": "measure word for leaves and thin pieces"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "骄傲",
+            "py": [
+              "jiāo",
+              "ào"
+            ],
+            "gloss": "proud"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "但是",
+            "py": [
+              "dàn",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "从来",
+            "py": [
+              "cóng",
+              "lái"
+            ],
+            "gloss": "always; (with 不 or 没) never"
+          },
+          {
+            "kind": "word",
+            "text": "没",
+            "py": [
+              "méi"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "告诉",
+            "py": [
+              "gào",
+              "su"
+            ],
+            "gloss": "tell"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "marks a past experience"
+          },
+          {
+            "kind": "word",
+            "text": "别人",
+            "py": [
+              "bié",
+              "ren"
+            ],
+            "gloss": "other people"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "There is a beautiful plant by the office window.\nI water it every morning.\nFor three years, its leaves have always been so green,\nand it hasn’t lost a single one, not even in winter.\nI’m very proud of it, but I’ve never told anyone.",
+      "focus": [
+        {
+          "term": "浇水",
+          "pinyin": [
+            "jiāo",
+            "shuǐ"
+          ],
+          "meaning": "water (plants)",
+          "example": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "py": [
+                "mā",
+                "ma"
+              ],
+              "gloss": "mom"
+            },
+            {
+              "kind": "word",
+              "text": "每天",
+              "py": [
+                "měi",
+                "tiān"
+              ],
+              "gloss": "every day"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "py": [
+                "gěi"
+              ],
+              "gloss": "for, to"
+            },
+            {
+              "kind": "word",
+              "text": "花",
+              "py": [
+                "huā"
+              ],
+              "gloss": "flower"
+            },
+            {
+              "kind": "word",
+              "text": "浇水",
+              "py": [
+                "jiāo",
+                "shuǐ"
+              ],
+              "gloss": "water (plants)"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "盆",
+          "pinyin": [
+            "pén"
+          ],
+          "meaning": "measure word for potted plants",
+          "example": [
+            {
+              "kind": "word",
+              "text": "桌子",
+              "py": [
+                "zhuō",
+                "zi"
+              ],
+              "gloss": "table, desk"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shang"
+              ],
+              "gloss": "on, in"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "盆",
+              "py": [
+                "pén"
+              ],
+              "gloss": "measure word for potted plants"
+            },
+            {
+              "kind": "word",
+              "text": "花",
+              "py": [
+                "huā"
+              ],
+              "gloss": "flower"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "大家",
+          "py": [
+            "dà",
+            "jiā"
+          ],
+          "gloss": "everyone"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "秘密",
+          "py": [
+            "mì",
+            "mì"
+          ],
+          "gloss": "secret"
+        }
+      ],
+      "english_title": "Everyone’s Secret",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "last, previous"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "星期",
+            "py": [
+              "xīng",
+              "qī"
+            ],
+            "gloss": "week"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company, office"
+          },
+          {
+            "kind": "word",
+            "text": "搬家",
+            "py": [
+              "bān",
+              "jiā"
+            ],
+            "gloss": "move house"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "抱",
+            "py": [
+              "bào"
+            ],
+            "gloss": "hold in one’s arms, hug"
+          },
+          {
+            "kind": "word",
+            "text": "起",
+            "py": [
+              "qǐ"
+            ],
+            "gloss": "up"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "盆",
+            "py": [
+              "pén"
+            ],
+            "gloss": "measure word for potted plants"
+          },
+          {
+            "kind": "word",
+            "text": "植物",
+            "py": [
+              "zhí",
+              "wù"
+            ],
+            "gloss": "plant"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "同事",
+            "py": [
+              "tóng",
+              "shì"
+            ],
+            "gloss": "colleague"
+          },
+          {
+            "kind": "word",
+            "text": "喊",
+            "py": [
+              "hǎn"
+            ],
+            "gloss": "shout"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "小心",
+            "py": [
+              "xiǎo",
+              "xīn"
+            ],
+            "gloss": "be careful"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "for the past … (time)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "浇水",
+            "py": [
+              "jiāo",
+              "shuǐ"
+            ],
+            "gloss": "water (plants)"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "另",
+            "py": [
+              "lìng"
+            ],
+            "gloss": "another, the other"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "同事",
+            "py": [
+              "tóng",
+              "shì"
+            ],
+            "gloss": "colleague"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "right, correct"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "这时",
+            "py": [
+              "zhè",
+              "shí"
+            ],
+            "gloss": "at this moment"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "打扫",
+            "py": [
+              "dǎ",
+              "sǎo"
+            ],
+            "gloss": "clean, sweep"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "阿姨",
+            "py": [
+              "ā",
+              "yí"
+            ],
+            "gloss": "aunt; a polite name for a woman"
+          },
+          {
+            "kind": "word",
+            "text": "生气",
+            "py": [
+              "shēng",
+              "qì"
+            ],
+            "gloss": "angry, get angry"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "原来",
+            "py": [
+              "yuán",
+              "lái"
+            ],
+            "gloss": "so it turns out that"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "地上",
+            "py": [
+              "dì",
+              "shang"
+            ],
+            "gloss": "on the ground, on the floor"
+          },
+          {
+            "kind": "word",
+            "text": "总是",
+            "py": [
+              "zǒng",
+              "shì"
+            ],
+            "gloss": "always"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "水",
+            "py": [
+              "shuǐ"
+            ],
+            "gloss": "water"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "塑料",
+            "py": [
+              "sù",
+              "liào"
+            ],
+            "gloss": "plastic"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "turns a description into a noun"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Last week the company moved, and I picked up the plant.\n“Careful!” shouted a colleague. “I’ve been watering it for three years!”\n“No,” said another, “I have!”\nThen the cleaning lady said angrily,\n“So it was you! There’s always water on the floor!\nThat plant is plastic!”",
+      "focus": [
+        {
+          "term": "抱",
+          "pinyin": [
+            "bào"
+          ],
+          "meaning": "hold in one’s arms, hug",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "抱",
+              "py": [
+                "bào"
+              ],
+              "gloss": "hold in one’s arms, hug"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "py": [
+                "zhe"
+              ],
+              "gloss": "marks an ongoing state or action"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "只",
+              "py": [
+                "zhī"
+              ],
+              "gloss": "measure word for animals"
+            },
+            {
+              "kind": "word",
+              "text": "猫",
+              "py": [
+                "māo"
+              ],
+              "gloss": "cat"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "塑料",
+          "pinyin": [
+            "sù",
+            "liào"
+          ],
+          "meaning": "plastic",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "塑料",
+              "py": [
+                "sù",
+                "liào"
+              ],
+              "gloss": "plastic"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "py": [
+                "bēi",
+                "zi"
+              ],
+              "gloss": "cup"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

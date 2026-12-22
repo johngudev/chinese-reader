@@ -1,0 +1,1338 @@
+{
+  "english_title": "The Long Goodbye",
+  "title": [
+    {
+      "kind": "word",
+      "text": "说",
+      "py": [
+        "shuō"
+      ],
+      "gloss": "say, speak"
+    },
+    {
+      "kind": "punct",
+      "text": "“",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "再见",
+      "py": [
+        "zài",
+        "jiàn"
+      ],
+      "gloss": "goodbye"
+    },
+    {
+      "kind": "punct",
+      "text": "”",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 3,
+  "date": "2026-02-22",
+  "teaser": "The guests say it’s time to go. That was at nine o’clock.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "该",
+          "py": [
+            "gāi"
+          ],
+          "gloss": "should, it is time to"
+        },
+        {
+          "kind": "word",
+          "text": "走",
+          "py": [
+            "zǒu"
+          ],
+          "gloss": "leave"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or a change"
+        }
+      ],
+      "english_title": "Time to Go",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "客人",
+            "py": [
+              "kè",
+              "rén"
+            ],
+            "gloss": "guest, customer"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "early"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "该",
+            "py": [
+              "gāi"
+            ],
+            "gloss": "should, it is time to"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "leave"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "more, further"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "一会儿",
+            "py": [
+              "yí",
+              "huì",
+              "r"
+            ],
+            "gloss": "a little while"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "半",
+            "py": [
+              "bàn"
+            ],
+            "gloss": "half"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "起来",
+            "py": [
+              "qǐ",
+              "lái"
+            ],
+            "gloss": "up"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway, entrance"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway, entrance"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "聊",
+            "py": [
+              "liáo"
+            ],
+            "gloss": "chat"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "半",
+            "py": [
+              "bàn"
+            ],
+            "gloss": "half"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hour"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "电梯",
+            "py": [
+              "diàn",
+              "tī"
+            ],
+            "gloss": "elevator"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "聊",
+            "py": [
+              "liáo"
+            ],
+            "gloss": "chat"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "二十",
+            "py": [
+              "èr",
+              "shí"
+            ],
+            "gloss": "twenty"
+          },
+          {
+            "kind": "word",
+            "text": "分钟",
+            "py": [
+              "fēn",
+              "zhōng"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "At nine in the evening, the guests said, “It’s late. We should go.”\n“Stay a little longer!” said Mom.\nAt half past nine, they got up and walked to the door,\nand there they chatted for another half hour.\nAt ten, they walked to the elevator\nand chatted for twenty more minutes.",
+      "focus": [
+        {
+          "term": "聊",
+          "pinyin": [
+            "liáo"
+          ],
+          "meaning": "chat",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "聊",
+              "py": [
+                "liáo"
+              ],
+              "gloss": "chat"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "多",
+              "py": [
+                "duō"
+              ],
+              "gloss": "many, much"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "客人",
+          "pinyin": [
+            "kè",
+            "rén"
+          ],
+          "meaning": "guest, customer",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "home, family"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "客人",
+              "py": [
+                "kè",
+                "rén"
+              ],
+              "gloss": "guest, customer"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "再",
+          "py": [
+            "zài"
+          ],
+          "gloss": "again"
+        },
+        {
+          "kind": "word",
+          "text": "说",
+          "py": [
+            "shuō"
+          ],
+          "gloss": "say, speak"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yí"
+          ],
+          "gloss": "one, a"
+        },
+        {
+          "kind": "word",
+          "text": "次",
+          "py": [
+            "cì"
+          ],
+          "gloss": "time, occasion"
+        },
+        {
+          "kind": "punct",
+          "text": "“",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "再见",
+          "py": [
+            "zài",
+            "jiàn"
+          ],
+          "gloss": "goodbye"
+        },
+        {
+          "kind": "punct",
+          "text": "”",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "Goodbye Again",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "送",
+            "py": [
+              "sòng"
+            ],
+            "gloss": "see (a guest) off"
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "get off, go down"
+          },
+          {
+            "kind": "word",
+            "text": "楼",
+            "py": [
+              "lóu"
+            ],
+            "gloss": "floor, building"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "start, begin"
+          },
+          {
+            "kind": "word",
+            "text": "聊",
+            "py": [
+              "liáo"
+            ],
+            "gloss": "chat"
+          },
+          {
+            "kind": "word",
+            "text": "孩子",
+            "py": [
+              "hái",
+              "zi"
+            ],
+            "gloss": "child"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "学习",
+            "py": [
+              "xué",
+              "xí"
+            ],
+            "gloss": "study"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "十一",
+            "py": [
+              "shí",
+              "yī"
+            ],
+            "gloss": "eleven"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "客人",
+            "py": [
+              "kè",
+              "rén"
+            ],
+            "gloss": "guest, customer"
+          },
+          {
+            "kind": "word",
+            "text": "终于",
+            "py": [
+              "zhōng",
+              "yú"
+            ],
+            "gloss": "finally, at last"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "get on, go to"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "leave"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "刚",
+            "py": [
+              "gāng"
+            ],
+            "gloss": "just, only just"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "客人",
+            "py": [
+              "kè",
+              "rén"
+            ],
+            "gloss": "guest, customer"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "回来",
+            "py": [
+              "huí",
+              "lái"
+            ],
+            "gloss": "come back"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不好意思",
+            "py": [
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
+            ],
+            "gloss": "embarrassed"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "忘",
+            "py": [
+              "wàng"
+            ],
+            "gloss": "forget"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没关系",
+            "py": [
+              "méi",
+              "guān",
+              "xi"
+            ],
+            "gloss": "it doesn’t matter"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "进来",
+            "py": [
+              "jìn",
+              "lái"
+            ],
+            "gloss": "come in"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "一会儿",
+            "py": [
+              "yí",
+              "huì",
+              "r"
+            ],
+            "gloss": "a little while"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Mom walked them downstairs. Beside the car,\nthey started talking about the children’s schoolwork.\nAt eleven, the guests finally got in the car and left.\nMom had just got back home when they came back again.\n“Sorry, I forgot my phone.”\n“No problem,” said Mom. “Come in and sit for a while!”",
+      "focus": [
+        {
+          "term": "终于",
+          "pinyin": [
+            "zhōng",
+            "yú"
+          ],
+          "meaning": "finally, at last",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "终于",
+              "py": [
+                "zhōng",
+                "yú"
+              ],
+              "gloss": "finally, at last"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "py": [
+                "lái"
+              ],
+              "gloss": "come"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "刚",
+          "pinyin": [
+            "gāng"
+          ],
+          "meaning": "just, only just",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "刚",
+              "py": [
+                "gāng"
+              ],
+              "gloss": "just, only just"
+            },
+            {
+              "kind": "word",
+              "text": "起床",
+              "py": [
+                "qǐ",
+                "chuáng"
+              ],
+              "gloss": "get out of bed"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

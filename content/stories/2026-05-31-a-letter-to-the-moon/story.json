@@ -1,0 +1,1464 @@
+{
+  "english_title": "A Letter to the Moon",
+  "title": [
+    {
+      "kind": "word",
+      "text": "给",
+      "py": [
+        "gěi"
+      ],
+      "gloss": "for, to"
+    },
+    {
+      "kind": "word",
+      "text": "月亮",
+      "py": [
+        "yuè",
+        "liang"
+      ],
+      "gloss": "moon"
+    },
+    {
+      "kind": "word",
+      "text": "写",
+      "py": [
+        "xiě"
+      ],
+      "gloss": "write"
+    },
+    {
+      "kind": "word",
+      "text": "信",
+      "py": [
+        "xìn"
+      ],
+      "gloss": "letter"
+    }
+  ],
+  "hsk_level": 3,
+  "date": "2026-05-31",
+  "teaser": "Her mother has gone to work on the moon, so she writes the moon a letter.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "月亮",
+          "py": [
+            "yuè",
+            "liang"
+          ],
+          "gloss": "moon"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "你",
+          "py": [
+            "nǐ"
+          ],
+          "gloss": "you"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "py": [
+            "hǎo"
+          ],
+          "gloss": "good, well"
+        },
+        {
+          "kind": "punct",
+          "text": "！",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "Dear Moon",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "月亮",
+            "py": [
+              "yuè",
+              "liang"
+            ],
+            "gloss": "moon"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "明年",
+            "py": [
+              "míng",
+              "nián"
+            ],
+            "gloss": "next year"
+          },
+          {
+            "kind": "word",
+            "text": "才",
+            "py": [
+              "cái"
+            ],
+            "gloss": "only then, not until"
+          },
+          {
+            "kind": "word",
+            "text": "回来",
+            "py": [
+              "huí",
+              "lái"
+            ],
+            "gloss": "come back"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "月亮",
+            "py": [
+              "yuè",
+              "liang"
+            ],
+            "gloss": "moon"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "封",
+            "py": [
+              "fēng"
+            ],
+            "gloss": "measure word for letters"
+          },
+          {
+            "kind": "word",
+            "text": "信",
+            "py": [
+              "xìn"
+            ],
+            "gloss": "letter"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "月亮",
+            "py": [
+              "yuè",
+              "liang"
+            ],
+            "gloss": "moon"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "帮",
+            "py": [
+              "bāng"
+            ],
+            "gloss": "help"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "照顾",
+            "py": [
+              "zhào",
+              "gù"
+            ],
+            "gloss": "take care of"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "冷",
+            "py": [
+              "lěng"
+            ],
+            "gloss": "cold"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, make"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "more"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear, put on"
+          },
+          {
+            "kind": "word",
+            "text": "衣服",
+            "py": [
+              "yī",
+              "fu"
+            ],
+            "gloss": "clothes"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "word",
+            "text": "忙",
+            "py": [
+              "máng"
+            ],
+            "gloss": "busy"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, make"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "休息",
+            "py": [
+              "xiū",
+              "xi"
+            ],
+            "gloss": "rest"
+          },
+          {
+            "kind": "word",
+            "text": "一会儿",
+            "py": [
+              "yí",
+              "huì",
+              "r"
+            ],
+            "gloss": "a little while"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "dad"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "帮",
+            "py": [
+              "bāng"
+            ],
+            "gloss": "help"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "送",
+            "py": [
+              "sòng"
+            ],
+            "gloss": "deliver"
+          },
+          {
+            "kind": "word",
+            "text": "信",
+            "py": [
+              "xìn"
+            ],
+            "gloss": "letter"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Mom has gone to work on the moon, and she won’t be back until next year.\nHer daughter wrote the moon a letter:\n“Hello, Moon! Please look after my mom for me.\nShe hates the cold, so please have her dress warmly.\nHer work is busy, so please let her rest a little.”\n“I’ll go and deliver your letter,” said Dad.",
+      "focus": [
+        {
+          "term": "照顾",
+          "pinyin": [
+            "zhào",
+            "gù"
+          ],
+          "meaning": "take care of",
+          "example": [
+            {
+              "kind": "word",
+              "text": "姐姐",
+              "py": [
+                "jiě",
+                "jie"
+              ],
+              "gloss": "older sister"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "home, family"
+            },
+            {
+              "kind": "word",
+              "text": "照顾",
+              "py": [
+                "zhào",
+                "gù"
+              ],
+              "gloss": "take care of"
+            },
+            {
+              "kind": "word",
+              "text": "弟弟",
+              "py": [
+                "dì",
+                "di"
+              ],
+              "gloss": "younger brother"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "封",
+          "pinyin": [
+            "fēng"
+          ],
+          "meaning": "measure word for letters",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "收",
+              "py": [
+                "shōu"
+              ],
+              "gloss": "receive, collect"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "py": [
+                "dào"
+              ],
+              "gloss": "shows an action succeeded"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "封",
+              "py": [
+                "fēng"
+              ],
+              "gloss": "measure word for letters"
+            },
+            {
+              "kind": "word",
+              "text": "信",
+              "py": [
+                "xìn"
+              ],
+              "gloss": "letter"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "月亮",
+          "py": [
+            "yuè",
+            "liang"
+          ],
+          "gloss": "moon"
+        },
+        {
+          "kind": "word",
+          "text": "回信",
+          "py": [
+            "huí",
+            "xìn"
+          ],
+          "gloss": "write back; a reply"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or a change"
+        }
+      ],
+      "english_title": "The Moon Writes Back",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "pass, go by"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "星期",
+            "py": [
+              "xīng",
+              "qī"
+            ],
+            "gloss": "week"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "月亮",
+            "py": [
+              "yuè",
+              "liang"
+            ],
+            "gloss": "moon"
+          },
+          {
+            "kind": "word",
+            "text": "回信",
+            "py": [
+              "huí",
+              "xìn"
+            ],
+            "gloss": "write back; a reply"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear, put on"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "晚",
+            "py": [
+              "wǎn"
+            ],
+            "gloss": "late"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "有点儿",
+            "py": [
+              "yǒu",
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, somewhat"
+          },
+          {
+            "kind": "word",
+            "text": "担心",
+            "py": [
+              "dān",
+              "xīn"
+            ],
+            "gloss": "worry"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "early"
+          },
+          {
+            "kind": "word",
+            "text": "点儿",
+            "py": [
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, some"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "月亮",
+            "py": [
+              "yuè",
+              "liang"
+            ],
+            "gloss": "moon"
+          },
+          {
+            "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "why, how come"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "晚",
+            "py": [
+              "wǎn"
+            ],
+            "gloss": "late"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "dad"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds warmth or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "A week later, the moon wrote back:\n“Your mom is very well, and she dresses warmly.\nBut you go to sleep very late every day,\nand she’s a little worried. Please go to bed earlier!”\n“How does the moon know I go to sleep late?” asked the girl.\nDad smiled. “It watches you every night.”",
+      "focus": [
+        {
+          "term": "回信",
+          "pinyin": [
+            "huí",
+            "xìn"
+          ],
+          "meaning": "write back; a reply",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "py": [
+                "hái"
+              ],
+              "gloss": "still, also"
+            },
+            {
+              "kind": "word",
+              "text": "没",
+              "py": [
+                "méi"
+              ],
+              "gloss": "did not, have not"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "py": [
+                "gěi"
+              ],
+              "gloss": "for, to"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "回信",
+              "py": [
+                "huí",
+                "xìn"
+              ],
+              "gloss": "write back; a reply"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "担心",
+          "pinyin": [
+            "dān",
+            "xīn"
+          ],
+          "meaning": "worry",
+          "example": [
+            {
+              "kind": "word",
+              "text": "别",
+              "py": [
+                "bié"
+              ],
+              "gloss": "don’t"
+            },
+            {
+              "kind": "word",
+              "text": "担心",
+              "py": [
+                "dān",
+                "xīn"
+              ],
+              "gloss": "worry"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "没事",
+              "py": [
+                "méi",
+                "shì"
+              ],
+              "gloss": "it’s fine, never mind"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

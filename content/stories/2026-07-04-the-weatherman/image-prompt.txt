@@ -1,0 +1,18 @@
+IMAGES FOR: The Weatherman (天气先生), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a cheerful weatherman of about forty-five with a round face, a bow tie and a bright blue suit; a small sunny town at the foot of green mountains.
+
+PICTURE 1, saved as 01.webp (chapter 1: Always Wrong)
+Scene: a town street in pouring rain. In a shop window, a television shows the weatherman smiling in front of a big yellow sun. In front of the window, the townspeople stroll past calmly under their colourful umbrellas; nobody is surprised at all. An old lady gives the television a friendly wave.
+Important: the sun on the television and the rain in the street are the joke. No readable writing on the screen.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Big Rain)
+Scene: the same street in heavy rain. The weatherman dances in a puddle in his blue suit, soaked to the skin, his arms spread wide and his face turned up to the sky in triumph. Around him, townspeople in hiking clothes and sun hats, dripping wet, run for shelter and stare at him.
+Important: he is the only happy person in the picture, and he has no umbrella.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

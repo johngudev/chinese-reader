@@ -1,0 +1,1301 @@
+{
+  "english_title": "The Meeting About Meetings",
+  "title": [
+    {
+      "kind": "word",
+      "text": "关于",
+      "py": [
+        "guān",
+        "yú"
+      ],
+      "gloss": "about"
+    },
+    {
+      "kind": "word",
+      "text": "开会",
+      "py": [
+        "kāi",
+        "huì"
+      ],
+      "gloss": "have a meeting"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "会",
+      "py": [
+        "huì"
+      ],
+      "gloss": "meeting"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-01-14",
+  "teaser": "A company has too many meetings, so the manager calls a meeting about it.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "会",
+          "py": [
+            "huì"
+          ],
+          "gloss": "meeting"
+        },
+        {
+          "kind": "word",
+          "text": "太",
+          "py": [
+            "tài"
+          ],
+          "gloss": "too, so"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "py": [
+            "duō"
+          ],
+          "gloss": "many, much"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or a change"
+        }
+      ],
+      "english_title": "Too Many Meetings",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "部门",
+            "py": [
+              "bù",
+              "mén"
+            ],
+            "gloss": "department"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "meeting"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有时候",
+            "py": [
+              "yǒu",
+              "shí",
+              "hou"
+            ],
+            "gloss": "sometimes"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "hold (a meeting)"
+          },
+          {
+            "kind": "word",
+            "text": "五",
+            "py": [
+              "wǔ"
+            ],
+            "gloss": "five"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "忙",
+            "py": [
+              "máng"
+            ],
+            "gloss": "busy"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "开会",
+            "py": [
+              "kāi",
+              "huì"
+            ],
+            "gloss": "have a meeting"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "时间",
+            "py": [
+              "shí",
+              "jiān"
+            ],
+            "gloss": "time"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "于是",
+            "py": [
+              "yú",
+              "shì"
+            ],
+            "gloss": "so, and then"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "通知",
+            "py": [
+              "tōng",
+              "zhī"
+            ],
+            "gloss": "inform; notice"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "下午",
+            "py": [
+              "xià",
+              "wǔ"
+            ],
+            "gloss": "afternoon"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "开会",
+            "py": [
+              "kāi",
+              "huì"
+            ],
+            "gloss": "have a meeting"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "讨论",
+            "py": [
+              "tǎo",
+              "lùn"
+            ],
+            "gloss": "discuss"
+          },
+          {
+            "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "how"
+          },
+          {
+            "kind": "word",
+            "text": "减少",
+            "py": [
+              "jiǎn",
+              "shǎo"
+            ],
+            "gloss": "reduce"
+          },
+          {
+            "kind": "word",
+            "text": "开会",
+            "py": [
+              "kāi",
+              "huì"
+            ],
+            "gloss": "have a meeting"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "同事",
+            "py": [
+              "tóng",
+              "shì"
+            ],
+            "gloss": "colleague"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "makes a word for people plural"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "觉得",
+            "py": [
+              "jué",
+              "de"
+            ],
+            "gloss": "think, feel"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好笑",
+            "py": [
+              "hǎo",
+              "xiào"
+            ],
+            "gloss": "funny"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Our department has too many meetings, sometimes five in one day.\nEveryone is so busy with meetings that there’s no time to work.\nSo the manager sent everyone a message:\n“Meeting at three this afternoon to discuss how to have fewer meetings.”\nMy colleagues all found that very funny.",
+      "focus": [
+        {
+          "term": "讨论",
+          "pinyin": [
+            "tǎo",
+            "lùn"
+          ],
+          "meaning": "discuss",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "讨论",
+              "py": [
+                "tǎo",
+                "lùn"
+              ],
+              "gloss": "discuss"
+            },
+            {
+              "kind": "word",
+              "text": "一下",
+              "py": [
+                "yí",
+                "xià"
+              ],
+              "gloss": "briefly (softens a request)"
+            },
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "问题",
+              "py": [
+                "wèn",
+                "tí"
+              ],
+              "gloss": "question, problem"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "减少",
+          "pinyin": [
+            "jiǎn",
+            "shǎo"
+          ],
+          "meaning": "reduce",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "py": [
+                "xiǎng"
+              ],
+              "gloss": "want to"
+            },
+            {
+              "kind": "word",
+              "text": "减少",
+              "py": [
+                "jiǎn",
+                "shǎo"
+              ],
+              "gloss": "reduce"
+            },
+            {
+              "kind": "word",
+              "text": "工作",
+              "py": [
+                "gōng",
+                "zuò"
+              ],
+              "gloss": "work, job"
+            },
+            {
+              "kind": "word",
+              "text": "时间",
+              "py": [
+                "shí",
+                "jiān"
+              ],
+              "gloss": "time"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "讨论",
+          "py": [
+            "tǎo",
+            "lùn"
+          ],
+          "gloss": "discuss"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "结果",
+          "py": [
+            "jié",
+            "guǒ"
+          ],
+          "gloss": "result; as a result"
+        }
+      ],
+      "english_title": "The Result",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "meeting"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "hold (a meeting)"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hour"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "提",
+            "py": [
+              "tí"
+            ],
+            "gloss": "raise, bring up"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "意见",
+            "py": [
+              "yì",
+              "jiàn"
+            ],
+            "gloss": "opinion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "有人",
+            "py": [
+              "yǒu",
+              "rén"
+            ],
+            "gloss": "someone"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "meeting"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有人",
+            "py": [
+              "yǒu",
+              "rén"
+            ],
+            "gloss": "someone"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "meeting"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "长",
+            "py": [
+              "cháng"
+            ],
+            "gloss": "long"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "最后",
+            "py": [
+              "zuì",
+              "hòu"
+            ],
+            "gloss": "last, finally"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "表",
+            "py": [
+              "biǎo"
+            ],
+            "gloss": "watch"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "满意",
+            "py": [
+              "mǎn",
+              "yì"
+            ],
+            "gloss": "satisfied"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "讨论",
+            "py": [
+              "tǎo",
+              "lùn"
+            ],
+            "gloss": "discuss"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "成功",
+            "py": [
+              "chéng",
+              "gōng"
+            ],
+            "gloss": "successful; succeed"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "不过",
+            "py": [
+              "bú",
+              "guò"
+            ],
+            "gloss": "however, but"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "时间",
+            "py": [
+              "shí",
+              "jiān"
+            ],
+            "gloss": "time"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "够",
+            "py": [
+              "gòu"
+            ],
+            "gloss": "enough"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "剩下",
+            "py": [
+              "shèng",
+              "xià"
+            ],
+            "gloss": "be left over, remain"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "问题",
+            "py": [
+              "wèn",
+              "tí"
+            ],
+            "gloss": "question, problem"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "开会",
+            "py": [
+              "kāi",
+              "huì"
+            ],
+            "gloss": "have a meeting"
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "and then"
+          },
+          {
+            "kind": "word",
+            "text": "讨论",
+            "py": [
+              "tǎo",
+              "lùn"
+            ],
+            "gloss": "discuss"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The meeting lasted three hours, and everyone gave an opinion.\nSome said there were too many meetings. Some said they were too long.\nAt last, the manager looked at his watch and said, satisfied,\n“Today’s discussion was a great success!\nHowever, we’ve run out of time.\nWe’ll have a meeting tomorrow to discuss the rest.”",
+      "focus": [
+        {
+          "term": "意见",
+          "pinyin": [
+            "yì",
+            "jiàn"
+          ],
+          "meaning": "opinion",
+          "example": [
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "py": [
+                "shén",
+                "me"
+              ],
+              "gloss": "what"
+            },
+            {
+              "kind": "word",
+              "text": "意见",
+              "py": [
+                "yì",
+                "jiàn"
+              ],
+              "gloss": "opinion"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "py": [
+                "ma"
+              ],
+              "gloss": "makes a yes-or-no question"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "剩下",
+          "pinyin": [
+            "shèng",
+            "xià"
+          ],
+          "meaning": "be left over, remain",
+          "example": [
+            {
+              "kind": "word",
+              "text": "剩下",
+              "py": [
+                "shèng",
+                "xià"
+              ],
+              "gloss": "be left over, remain"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "菜",
+              "py": [
+                "cài"
+              ],
+              "gloss": "dish, vegetables"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "py": [
+                "míng",
+                "tiān"
+              ],
+              "gloss": "tomorrow"
+            },
+            {
+              "kind": "word",
+              "text": "再",
+              "py": [
+                "zài"
+              ],
+              "gloss": "and then"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "py": [
+                "chī"
+              ],
+              "gloss": "eat"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

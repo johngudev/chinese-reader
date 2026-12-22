@@ -1,0 +1,18 @@
+IMAGES FOR: Dad’s Password (爸爸的密码), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young woman of about twenty-five with long hair and a cream turtleneck; her father, about fifty-eight, with a grey cardigan and reading glasses on his forehead; an old desktop computer on a small desk in a living room decorated for the Spring Festival.
+
+PICTURE 1, saved as 01.webp (chapter 1: Take a Guess)
+Scene: a cosy living room with red paper lanterns and a plate of tangerines. The daughter sits at the old computer with one hand on the keyboard and looks up at her father with a hurt, disbelieving face. He stands behind her chair with his hands behind his back and a mysterious little smile.
+Important: the computer screen cannot be read. Red decorations have no readable characters.
+
+PICTURE 2, saved as 02.webp (chapter 2: An Important Day)
+Scene: evening in a quieter living room, without decorations: this is how it is when the daughter is away. The father sits alone at the old computer, his glasses on his nose, typing with one finger, his face softly lit by the screen. He is smiling. On the desk stands a framed photo of his daughter, and beside it a small calendar with one day circled in red.
+Important: the feeling is love and waiting, not sadness. No readable numbers or writing anywhere.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

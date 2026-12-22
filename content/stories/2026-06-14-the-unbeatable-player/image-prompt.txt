@@ -1,0 +1,18 @@
+IMAGES FOR: The Unbeatable Player (赢不了的人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a boy of about thirteen with spiky hair and a blue T-shirt; his mother, about forty-two, with glasses, a bathrobe and her hair in a towel; two computers.
+
+PICTURE 1, saved as 01.webp (chapter 1: “Go to Bed Early”)
+Scene: a boy’s bedroom at night, lit by the colourful light of a computer screen. The boy with the spiky hair has thrown himself back in his chair, both hands in his hair, having lost once again. On the wall behind him, the light of the screen throws the huge shadow of a mysterious champion.
+Important: no real game, character or logo on the screen, only coloured light. The mystery is the point of the picture.
+
+PICTURE 2, saved as 02.webp (chapter 2: In the Kitchen)
+Scene: a dark kitchen in the middle of the night. At the table sits the mother in her bathrobe with a towel around her hair, her glasses reflecting the light of a laptop, a notebook full of tactical arrows and a big cup of coffee beside her, caught in the act. In the doorway stands the boy in pyjamas with a glass in his hand and his jaw dropped.
+Important: her guilty face is the joke. The notebook has only arrows and circles, no writing. No game or logo on the screen.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

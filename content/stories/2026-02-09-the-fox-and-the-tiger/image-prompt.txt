@@ -1,0 +1,18 @@
+IMAGES FOR: The Fox and the Tiger (狐狸和老虎), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1: a big, strong, slightly slow orange tiger and a small, elegant, clever red fox in a green forest. Chapter 2 is set today: a young man of about twenty-three with slicked hair and a too-shiny suit, his colleagues, and the manager, a very tall woman of about forty-five with a dark red dress.
+
+PICTURE 1, saved as 01.webp (chapter 1: Walk Behind Me)
+Scene: a green forest with golden light. The small red fox walks in front with her nose high in the air and her tail like a flag, like a queen on parade. Close behind her, the huge tiger follows, amazed. On both sides of the path, deer, rabbits, monkeys and a wild boar flee in panic, all looking not at the fox but at the tiger behind her.
+Important: the animals’ eyes are on the tiger. The fox is enjoying herself.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Manager Said So)
+Scene: a modern office. The young man in the shiny suit sits with his feet on a desk, one finger raised, giving orders, a coffee already in his hand. The colleagues in front of him, with stacks of copies, are no longer looking at him: they stare past him with wide eyes and hidden smiles. Behind his chair towers the very tall manager in the dark red dress, her arms folded. Her shadow on the wall has the shape of a tiger.
+Important: the tiger-shaped shadow connects the two chapters. No readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

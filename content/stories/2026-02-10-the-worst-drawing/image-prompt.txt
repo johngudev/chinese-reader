@@ -1,0 +1,18 @@
+IMAGES FOR: The Worst Drawing (最难看的画), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a girl of about seven with two short braids and a yellow raincoat-style jacket; her dog, small, brown and white, with one ear up, one ear down and very big round eyes; the girl’s drawing, a wild crayon scribble of a dog with a huge head, enormous round eyes and five legs.
+
+PICTURE 1, saved as 01.webp (chapter 1: Five Legs)
+Scene: a kitchen table covered with crayons. The girl holds up her finished drawing to her mother with great pride. Her mother bends down to look, one hand over her mouth, trying hard not to laugh. An empty dog basket stands in the corner.
+Important: the drawing is easy to see: a funny scribbled dog with five legs, a giant head and two enormous round eyes.
+
+PICTURE 2, saved as 02.webp (chapter 2: Those Eyes)
+Scene: a grassy river bank in the evening light. A man on an evening walk crouches down and laughs with delight. In front of him sits the lost dog, one ear up and one ear down, a little muddy, staring at him with exactly the same enormous round eyes as in the drawing. The man holds the crayon drawing up next to the dog to compare them.
+Important: the dog’s eyes and the eyes in the drawing match perfectly. That is the joke.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

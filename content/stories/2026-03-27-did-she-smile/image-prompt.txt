@@ -1,0 +1,18 @@
+IMAGES FOR: Did She Smile? (她笑了吗？), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a delivery rider in his twenties in a plain yellow jacket and helmet, with no logo; an old woman of about eighty with white hair in a bun and a purple cardigan; her small, tidy flat with one round table.
+
+PICTURE 1, saved as 01.webp (chapter 1: Six O’Clock)
+Scene: the doorway of the old woman’s flat in the evening. The delivery rider holds out a paper bag with both hands. The old woman smiles up at him and pushes a big red apple into his other hand. On the wall behind her hangs a photo of a young man in a graduation gown.
+Important: she is alone in the flat. The feeling is kind and a little lonely. No logo or writing on the bag or jacket.
+
+PICTURE 2, saved as 02.webp (chapter 2: Today)
+Scene: seen from the hallway through the open door. In the warm light of the flat, the old woman sits at the round table and gazes at her grown-up son with shining eyes and the biggest smile, holding his sleeve as if he might disappear. The son, about forty, with a suitcase still beside him, pours her tea. In the dark hallway in front, the delivery rider looks down at his phone and smiles.
+Important: the old woman’s smile is the brightest thing in the picture. The phone screen cannot be read.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

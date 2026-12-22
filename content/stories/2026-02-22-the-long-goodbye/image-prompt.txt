@@ -1,0 +1,18 @@
+IMAGES FOR: The Long Goodbye (说“再见”), 2 pictures, one for each chapter
+
+Keep these the same in every picture: Mom, a cheerful woman in her forties in a red cardigan; two guests, a husband in a brown jacket and a wife in a green coat; an apartment decorated for the Chinese New Year with red lanterns.
+
+PICTURE 1, saved as 01.webp (chapter 1: Time to Go)
+Scene: the doorway of the apartment at night. The two guests already have their coats, scarves and shoes on and carry bags of fruit, but all three adults are deep in lively conversation, laughing and waving their hands. Behind them, a boy leans against the wall, half asleep, with his chin on his chest.
+Important: they are clearly saying goodbye and clearly not leaving. Any clock has no readable numbers.
+
+PICTURE 2, saved as 02.webp (chapter 2: Goodbye Again)
+Scene: the same apartment door, very late at night. The two guests stand outside again, embarrassed; the wife points apologetically at a phone lying on the sofa inside. Mom, already in her slippers, throws the door wide open, delighted, and waves them in with both arms. In the background, the boy in pyjamas covers his face with a cushion.
+Important: Mom’s joy at seeing them again is the joke. The phone screen cannot be read.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

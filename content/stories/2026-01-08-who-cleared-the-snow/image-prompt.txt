@@ -1,0 +1,18 @@
+IMAGES FOR: Who Cleared the Snow? (谁扫的雪？), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young woman in her late twenties with a short black ponytail and a red scarf; her neighbor, a round-faced man of about forty in a blue padded jacket; two small houses side by side with one shared path; deep snow everywhere.
+
+PICTURE 1, saved as 01.webp (chapter 1: A Cake for My Neighbor)
+Scene: a bright winter morning. The young woman stands at her neighbor’s open door, beaming, and holds out a cream cake on a plate. The neighbor takes it with a stiff, guilty smile, his eyes sliding sideways. Behind them, the path in front of both houses has been swept perfectly clean, with high banks of snow on each side.
+Important: his guilty look is the clue. He should not look wicked, only embarrassed.
+
+PICTURE 2, saved as 02.webp (chapter 2: Five O’Clock)
+Scene: before sunrise, with blue light and a street lamp glowing over the snow. A cheerful old man in an orange street cleaner’s vest is sweeping the shared path with a big bamboo broom. The young woman stands in her doorway with a shovel, her mouth open in surprise. The neighbor stands in his own doorway in slippers, one hand behind his head, blushing, an empty cake plate in his other hand.
+Important: all three people are clearly visible.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

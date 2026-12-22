@@ -1,0 +1,1351 @@
+{
+  "english_title": "What the Cat Didn’t Teach",
+  "title": [
+    {
+      "kind": "word",
+      "text": "猫",
+      "py": [
+        "māo"
+      ],
+      "gloss": "cat"
+    },
+    {
+      "kind": "word",
+      "text": "老师",
+      "py": [
+        "lǎo",
+        "shī"
+      ],
+      "gloss": "teacher"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "最后",
+      "py": [
+        "zuì",
+        "hòu"
+      ],
+      "gloss": "last, finally"
+    },
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yí"
+      ],
+      "gloss": "one, a"
+    },
+    {
+      "kind": "word",
+      "text": "课",
+      "py": [
+        "kè"
+      ],
+      "gloss": "class, lesson"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-01-03",
+  "teaser": "A tiger asks a cat to be his teacher. The cat teaches him almost everything.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "耐心",
+          "py": [
+            "nài",
+            "xīn"
+          ],
+          "gloss": "patient; patience"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "老师",
+          "py": [
+            "lǎo",
+            "shī"
+          ],
+          "gloss": "teacher"
+        }
+      ],
+      "english_title": "A Patient Teacher",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "久",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "long (time)"
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, know how to"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
+              "māo"
+            ],
+            "gloss": "cat"
+          },
+          {
+            "kind": "word",
+            "text": "当",
+            "py": [
+              "dāng"
+            ],
+            "gloss": "be, work as"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
+              "māo"
+            ],
+            "gloss": "cat"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "耐心",
+            "py": [
+              "nài",
+              "xīn"
+            ],
+            "gloss": "patient; patience"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "跳",
+            "py": [
+              "tiào"
+            ],
+            "gloss": "jump, dance"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "学",
+            "py": [
+              "xué"
+            ],
+            "gloss": "learn, study"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "快",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "fast, quickly; hurry"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "越来越",
+            "py": [
+              "yuè",
+              "lái",
+              "yuè"
+            ],
+            "gloss": "more and more"
+          },
+          {
+            "kind": "word",
+            "text": "骄傲",
+            "py": [
+              "jiāo",
+              "ào"
+            ],
+            "gloss": "proud"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "肚子",
+            "py": [
+              "dù",
+              "zi"
+            ],
+            "gloss": "stomach, belly"
+          },
+          {
+            "kind": "word",
+            "text": "饿",
+            "py": [
+              "è"
+            ],
+            "gloss": "hungry"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "心里",
+            "py": [
+              "xīn",
+              "li"
+            ],
+            "gloss": "in one’s heart, to oneself"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "学",
+            "py": [
+              "xué"
+            ],
+            "gloss": "learn, study"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, know how to"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "需要",
+            "py": [
+              "xū",
+              "yào"
+            ],
+            "gloss": "need"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Long ago, the tiger couldn’t do anything,\nso he asked the cat to be his teacher.\nThe cat was very patient. She taught him to run, and she taught him to jump.\nThe tiger learned fast, and he grew prouder and prouder.\nOne day, when he was hungry, he thought to himself,\n“I’ve learned everything. I don’t need a teacher any more.”",
+      "focus": [
+        {
+          "term": "老虎",
+          "pinyin": [
+            "lǎo",
+            "hǔ"
+          ],
+          "meaning": "tiger",
+          "example": [
+            {
+              "kind": "word",
+              "text": "动物园",
+              "py": [
+                "dòng",
+                "wù",
+                "yuán"
+              ],
+              "gloss": "zoo"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "py": [
+                "liǎng"
+              ],
+              "gloss": "two"
+            },
+            {
+              "kind": "word",
+              "text": "只",
+              "py": [
+                "zhī"
+              ],
+              "gloss": "measure word for animals"
+            },
+            {
+              "kind": "word",
+              "text": "老虎",
+              "py": [
+                "lǎo",
+                "hǔ"
+              ],
+              "gloss": "tiger"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "耐心",
+          "pinyin": [
+            "nài",
+            "xīn"
+          ],
+          "meaning": "patient; patience",
+          "example": [
+            {
+              "kind": "word",
+              "text": "学习",
+              "py": [
+                "xué",
+                "xí"
+              ],
+              "gloss": "study"
+            },
+            {
+              "kind": "word",
+              "text": "需要",
+              "py": [
+                "xū",
+                "yào"
+              ],
+              "gloss": "need"
+            },
+            {
+              "kind": "word",
+              "text": "耐心",
+              "py": [
+                "nài",
+                "xīn"
+              ],
+              "gloss": "patient; patience"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "树",
+          "py": [
+            "shù"
+          ],
+          "gloss": "tree"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "py": [
+            "shang"
+          ],
+          "gloss": "on, in"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "猫",
+          "py": [
+            "māo"
+          ],
+          "gloss": "cat"
+        }
+      ],
+      "english_title": "Up the Tree",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "忽然",
+            "py": [
+              "hū",
+              "rán"
+            ],
+            "gloss": "suddenly"
+          },
+          {
+            "kind": "word",
+            "text": "向",
+            "py": [
+              "xiàng"
+            ],
+            "gloss": "toward, from"
+          },
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
+              "māo"
+            ],
+            "gloss": "cat"
+          },
+          {
+            "kind": "word",
+            "text": "跳",
+            "py": [
+              "tiào"
+            ],
+            "gloss": "jump, dance"
+          },
+          {
+            "kind": "word",
+            "text": "过去",
+            "py": [
+              "guò",
+              "qù"
+            ],
+            "gloss": "go over; pass"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
+              "māo"
+            ],
+            "gloss": "cat"
+          },
+          {
+            "kind": "word",
+            "text": "马上",
+            "py": [
+              "mǎ",
+              "shàng"
+            ],
+            "gloss": "right away"
+          },
+          {
+            "kind": "word",
+            "text": "爬",
+            "py": [
+              "pá"
+            ],
+            "gloss": "climb"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "棵",
+            "py": [
+              "kē"
+            ],
+            "gloss": "measure word for trees and plants"
+          },
+          {
+            "kind": "word",
+            "text": "大树",
+            "py": [
+              "dà",
+              "shù"
+            ],
+            "gloss": "big tree"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老虎",
+            "py": [
+              "lǎo",
+              "hǔ"
+            ],
+            "gloss": "tiger"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, know how to"
+          },
+          {
+            "kind": "word",
+            "text": "爬",
+            "py": [
+              "pá"
+            ],
+            "gloss": "climb"
+          },
+          {
+            "kind": "word",
+            "text": "树",
+            "py": [
+              "shù"
+            ],
+            "gloss": "tree"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "着急",
+            "py": [
+              "zháo",
+              "jí"
+            ],
+            "gloss": "worried, anxious"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "喊",
+            "py": [
+              "hǎn"
+            ],
+            "gloss": "shout"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这个",
+            "py": [
+              "zhè",
+              "ge"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "why, how come"
+          },
+          {
+            "kind": "word",
+            "text": "没",
+            "py": [
+              "méi"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
+              "māo"
+            ],
+            "gloss": "cat"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "回答",
+            "py": [
+              "huí",
+              "dá"
+            ],
+            "gloss": "answer"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "如果",
+            "py": [
+              "rú",
+              "guǒ"
+            ],
+            "gloss": "if"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "哪儿",
+            "py": [
+              "nǎ",
+              "r"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "adds a questioning tone"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Suddenly, the tiger leaped at the cat!\nAt once, the cat climbed up a big tree.\nThe tiger couldn’t climb trees. He shouted anxiously,\n“Teacher, why didn’t you teach me this?”\nThe cat smiled and answered,\n“If I had taught you everything, where would I be now?”",
+      "focus": [
+        {
+          "term": "喊",
+          "pinyin": [
+            "hǎn"
+          ],
+          "meaning": "shout",
+          "example": [
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "in the middle of doing"
+            },
+            {
+              "kind": "word",
+              "text": "外面",
+              "py": [
+                "wài",
+                "miàn"
+              ],
+              "gloss": "outside"
+            },
+            {
+              "kind": "word",
+              "text": "喊",
+              "py": [
+                "hǎn"
+              ],
+              "gloss": "shout"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "如果",
+          "pinyin": [
+            "rú",
+            "guǒ"
+          ],
+          "meaning": "if",
+          "example": [
+            {
+              "kind": "word",
+              "text": "如果",
+              "py": [
+                "rú",
+                "guǒ"
+              ],
+              "gloss": "if"
+            },
+            {
+              "kind": "word",
+              "text": "下雨",
+              "py": [
+                "xià",
+                "yǔ"
+              ],
+              "gloss": "rain (fall)"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "就",
+              "py": [
+                "jiù"
+              ],
+              "gloss": "then, right away"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "py": [
+                "bú"
+              ],
+              "gloss": "not"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

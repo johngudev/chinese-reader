@@ -1,0 +1,18 @@
+IMAGES FOR: Thirty Years Late (迟到三十年的信), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a mail carrier, a young woman of about twenty-five with a dark green uniform jacket and freckles; an old woman of about sixty with a lively face and a red knitted shawl; her husband, tall and thin, with white hair and braces; one old yellow envelope.
+
+PICTURE 1, saved as 01.webp (chapter 1: Behind the Desk)
+Scene: an old post office being moved out, with piles of boxes and beams of dusty light. The young mail carrier kneels behind a heavy old wooden desk that has just been pushed away from the wall. She holds up a yellowed envelope covered with dust and cobwebs and blows on it, her eyes wide with curiosity.
+Important: the old envelope glows a little in the light. Its writing cannot be read.
+
+PICTURE 2, saved as 02.webp (chapter 2: Saturday at Three)
+Scene: the front door of a small house with autumn leaves on the steps. The old woman in the red shawl reads the yellowed letter and laughs with tears in her eyes. Her husband, white-haired and in braces, waves both arms in triumph like a man who has finally won an argument after thirty years. The young mail carrier on the doorstep holds her cap to her chest, delighted.
+Important: the old couple’s love and humour are the centre of the picture. The letter has no readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

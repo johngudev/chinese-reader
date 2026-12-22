@@ -1,0 +1,18 @@
+IMAGES FOR: The Office Plant (办公室的植物), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the narrator, a neat young woman with short hair and a navy blazer; two colleagues: a big man with a beard and a slim man in a striped shirt; a cleaning lady of about fifty-five with a yellow headscarf and a mop; a perfect, shiny, bright green plant in a white pot.
+
+PICTURE 1, saved as 01.webp (chapter 1: My Secret)
+Scene: an empty office early in the morning, with sun coming through the window. The young woman, the first to arrive, waters the bright green plant with a small watering can and smiles at it tenderly, like a proud mother. She looks over her shoulder to make sure that nobody sees her.
+Important: the plant is a little too perfect and too shiny. A small puddle is spreading on the floor under the pot.
+
+PICTURE 2, saved as 02.webp (chapter 2: Everyone’s Secret)
+Scene: the same office, half empty, with moving boxes. The young woman hugs the plant in its white pot. The bearded man and the man in the striped shirt both hold their own small watering cans and point at themselves. In front of them stands the cleaning lady with the mop, bending one plant leaf between two fingers with a look that says everything. All three stare at the leaf with open mouths.
+Important: three watering cans, one plastic plant. The bent leaf is easy to see.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

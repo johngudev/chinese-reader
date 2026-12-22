@@ -1,0 +1,18 @@
+IMAGES FOR: The Meeting About Meetings (关于开会的会), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a manager of about fifty with a shiny bald head, a red tie and great enthusiasm; five tired office workers: a woman with a bun, a man with a goatee, a young man with headphones, a woman with big round glasses and a man with a coffee mug; a meeting room with a long table and a clock without numbers.
+
+PICTURE 1, saved as 01.webp (chapter 1: Too Many Meetings)
+Scene: an open-plan office full of unfinished work: towers of paper, ringing phones, sticky notes everywhere. The five tired workers have just looked up from their phones at the same moment and stare at each other, half laughing, half crying. In the background, the bald manager with the red tie waves cheerfully from the door of the meeting room.
+Important: the workers’ shared look is the joke. No readable writing on papers or screens.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Result)
+Scene: the meeting room, late in the evening; it is dark outside. The manager stands at the head of the table, fresh and happy, his arms spread in triumph. The five workers have collapsed around the table: one sleeps on his arms, one stares into an empty mug, one has slid halfway under the table, one has her glasses crooked, one looks at the ceiling. Empty cups and pizza boxes are everywhere.
+Important: the contrast between the happy manager and the exhausted team is the joke. No readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

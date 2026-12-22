@@ -1,0 +1,18 @@
+IMAGES FOR: To Whoever Lives Here (给住在这里的人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young woman of about twenty-five with a red bandana in her hair and denim overalls; a small, sunny top-floor room with a slanted ceiling and a round window; an old tin box; a long letter in many different handwritings.
+
+PICTURE 1, saved as 01.webp (chapter 1: The Box)
+Scene: a small empty top-floor room full of morning sun from a round window. The young woman with the red bandana sits on the bare wooden floor among moving boxes. A loose board under the window has been lifted, and she has just opened an old tin box; she reads the first page of a long letter with a growing smile.
+Important: the light falls through the round window onto the letter. No readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: One More Line)
+Scene: the same room three years later, now with packed boxes, plants on the window sill and lighter patches on the wall where pictures hung. The young woman, her hair longer, sits on the floor in the same place and writes the last line of the letter with a pen, smiling with wet eyes. Above her, through a soft-edged opening in the ceiling, we see a child of about ten playing the piano with great joy, musical notes floating down.
+Important: the child, the music and the letter are connected by the light. No readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

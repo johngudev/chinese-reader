@@ -1,0 +1,18 @@
+IMAGES FOR: They Are So Strange (他们真奇怪), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young monkey with big brown eyes and golden fur, and its calm mother; a zoo enclosure with rocks, ropes and a big window; human visitors. In both pictures we look from the monkeys’ side, out through the glass at the people.
+
+PICTURE 1, saved as 01.webp (chapter 1: Nine O’Clock)
+Scene: a row of people of all shapes and sizes in bright clothes stands behind a big window: a very tall man, a very round man, a lady in a huge hat, and small children running about. Almost all of them stare down at the phones in their hands. We see them from behind the shoulders of two watchers whose dark, blurred backs are at the very edge of the picture.
+Important: do NOT show that the watchers are monkeys: only soft dark shapes at the edge. This picture must keep the secret. Phone screens cannot be read.
+
+PICTURE 2, saved as 02.webp (chapter 2: He Looked at Me)
+Scene: now we see everything: a small boy and a young golden monkey stand nose to nose on the two sides of the zoo window, their hands pressed against the same spot on the glass, both smiling the same wide smile. Behind the monkey, on a rock, its mother watches calmly. Behind the boy, the grown-ups are still looking down at their phones.
+Important: the two matching smiles are the centre of the picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

@@ -1,0 +1,18 @@
+IMAGES FOR: Not Sweet Today (今天的西瓜不甜), 2 pictures, one for each chapter
+
+Keep these the same in every picture: an old watermelon seller with a deeply lined, honest face, a straw hat and a white undershirt; his wooden cart full of green striped watermelons, with a small piece of cardboard as a sign; a summer street with other melon sellers.
+
+PICTURE 1, saved as 01.webp (chapter 1: Who Will Buy Them?)
+Scene: a hot summer street with a row of watermelon carts. On the left and right, loud sellers hold up slices of red melon, shout and wave at the crowd. In the middle, one old man sits quietly on a stool behind his cart, fanning himself with a palm leaf, with a small cardboard sign and no customers at all. A young woman with a shopping bag has stopped and looks at the sign in surprise.
+Important: his calm among the noise is the centre of the picture. The sign has only scribbled lines, no readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: Sweet Today)
+Scene: the same street the next day. A long, happy crowd stands around the old man’s cart; he cuts open a watermelon, bright red and dripping with juice, and hands a slice to a child. The other sellers, with full carts and no customers, look on with folded arms. A cheerful middle-aged woman with a melon under each arm talks to the young woman from the first picture.
+Important: the old man is as calm as before. No readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

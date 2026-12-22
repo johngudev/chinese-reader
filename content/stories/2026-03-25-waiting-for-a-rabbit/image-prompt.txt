@@ -1,0 +1,18 @@
+IMAGES FOR: Waiting for a Rabbit (等兔子的人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1 is set in ancient China: a thin young farmer with a straw hat and rolled-up trousers, a field with one tree, a brown rabbit. Chapter 2 is set today: a young man of about twenty-four with bleached hair and a hooded sweatshirt, and his grandmother, about seventy-five, with a green knitted vest.
+
+PICTURE 1, saved as 01.webp (chapter 1: A Free Dinner)
+Scene: ancient China, a sunny field in late summer. The thin young farmer sits under the only tree with his straw hat over his knees, smiling hopefully, a pair of chopsticks and an empty bowl ready beside him. His field around him is completely overgrown with tall weeds, and his hoe is covered in flowering vines. Far away on the hill, several rabbits sit and watch him with amusement.
+Important: the overgrown field and the empty bowl tell the story. No dead animal.
+
+PICTURE 2, saved as 02.webp (chapter 2: One Million Views)
+Scene: a messy bedroom today. The young man with the bleached hair sits cross-legged on the floor in front of a phone on a tripod, under a ring light, his chin in his hands, surrounded by empty noodle cups. His grandmother in the green knitted vest stands in the doorway with a broom and one raised eyebrow. On the wall behind him hangs an old painting of a farmer waiting under a tree.
+Important: the young man sits in exactly the same pose as the farmer. The phone screen cannot be read.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

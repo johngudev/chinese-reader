@@ -1,0 +1,18 @@
+IMAGES FOR: Three Knocks (敲三下门), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young man of about thirty with a thick sweater, slippers and messy hair; a neighbor, an old man with a grey beard and a pipe; a small scruffy black-and-white dog with one white paw; an old wooden house with a heavy green door.
+
+PICTURE 1, saved as 01.webp (chapter 1: Every Midnight)
+Scene: an old wooden house on a windy autumn night with a full moon. The young man in the thick sweater holds the heavy green door open and leans out with a lantern, looking left and right at eye level into the dark, empty garden, his hair standing up. Swirling leaves throw strange shadows.
+Important: spooky but playful, like a children’s ghost story. At the very bottom of the picture, outside the light, only the tip of a small tail is visible. Nothing frightening.
+
+PICTURE 2, saved as 02.webp (chapter 2: Behind the Door)
+Scene: the same doorway, now full of warm light. On the doormat sits the small scruffy dog with one white paw still raised to knock, its head tilted, looking up with hopeful round eyes. The young man crouches in front of it, melting with relief and love, and holds out a plate with a piece of meat. The old neighbor leans over the fence with his pipe and laughs.
+Important: the raised white paw is the joke.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

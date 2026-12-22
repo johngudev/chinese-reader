@@ -1,0 +1,18 @@
+IMAGES FOR: She Reads the Ending First (先看最后一页), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a young woman of about twenty-seven with long dark hair, a fringe and a lilac dress; a young man of the same age with glasses and a corduroy jacket; a small book with a blue cover.
+
+PICTURE 1, saved as 01.webp (chapter 1: I Need to Know)
+Scene: a cosy second-hand bookshop. The young woman in the lilac dress stands between the shelves with a thick novel open at the very last page, reading with great concentration, a stack of other books under her arm. Behind the next shelf, the young man with the glasses watches her and smiles, already planning something, a small notebook in his hand.
+Important: we can clearly see that the book is open at the last page. No readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Last Page)
+Scene: a table by the window of a little café on a late summer evening, with a birthday cupcake and one candle. The young woman holds the small blue book open at the last page and looks over it at the young man with shining, wet eyes and a radiant smile. He is half out of his chair with nervousness, a tiny ring box open on the table.
+Important: this is the moment she says yes. The page has no readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

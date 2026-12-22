@@ -1,0 +1,18 @@
+IMAGES FOR: The Violin Upstairs (楼上的琴声), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the narrator, a man in his thirties with a short beard; the girl upstairs, first seen at about twelve with a long braid and a violin; an old apartment house with a wooden staircase.
+
+PICTURE 1, saved as 01.webp (chapter 1: A Note at the Door)
+Scene: a man’s bedroom at night. He lies in bed with his eyes wide open, staring at the ceiling, his pillow still pressed to one ear although there is nothing to hear. Moonlight falls through the window. Through the ceiling, in a soft faded second scene above him, the girl sits sadly beside her closed violin case, holding a small piece of paper.
+Important: both of them look unhappy. The paper has no readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: Louder, Please)
+Scene: a concert hall, seen from the audience. On the brightly lit stage, the girl, now a young woman of about eighteen in a long blue dress with the same braid, plays the violin with her whole body. In the front rows sits the man with the beard, now with a little grey in his hair, holding a ticket to his chest and smiling with wet eyes.
+Important: the light falls on both of them. The ticket has no readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.
