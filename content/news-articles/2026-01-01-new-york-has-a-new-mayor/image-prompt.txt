@@ -1,0 +1,11 @@
+IMAGE NEEDED: New York Has a New Mayor, January 1, 2026
+
+A real photo that clearly shows the news: Zohran Mamdani becoming mayor of New York.
+
+Not wanted: a photo of only the building or place. That was tried and did not fit the article.
+
+Use a photo with a licence that allows reuse on a website. Public domain or CC0 is best, because the site has no place to show a photo credit yet.
+
+File name: 01.webp, saved in this folder. Use exactly this name: story.json already points to it.
+Size: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

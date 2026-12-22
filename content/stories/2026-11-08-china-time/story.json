@@ -1,0 +1,482 @@
+{
+  "english_title": "China Time",
+  "title": [
+    {
+      "kind": "word",
+      "text": "中国",
+      "py": [
+        "zhōng",
+        "guó"
+      ],
+      "gloss": "China"
+    },
+    {
+      "kind": "word",
+      "text": "时间",
+      "py": [
+        "shí",
+        "jiān"
+      ],
+      "gloss": "time"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-11-08",
+  "teaser": "His watch is wrong, and he wants to keep it that way.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "中国",
+          "py": [
+            "zhōng",
+            "guó"
+          ],
+          "gloss": "China"
+        },
+        {
+          "kind": "word",
+          "text": "时间",
+          "py": [
+            "shí",
+            "jiān"
+          ],
+          "gloss": "time"
+        }
+      ],
+      "english_title": "China Time",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "朋友",
+            "py": [
+              "péng",
+              "you"
+            ],
+            "gloss": "friend"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look (quick look)"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "手表",
+            "py": [
+              "shǒu",
+              "biǎo"
+            ],
+            "gloss": "wristwatch"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "手表",
+            "py": [
+              "shǒu",
+              "biǎo"
+            ],
+            "gloss": "wristwatch"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "right, correct"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "zhōng",
+              "guó"
+            ],
+            "gloss": "China"
+          },
+          {
+            "kind": "word",
+            "text": "时间",
+            "py": [
+              "shí",
+              "jiān"
+            ],
+            "gloss": "time"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "起床",
+            "py": [
+              "qǐ",
+              "chuáng"
+            ],
+            "gloss": "get up"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "My friend took a look at my watch.\n“Your watch is wrong. It’s nighttime now.”\n“It isn’t wrong. It’s China time.\nI like to know\nif my mom is up yet.”",
+      "focus": [
+        {
+          "term": "手表",
+          "pinyin": [
+            "shǒu",
+            "biǎo"
+          ],
+          "meaning": "wristwatch",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "手表",
+              "py": [
+                "shǒu",
+                "biǎo"
+              ],
+              "gloss": "wristwatch"
+            },
+            {
+              "kind": "word",
+              "text": "坏",
+              "py": [
+                "huài"
+              ],
+              "gloss": "broken"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a change or new situation"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "错",
+          "pinyin": [
+            "cuò"
+          ],
+          "meaning": "wrong, mistaken",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "字",
+              "py": [
+                "zì"
+              ],
+              "gloss": "character"
+            },
+            {
+              "kind": "word",
+              "text": "写",
+              "py": [
+                "xiě"
+              ],
+              "gloss": "write"
+            },
+            {
+              "kind": "word",
+              "text": "错",
+              "py": [
+                "cuò"
+              ],
+              "gloss": "wrong, mistaken"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

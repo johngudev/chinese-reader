@@ -1,0 +1,580 @@
+{
+  "english_title": "Grandma’s Call",
+  "title": [
+    {
+      "kind": "word",
+      "text": "奶奶",
+      "py": [
+        "nǎi",
+        "nai"
+      ],
+      "gloss": "grandma (father’s mother)"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "电话",
+      "py": [
+        "diàn",
+        "huà"
+      ],
+      "gloss": "phone call"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-01-01",
+  "teaser": "Grandma can’t find her phone. So how is she calling?",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "奶奶",
+          "py": [
+            "nǎi",
+            "nai"
+          ],
+          "gloss": "grandma (father’s mother)"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "电话",
+          "py": [
+            "diàn",
+            "huà"
+          ],
+          "gloss": "phone call"
+        }
+      ],
+      "english_title": "Grandma’s Call",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma (father’s mother)"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "to, for"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "打电话",
+            "py": [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            "gloss": "make a phone call"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "哪儿",
+            "py": [
+              "nǎ",
+              "r"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "找",
+            "py": [
+              "zhǎo"
+            ],
+            "gloss": "look for"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bu"
+            ],
+            "gloss": "marks inability"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "shows an action succeeded"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma (father’s mother)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "手",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "hand"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma (father’s mother)"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "just, simply"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "听听",
+            "py": [
+              "tīng",
+              "ting"
+            ],
+            "gloss": "have a listen to"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "说话",
+            "py": [
+              "shuō",
+              "huà"
+            ],
+            "gloss": "talk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Grandma called me.\n“Where’s my phone? I can’t find it.”\nI laughed. “Grandma, it’s in your hand!”\n“I know,” she said.\n“I just wanted to hear you talk.”",
+      "focus": [
+        {
+          "term": "手",
+          "pinyin": [
+            "shǒu"
+          ],
+          "meaning": "hand",
+          "example": [
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "手",
+              "py": [
+                "shǒu"
+              ],
+              "gloss": "hand"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "什么",
+              "py": [
+                "shén",
+                "me"
+              ],
+              "gloss": "what"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "就",
+          "pinyin": [
+            "jiù"
+          ],
+          "meaning": "just, simply",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "就",
+              "py": [
+                "jiù"
+              ],
+              "gloss": "just, simply"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "py": [
+                "xiǎng"
+              ],
+              "gloss": "want to"
+            },
+            {
+              "kind": "word",
+              "text": "睡觉",
+              "py": [
+                "shuì",
+                "jiào"
+              ],
+              "gloss": "sleep"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

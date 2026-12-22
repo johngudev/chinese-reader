@@ -1,0 +1,570 @@
+{
+  "english_title": "New York Has a New Mayor",
+  "title": [
+    {
+      "kind": "name",
+      "text": "New York",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "space",
+      "text": " ",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "有",
+      "py": [
+        "yǒu"
+      ],
+      "gloss": "have"
+    },
+    {
+      "kind": "word",
+      "text": "新",
+      "py": [
+        "xīn"
+      ],
+      "gloss": "new"
+    },
+    {
+      "kind": "word",
+      "text": "市长",
+      "py": [
+        "shì",
+        "zhǎng"
+      ],
+      "gloss": "mayor"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a change or new situation"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-01-01",
+  "teaser": "Zohran Mamdani starts his new job in an unusual place.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "name",
+          "text": "New York",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "space",
+          "text": " ",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "py": [
+            "yǒu"
+          ],
+          "gloss": "have"
+        },
+        {
+          "kind": "word",
+          "text": "新",
+          "py": [
+            "xīn"
+          ],
+          "gloss": "new"
+        },
+        {
+          "kind": "word",
+          "text": "市长",
+          "py": [
+            "shì",
+            "zhǎng"
+          ],
+          "gloss": "mayor"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a change or new situation"
+        }
+      ],
+      "english_title": "New York Has a New Mayor",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Zohran Mamdani",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "start"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do, work as"
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "New York",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "市长",
+            "py": [
+              "shì",
+              "zhǎng"
+            ],
+            "gloss": "mayor"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "job"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "地铁站",
+            "py": [
+              "dì",
+              "tiě",
+              "zhàn"
+            ],
+            "gloss": "subway station"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "start"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "第一",
+            "py": [
+              "dì",
+              "yī"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "polite measure word for people"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Muslim",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "市长",
+            "py": [
+              "shì",
+              "zhǎng"
+            ],
+            "gloss": "mayor"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "希望",
+            "py": [
+              "xī",
+              "wàng"
+            ],
+            "gloss": "hope"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "ride, sit"
+          },
+          {
+            "kind": "word",
+            "text": "公交车",
+            "py": [
+              "gōng",
+              "jiāo",
+              "chē"
+            ],
+            "gloss": "bus"
+          },
+          {
+            "kind": "word",
+            "text": "不要",
+            "py": [
+              "bú",
+              "yào"
+            ],
+            "gloss": "not require"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Today, Zohran Mamdani became\nthe mayor of New York.\nHis new job began in a subway station.\nHe is the city’s first Muslim mayor.\nHe hopes to make buses free for everyone.",
+      "focus": [
+        {
+          "term": "市长",
+          "pinyin": [
+            "shì",
+            "zhǎng"
+          ],
+          "meaning": "mayor",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "市长",
+              "py": [
+                "shì",
+                "zhǎng"
+              ],
+              "gloss": "mayor"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "py": [
+                "zuò"
+              ],
+              "gloss": "ride, sit"
+            },
+            {
+              "kind": "word",
+              "text": "公交车",
+              "py": [
+                "gōng",
+                "jiāo",
+                "chē"
+              ],
+              "gloss": "bus"
+            },
+            {
+              "kind": "word",
+              "text": "上班",
+              "py": [
+                "shàng",
+                "bān"
+              ],
+              "gloss": "go to work"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "公交车",
+          "pinyin": [
+            "gōng",
+            "jiāo",
+            "chē"
+          ],
+          "meaning": "bus",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "每天",
+              "py": [
+                "měi",
+                "tiān"
+              ],
+              "gloss": "every day"
+            },
+            {
+              "kind": "word",
+              "text": "坐",
+              "py": [
+                "zuò"
+              ],
+              "gloss": "ride, sit"
+            },
+            {
+              "kind": "word",
+              "text": "公交车",
+              "py": [
+                "gōng",
+                "jiāo",
+                "chē"
+              ],
+              "gloss": "bus"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "py": [
+                "xué",
+                "xiào"
+              ],
+              "gloss": "school"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

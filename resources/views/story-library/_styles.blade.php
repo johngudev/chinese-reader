@@ -121,8 +121,20 @@
     .sl .sl-def div { margin-top: 6px; }
 
     /* ───────────── shelf ───────────── */
-    .sl .sl-filters { gap: 9px; margin: 0; }
-    .sl .sl-filters input { font: inherit; color: inherit; background: #fff; border-radius: 6px; border: 1px solid var(--sl-line); padding: 10px 13px; width: 255px; }
+    .sl .sl-levels { display: flex; flex-shrink: 0; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 14px; }
+    .sl .sl-levels a, .sl .sl-levels button { font-size: inherit; line-height: normal; white-space: nowrap; padding: 8px 12px; border: 1px solid var(--sl-line); border-radius: 6px; }
+    .sl .sl-levels a:hover { border-color: #8a978f; }
+    .sl .sl-levels a[aria-current="page"] { background: var(--sl-ink); color: #fff; border-color: var(--sl-ink); }
+    .sl .sl-levels button { position: relative; cursor: default; color: #a3aaa6; background: #f6f6f3; }
+    .sl .sl-levels button:hover { border-color: var(--sl-line); }
+    .sl .sl-levels button::after {
+        content: attr(data-soon); position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(100% + 7px); z-index: 5;
+        padding: 6px 10px; border-radius: 6px; background: var(--sl-ink); color: #fff; font-size: 12px;
+        opacity: 0; visibility: hidden; pointer-events: none;
+    }
+    .sl .sl-levels button:hover::after, .sl .sl-levels button:focus::after { opacity: 1; visibility: visible; }
+    .sl .sl-filters { gap: 9px; margin: 0; min-width: 0; }
+    .sl .sl-filters input { font: inherit; color: inherit; background: #fff; border-radius: 6px; border: 1px solid var(--sl-line); padding: 10px 13px; width: 255px; min-width: 0; }
     .sl .sl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px; }
     .sl .sl-card { display: block; border-bottom: 1px solid var(--sl-line); padding-bottom: 21px; }
     .sl .sl-card:hover .sl-art { filter: brightness(.95); }
@@ -134,7 +146,6 @@
     .sl .sl-note { color: var(--sl-muted); font-size: 15px; line-height: 1.6; margin: 8px 0 0; }
     .sl .sl-note a { text-decoration: underline; text-underline-offset: 4px; }
     .sl .sl-note-alone { padding-top: 40px; }
-    .sl .sl-navhead-end { justify-content: flex-end; }
     .sl .sl-pager { display: flex; align-items: center; justify-content: center; gap: 16px; padding-top: 34px; font-size: 13px; color: var(--sl-muted); }
     .sl .sl-pager a { border: 1px solid var(--sl-line); border-radius: 6px; padding: 8px 13px; color: #192d2a; }
     .sl .sl-pager a:hover { border-color: #8a978f; }
@@ -145,6 +156,7 @@
     @media screen and (max-width: 980px) {
         .sl .sl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .sl .sl-navhead { flex-wrap: wrap; row-gap: 14px; }
+        .sl .sl-levels { flex-shrink: 1; }
         .sl .sl-filters { width: 100%; flex-wrap: wrap; }
         .sl .sl-filters input { flex: 1 1 200px; min-width: 0; }
     }
@@ -181,6 +193,9 @@
     @media screen and (max-width: 590px) {
         .sl .sl-grid { grid-template-columns: 1fr; gap: 24px; }
         .sl .sl-frame { padding-left: 12px; padding-right: 12px; }
+        .sl .sl-levels { gap: 6px; font-size: 13px; }
+        .sl .sl-levels a, .sl .sl-levels button { padding: 8px 9px; }
+        .sl .sl-levels button::after { padding: 5px 8px; font-size: 11px; }
         .sl .sl-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 14px; }
         .sl .sl-filters input { grid-column: 1 / -1; width: 100%; }
         .sl .sl-filters select { min-width: 0; padding: 9px 7px; font-size: 13px; }

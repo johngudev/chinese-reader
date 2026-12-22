@@ -1,0 +1,557 @@
+{
+  "english_title": "Dumplings or Sleep?",
+  "title": [
+    {
+      "kind": "word",
+      "text": "水饺",
+      "py": [
+        "shuǐ",
+        "jiǎo"
+      ],
+      "gloss": "boiled dumplings"
+    },
+    {
+      "kind": "word",
+      "text": "还是",
+      "py": [
+        "hái",
+        "shì"
+      ],
+      "gloss": "or"
+    },
+    {
+      "kind": "word",
+      "text": "睡觉",
+      "py": [
+        "shuì",
+        "jiào"
+      ],
+      "gloss": "sleep"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-08-16",
+  "teaser": "David is hungry. But that isn’t quite what he tells the restaurant.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "水饺",
+          "py": [
+            "shuǐ",
+            "jiǎo"
+          ],
+          "gloss": "boiled dumplings"
+        },
+        {
+          "kind": "word",
+          "text": "还是",
+          "py": [
+            "hái",
+            "shì"
+          ],
+          "gloss": "or"
+        },
+        {
+          "kind": "word",
+          "text": "睡觉",
+          "py": [
+            "shuì",
+            "jiào"
+          ],
+          "gloss": "sleep"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "Dumplings or Sleep?",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "name",
+            "text": "David",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "zhōng",
+              "guó"
+            ],
+            "gloss": "China"
+          },
+          {
+            "kind": "word",
+            "text": "学",
+            "py": [
+              "xué"
+            ],
+            "gloss": "learn, study"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "饭馆",
+            "py": [
+              "fàn",
+              "guǎn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "睡觉",
+            "py": [
+              "shuì",
+              "jiào"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all; always"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "想要",
+            "py": [
+              "xiǎng",
+              "yào"
+            ],
+            "gloss": "want"
+          },
+          {
+            "kind": "word",
+            "text": "水饺",
+            "py": [
+              "shuǐ",
+              "jiǎo"
+            ],
+            "gloss": "boiled dumplings"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a guess"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "word",
+            "text": "饺子",
+            "py": [
+              "jiǎo",
+              "zi"
+            ],
+            "gloss": "dumplings"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "真的",
+            "py": [
+              "zhēn",
+              "de"
+            ],
+            "gloss": "really"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "睡觉",
+            "py": [
+              "shuì",
+              "jiào"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "David is an American studying Chinese in China.\nIn a restaurant, he said, “I want to sleep.”\nEveryone laughed. “You mean you want dumplings, right?”\nAfter he finished his dumplings,\nhe really did want to sleep.",
+      "focus": [
+        {
+          "term": "水饺",
+          "pinyin": [
+            "shuǐ",
+            "jiǎo"
+          ],
+          "meaning": "boiled dumplings",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "最",
+              "py": [
+                "zuì"
+              ],
+              "gloss": "most"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "py": [
+                "xǐ",
+                "huan"
+              ],
+              "gloss": "like"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "py": [
+                "chī"
+              ],
+              "gloss": "eat"
+            },
+            {
+              "kind": "word",
+              "text": "水饺",
+              "py": [
+                "shuǐ",
+                "jiǎo"
+              ],
+              "gloss": "boiled dumplings"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "饭馆",
+          "pinyin": [
+            "fàn",
+            "guǎn"
+          ],
+          "meaning": "restaurant",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "饭馆",
+              "py": [
+                "fàn",
+                "guǎn"
+              ],
+              "gloss": "restaurant"
+            },
+            {
+              "kind": "word",
+              "text": "不错",
+              "py": [
+                "bú",
+                "cuò"
+              ],
+              "gloss": "not bad, pretty good"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

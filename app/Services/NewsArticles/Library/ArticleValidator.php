@@ -43,8 +43,20 @@ final class ArticleValidator
     /** Keys that describe one reader. They never belong in shared content. */
     private const LEARNER_KEYS = ['red', 'known', 'new', 'user_id', 'user', 'completed', 'status'];
 
+    /** HSK levels a text may declare. */
+    public const HSK_LEVEL_MIN = 1;
+
+    public const HSK_LEVEL_MAX = 9;
+
     /** @var list<array{path: string, message: string}> */
     private array $errors = [];
+
+    /**
+     * Problems worth logging that do not hide the article.
+     *
+     * @var list<array{path: string, message: string}>
+     */
+    private array $warnings = [];
 
     public static function isValidSlug(string $slug): bool
     {
@@ -53,11 +65,12 @@ final class ArticleValidator
 
     /**
      * @param  string  $raw  The bytes of story.json.
-     * @return array{article: array<string, mixed>|null, errors: list<array{path: string, message: string}>}
+     * @return array{article: array<string, mixed>|null, errors: list<array{path: string, message: string}>, warnings: list<array{path: string, message: string}>}
      */
     public function validate(string $raw): array
     {
-        $this->errors = [];
+        $this->errors   = [];
+        $this->warnings = [];
 
         if (strlen($raw) > self::MAX_BYTES) {
             $this->fail('', 'story.json is larger than '.self::MAX_BYTES.' bytes.');
@@ -97,13 +110,14 @@ final class ArticleValidator
      */
     private function article($data): ?array
     {
-        if (! $this->closedObject($data, ['english_title', 'title', 'date', 'teaser', 'chapters'], '')) {
+        if (! $this->closedObject($data, ['english_title', 'title', 'date', 'teaser', 'chapters'], '', ['hsk_level'])) {
             return null;
         }
 
         $article = [
             'english_title' => $this->text($data->english_title, 'english_title'),
             'title'         => $this->sequence($data->title, 'title'),
+            'hsk_level'     => $this->hskLevel($data->hsk_level ?? null, 'hsk_level'),
             'date'          => $this->date($data->date, 'date'),
             'teaser'        => $this->text($data->teaser, 'teaser'),
             'chapters'      => [],
@@ -262,13 +276,15 @@ final class ArticleValidator
     // ───────────────────────── leaf values ─────────────────────────
 
     /**
-     * An object with exactly these keys. Anything extra is refused, and a
-     * key that stores learner state gets its own message.
+     * An object with all of these keys, and perhaps some of the optional
+     * ones. Anything else is refused, and a key that stores learner state
+     * gets its own message.
      *
      * @param  mixed  $data
-     * @param  list<string>  $keys
+     * @param  list<string>  $keys  Required.
+     * @param  list<string>  $optional  Allowed, but may be absent.
      */
-    private function closedObject($data, array $keys, string $path): bool
+    private function closedObject($data, array $keys, string $path, array $optional = []): bool
     {
         if (! $data instanceof stdClass) {
             $this->fail($path, 'Must be an object.');
@@ -281,7 +297,7 @@ final class ArticleValidator
         foreach (array_keys(get_object_vars($data)) as $key) {
             $key = (string) $key;
 
-            if (in_array($key, $keys, true)) {
+            if (in_array($key, $keys, true) || in_array($key, $optional, true)) {
                 continue;
             }
 
@@ -368,6 +384,31 @@ final class ArticleValidator
     }
 
     /**
+     * The HSK level the article was written for: a whole number from 1 to 9.
+     * Null when none is given. A bad value also counts as none: it is
+     * reported, but a wrong tag never hides the article.
+     *
+     * @param  mixed  $value
+     */
+    private function hskLevel($value, string $path): ?int
+    {
+        if ($value === null) {
+            return null;
+        }
+
+        if (is_int($value) && $value >= self::HSK_LEVEL_MIN && $value <= self::HSK_LEVEL_MAX) {
+            return $value;
+        }
+
+        $this->warnings[] = [
+            'path'    => $path,
+            'message' => 'Must be a whole number from '.self::HSK_LEVEL_MIN.' to '.self::HSK_LEVEL_MAX.'. Treated as no level.',
+        ];
+
+        return null;
+    }
+
+    /**
      * Only a bare, numbered basename is accepted, so a path, a URL or
      * "../" can never get through.
      *
@@ -405,10 +446,10 @@ final class ArticleValidator
 
     /**
      * @param  array<string, mixed>|null  $article
-     * @return array{article: array<string, mixed>|null, errors: list<array{path: string, message: string}>}
+     * @return array{article: array<string, mixed>|null, errors: list<array{path: string, message: string}>, warnings: list<array{path: string, message: string}>}
      */
     private function result(?array $article): array
     {
-        return ['article' => $article, 'errors' => $this->errors];
+        return ['article' => $article, 'errors' => $this->errors, 'warnings' => $this->warnings];
     }
 }

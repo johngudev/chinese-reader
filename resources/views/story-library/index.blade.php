@@ -5,7 +5,8 @@
     $cards    from StoryPresenter::card()
     $totals   ['stories' => n, 'chapters' => n]   the whole library, not the filtered view
     $lengths  chapter counts that actually occur
-    $filters  ['q' => string, 'length' => int|null]
+    $levels   the HSK links: ['label', 'url' (null = coming soon), 'active']
+    $filters  ['hsk' => int|null, 'q' => string, 'length' => int|null]
     $pager    ['page', 'pages', 'previous', 'next']
 
     Public, and open to search engines. Sits inside the app's own layout:
@@ -16,7 +17,7 @@
 <x-public-layout title="Storybook">
     <x-slot name="meta">
         <meta name="description" content="Short illustrated stories in Chinese for learners, with pinyin, word meanings and English translation. Free to read.">
-        @if ($filters['q'] !== '' || $filters['length'] !== null)
+        @if ($filters['hsk'] !== null || $filters['q'] !== '' || $filters['length'] !== null)
             {{-- A search or filter result is a view of the shelf, not a page of its own. --}}
             <meta name="robots" content="noindex, follow">
         @else
@@ -37,8 +38,19 @@
     <div class="sl sl-page">
         <div class="sl-frame">
             @if ($state === 'ok' || $state === 'no-matches')
-                <div class="sl-navhead sl-navhead-end">
+                <div class="sl-navhead">
+                    <nav class="sl-levels" aria-label="HSK level">
+                        @foreach ($levels as $level)
+                            @if ($level['url'] !== null)
+                                <a href="{{ $level['url'] }}" @if ($level['active']) aria-current="page" @endif>{{ $level['label'] }}</a>
+                            @else
+                                {{-- A button, so a tap or the Tab key brings up the note too. --}}
+                                <button type="button" aria-disabled="true" aria-label="{{ $level['label'] }}, coming soon" data-soon="Coming Soon!">{{ $level['label'] }}</button>
+                            @endif
+                        @endforeach
+                    </nav>
                     <form class="sl-filters" method="GET" action="{{ route('story-library.index') }}" role="search">
+                        @if ($filters['hsk'] !== null)<input type="hidden" name="hsk" value="{{ $filters['hsk'] }}">@endif
                         <input type="search" name="q" value="{{ $filters['q'] }}" maxlength="100" aria-label="Search stories" placeholder="Search titles or Chinese text">
                         <select name="length" aria-label="Chapter count" onchange="this.form.submit()">
                             <option value="">All lengths</option>
@@ -56,7 +68,7 @@
                     @foreach ($cards as $card)
                         <a class="sl-card" href="{{ $card['href'] }}">
                             @include('story-library._art', ['picture' => $card['cover'], 'eager' => $loop->index < 3])
-                            <div class="sl-meta">{{ $card['date'] }}<span>{{ $card['count'] }} {{ $card['count'] === 1 ? 'chapter' : 'chapters' }}</span></div>
+                            <div class="sl-meta">{{ $card['date'] }}<span>@if ($card['hsk_level'] !== null)HSK {{ $card['hsk_level'] }} · @endif{{ $card['count'] }} {{ $card['count'] === 1 ? 'chapter' : 'chapters' }}</span></div>
                             <h2>{{ $card['english_title'] }}</h2>
                             <span class="sl-cn" lang="zh-Hans">@include('story-library._tokens', ['units' => $card['titleUnits'], 'live' => false])</span>
                             <p>{{ $card['teaser'] }}</p>
@@ -72,7 +84,11 @@
                     </nav>
                 @endif
             @elseif ($state === 'no-matches')
-                <p class="sl-note">No matches. Try another word or length, or <a href="{{ route('story-library.index') }}">see all stories</a>.</p>
+                @if ($filters['hsk'] !== null && $filters['q'] === '' && $filters['length'] === null)
+                    <p class="sl-note">No HSK {{ $filters['hsk'] }} stories yet. Try another level, or <a href="{{ route('story-library.index') }}">see all stories</a>.</p>
+                @else
+                    <p class="sl-note">No matches. Try another word, length or level, or <a href="{{ route('story-library.index') }}">see all stories</a>.</p>
+                @endif
             @elseif ($state === 'empty')
                 <p class="sl-note sl-note-alone">No stories yet. New stories appear here as soon as they are added.</p>
             @else

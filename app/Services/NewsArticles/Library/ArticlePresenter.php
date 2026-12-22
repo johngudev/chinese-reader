@@ -34,6 +34,7 @@ final class ArticlePresenter
             'english_title' => $entry['english_title'],
             'titleUnits'    => TokenLayout::units($entry['title']),
             'date'          => $this->date($entry['date'], 'M j, Y'),
+            'hsk_level'     => $entry['hsk_level'],
             'count'         => $entry['count'],
             'teaser'        => $entry['teaser'],
             'cover'         => $this->picture($slug, $entry['cover'], $entry['english_title']),

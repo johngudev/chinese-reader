@@ -29,7 +29,7 @@ use Throwable;
 final class ArticleLibrary
 {
     /** Bump when the shape of a cached shelf entry changes. */
-    private const PARSER_VERSION = 1;
+    private const PARSER_VERSION = 3;
 
     /** A file changed this recently is re-read even if it looks the same. */
     private const RACY_SECONDS = 2;
@@ -51,7 +51,8 @@ final class ArticleLibrary
 
     /**
      * One shelf entry per valid article, keyed by slug, in slug order:
-     * english_title, title (tokens), date, teaser, count, cover, search.
+     * english_title, title (tokens), date, teaser, hsk_level (or null),
+     * count, cover, search.
      *
      * @return array<string, array<string, mixed>>
      *
@@ -283,6 +284,10 @@ final class ArticleLibrary
             return null;
         }
 
+        if ($report['warnings'] !== []) {
+            $this->warn($slug, sha1($raw), $report['warnings']);
+        }
+
         return $report['article'];
     }
 
@@ -313,6 +318,7 @@ final class ArticleLibrary
             'title'         => $article['title'],
             'date'          => $article['date'],
             'teaser'        => $article['teaser'],
+            'hsk_level'     => $article['hsk_level'],
             'count'         => count($article['chapters']),
             'cover'         => $article['chapters'][0]['image'],
             'search'        => implode(' ', $chapters),
@@ -342,6 +348,28 @@ final class ArticleLibrary
                 array_slice($errors, 0, 10)
             ),
             'more'     => max(0, count($errors) - 10),
+        ]);
+    }
+
+    /**
+     * Note a problem that did not hide the article, such as an unusable HSK
+     * level. Once an hour per version of the file is enough.
+     *
+     * @param  list<array{path: string, message: string}>  $warnings
+     */
+    private function warn(string $slug, string $hash, array $warnings): void
+    {
+        try {
+            if (! $this->cache->add('news-articles:warned:'.$slug.':'.$hash, true, 3600)) {
+                return;
+            }
+        } catch (Throwable $e) {
+            // No cache: log every time rather than not at all.
+        }
+
+        Log::warning('News: article "'.$slug.'" is shown, but part of its story.json was ignored.', [
+            'slug'     => $slug,
+            'problems' => array_map(fn (array $warning) => $warning['path'].': '.$warning['message'], $warnings),
         ]);
     }
 

@@ -127,8 +127,20 @@
     .na .na-def div { margin-top: 6px; }
 
     /* ───────────── shelf ───────────── */
-    .na .na-filters { gap: 9px; margin: 0; }
-    .na .na-filters input { font: inherit; color: inherit; background: #fff; border-radius: 6px; border: 1px solid var(--na-line); padding: 10px 13px; width: 255px; }
+    .na .na-levels { display: flex; flex-shrink: 0; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 14px; }
+    .na .na-levels a, .na .na-levels button { font-size: inherit; line-height: normal; white-space: nowrap; padding: 8px 12px; border: 1px solid var(--na-line); border-radius: 6px; }
+    .na .na-levels a:hover { border-color: #8a978f; }
+    .na .na-levels a[aria-current="page"] { background: var(--na-ink); color: #fff; border-color: var(--na-ink); }
+    .na .na-levels button { position: relative; cursor: default; color: #a3aaa6; background: #f6f6f3; }
+    .na .na-levels button:hover { border-color: var(--na-line); }
+    .na .na-levels button::after {
+        content: attr(data-soon); position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(100% + 7px); z-index: 5;
+        padding: 6px 10px; border-radius: 6px; background: var(--na-ink); color: #fff; font-size: 12px;
+        opacity: 0; visibility: hidden; pointer-events: none;
+    }
+    .na .na-levels button:hover::after, .na .na-levels button:focus::after { opacity: 1; visibility: visible; }
+    .na .na-filters { gap: 9px; margin: 0; min-width: 0; }
+    .na .na-filters input { font: inherit; color: inherit; background: #fff; border-radius: 6px; border: 1px solid var(--na-line); padding: 10px 13px; width: 255px; min-width: 0; }
     .na .na-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px; }
     .na .na-card { display: block; border-bottom: 1px solid var(--na-line); padding-bottom: 21px; }
     .na .na-card:hover .na-art { filter: brightness(.95); }
@@ -140,7 +152,6 @@
     .na .na-note { color: var(--na-muted); font-size: 15px; line-height: 1.6; margin: 8px 0 0; }
     .na .na-note a { text-decoration: underline; text-underline-offset: 4px; }
     .na .na-note-alone { padding-top: 40px; }
-    .na .na-navhead-end { justify-content: flex-end; }
     .na .na-pager { display: flex; align-items: center; justify-content: center; gap: 16px; padding-top: 34px; font-size: 13px; color: var(--na-muted); }
     .na .na-pager a { border: 1px solid var(--na-line); border-radius: 6px; padding: 8px 13px; color: #192d2a; }
     .na .na-pager a:hover { border-color: #8a978f; }
@@ -151,6 +162,7 @@
     @media screen and (max-width: 980px) {
         .na .na-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .na .na-navhead { flex-wrap: wrap; row-gap: 14px; }
+        .na .na-levels { flex-shrink: 1; }
         .na .na-filters { width: 100%; flex-wrap: wrap; }
         .na .na-filters input { flex: 1 1 200px; min-width: 0; }
     }
@@ -187,6 +199,9 @@
     @media screen and (max-width: 590px) {
         .na .na-grid { grid-template-columns: 1fr; gap: 24px; }
         .na .na-frame { padding-left: 12px; padding-right: 12px; }
+        .na .na-levels { gap: 6px; font-size: 13px; }
+        .na .na-levels a, .na .na-levels button { padding: 8px 9px; }
+        .na .na-levels button::after { padding: 5px 8px; font-size: 11px; }
         .na .na-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 14px; }
         .na .na-filters input { grid-column: 1 / -1; width: 100%; }
         .na .na-filters select { min-width: 0; padding: 9px 7px; font-size: 13px; }

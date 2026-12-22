@@ -27,7 +27,7 @@ use Throwable;
 final class StoryLibrary
 {
     /** Bump when the shape of a cached shelf entry changes. */
-    private const PARSER_VERSION = 1;
+    private const PARSER_VERSION = 3;
 
     /** A file changed this recently is re-read even if it looks the same. */
     private const RACY_SECONDS = 2;
@@ -49,7 +49,8 @@ final class StoryLibrary
 
     /**
      * One shelf entry per valid story, keyed by slug, in slug order:
-     * english_title, title (tokens), date, teaser, count, cover, search.
+     * english_title, title (tokens), date, teaser, hsk_level (or null),
+     * count, cover, search.
      *
      * @return array<string, array<string, mixed>>
      *
@@ -281,6 +282,10 @@ final class StoryLibrary
             return null;
         }
 
+        if ($report['warnings'] !== []) {
+            $this->warn($slug, sha1($raw), $report['warnings']);
+        }
+
         return $report['story'];
     }
 
@@ -311,6 +316,7 @@ final class StoryLibrary
             'title'         => $story['title'],
             'date'          => $story['date'],
             'teaser'        => $story['teaser'],
+            'hsk_level'     => $story['hsk_level'],
             'count'         => count($story['chapters']),
             'cover'         => $story['chapters'][0]['image'],
             'search'        => implode(' ', $chapters),
@@ -340,6 +346,28 @@ final class StoryLibrary
                 array_slice($errors, 0, 10)
             ),
             'more'     => max(0, count($errors) - 10),
+        ]);
+    }
+
+    /**
+     * Note a problem that did not hide the story, such as an unusable HSK
+     * level. Once an hour per version of the file is enough.
+     *
+     * @param  list<array{path: string, message: string}>  $warnings
+     */
+    private function warn(string $slug, string $hash, array $warnings): void
+    {
+        try {
+            if (! $this->cache->add('story-library:warned:'.$slug.':'.$hash, true, 3600)) {
+                return;
+            }
+        } catch (Throwable $e) {
+            // No cache: log every time rather than not at all.
+        }
+
+        Log::warning('Storybook Library: story "'.$slug.'" is shown, but part of its story.json was ignored.', [
+            'slug'     => $slug,
+            'problems' => array_map(fn (array $warning) => $warning['path'].': '.$warning['message'], $warnings),
         ]);
     }
 
