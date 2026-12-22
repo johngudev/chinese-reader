@@ -1,0 +1,785 @@
+{
+  "english_title": "America Turns 250",
+  "title": [
+    {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "United States"
+    },
+    {
+      "kind": "word",
+      "text": "过",
+      "py": [
+        "guò"
+      ],
+      "gloss": "celebrate"
+    },
+    {
+      "kind": "word",
+      "text": "两",
+      "py": [
+        "liǎng"
+      ],
+      "gloss": "two"
+    },
+    {
+      "kind": "word",
+      "text": "百",
+      "py": [
+        "bǎi"
+      ],
+      "gloss": "hundred"
+    },
+    {
+      "kind": "word",
+      "text": "五",
+      "py": [
+        "wǔ"
+      ],
+      "gloss": "five"
+    },
+    {
+      "kind": "word",
+      "text": "十",
+      "py": [
+        "shí"
+      ],
+      "gloss": "ten"
+    },
+    {
+      "kind": "word",
+      "text": "岁",
+      "py": [
+        "suì"
+      ],
+      "gloss": "years old"
+    },
+    {
+      "kind": "word",
+      "text": "生日",
+      "py": [
+        "shēng",
+        "rì"
+      ],
+      "gloss": "birthday"
+    }
+  ],
+  "date": "2026-07-04",
+  "teaser": "From the capital to the soccer stadium in Philadelphia, crowds celebrated America’s 250th birthday.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "United States"
+        },
+        {
+          "kind": "word",
+          "text": "过",
+          "py": [
+            "guò"
+          ],
+          "gloss": "celebrate"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "py": [
+            "liǎng"
+          ],
+          "gloss": "two"
+        },
+        {
+          "kind": "word",
+          "text": "百",
+          "py": [
+            "bǎi"
+          ],
+          "gloss": "hundred"
+        },
+        {
+          "kind": "word",
+          "text": "五",
+          "py": [
+            "wǔ"
+          ],
+          "gloss": "five"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "py": [
+            "shí"
+          ],
+          "gloss": "ten"
+        },
+        {
+          "kind": "word",
+          "text": "岁",
+          "py": [
+            "suì"
+          ],
+          "gloss": "years old"
+        },
+        {
+          "kind": "word",
+          "text": "生日",
+          "py": [
+            "shēng",
+            "rì"
+          ],
+          "gloss": "birthday"
+        }
+      ],
+      "english_title": "America Turns 250",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "今年",
+            "py": [
+              "jīn",
+              "nián"
+            ],
+            "gloss": "this year"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "百",
+            "py": [
+              "bǎi"
+            ],
+            "gloss": "hundred"
+          },
+          {
+            "kind": "word",
+            "text": "五",
+            "py": [
+              "wǔ"
+            ],
+            "gloss": "five"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "岁",
+            "py": [
+              "suì"
+            ],
+            "gloss": "years old"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "家人",
+            "py": [
+              "jiā",
+              "rén"
+            ],
+            "gloss": "family"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "朋友",
+            "py": [
+              "péng",
+              "you"
+            ],
+            "gloss": "friend"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "出门",
+            "py": [
+              "chū",
+              "mén"
+            ],
+            "gloss": "go out"
+          },
+          {
+            "kind": "word",
+            "text": "庆祝",
+            "py": [
+              "qìng",
+              "zhù"
+            ],
+            "gloss": "celebrate"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Philadelphia",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch, see"
+          },
+          {
+            "kind": "word",
+            "text": "足球",
+            "py": [
+              "zú",
+              "qiú"
+            ],
+            "gloss": "soccer"
+          },
+          {
+            "kind": "word",
+            "text": "比赛",
+            "py": [
+              "bǐ",
+              "sài"
+            ],
+            "gloss": "competition"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for"
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "celebrate"
+          },
+          {
+            "kind": "word",
+            "text": "生日",
+            "py": [
+              "shēng",
+              "rì"
+            ],
+            "gloss": "birthday"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "比赛",
+            "py": [
+              "bǐ",
+              "sài"
+            ],
+            "gloss": "competition"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not"
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "begin"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "there is"
+          },
+          {
+            "kind": "word",
+            "text": "飞机",
+            "py": [
+              "fēi",
+              "jī"
+            ],
+            "gloss": "aircraft"
+          },
+          {
+            "kind": "word",
+            "text": "从",
+            "py": [
+              "cóng"
+            ],
+            "gloss": "from"
+          },
+          {
+            "kind": "word",
+            "text": "球场",
+            "py": [
+              "qiú",
+              "chǎng"
+            ],
+            "gloss": "stadium"
+          },
+          {
+            "kind": "word",
+            "text": "上面",
+            "py": [
+              "shàng",
+              "miàn"
+            ],
+            "gloss": "above"
+          },
+          {
+            "kind": "word",
+            "text": "飞",
+            "py": [
+              "fēi"
+            ],
+            "gloss": "fly"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "past"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Washington, DC",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch, see"
+          },
+          {
+            "kind": "word",
+            "text": "烟花",
+            "py": [
+              "yān",
+              "huā"
+            ],
+            "gloss": "fireworks"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The US turned 250 this year!\nMany people went out to celebrate with family and friends.\nIn Philadelphia, people came to watch a soccer game\nand celebrated America’s birthday together.\nPlanes flew over the stadium before the game even began.\nIn the evening, crowds watched fireworks in Washington, DC.",
+      "focus": [
+        {
+          "term": "庆祝",
+          "pinyin": [
+            "qìng",
+            "zhù"
+          ],
+          "meaning": "to celebrate",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we"
+            },
+            {
+              "kind": "word",
+              "text": "一起",
+              "py": [
+                "yì",
+                "qǐ"
+              ],
+              "gloss": "together"
+            },
+            {
+              "kind": "word",
+              "text": "庆祝",
+              "py": [
+                "qìng",
+                "zhù"
+              ],
+              "gloss": "celebrate"
+            },
+            {
+              "kind": "word",
+              "text": "生日",
+              "py": [
+                "shēng",
+                "rì"
+              ],
+              "gloss": "birthday"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "烟花",
+          "pinyin": [
+            "yān",
+            "huā"
+          ],
+          "meaning": "fireworks",
+          "example": [
+            {
+              "kind": "word",
+              "text": "大家",
+              "py": [
+                "dà",
+                "jiā"
+              ],
+              "gloss": "everyone"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "py": [
+                "dōu"
+              ],
+              "gloss": "all"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "in the process of"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "py": [
+                "kàn"
+              ],
+              "gloss": "watch, see"
+            },
+            {
+              "kind": "word",
+              "text": "烟花",
+              "py": [
+                "yān",
+                "huā"
+              ],
+              "gloss": "fireworks"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
