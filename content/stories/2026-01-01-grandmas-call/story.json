@@ -67,6 +67,30 @@
         [
           {
             "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "下雪",
+            "py": [
+              "xià",
+              "xuě"
+            ],
+            "gloss": "snow"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
             "text": "奶奶",
             "py": [
               "nǎi",
@@ -466,9 +490,116 @@
             "py": [],
             "gloss": ""
           }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma (father’s mother)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "听听",
+            "py": [
+              "tīng",
+              "ting"
+            ],
+            "gloss": "have a listen to"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "说话",
+            "py": [
+              "shuō",
+              "huà"
+            ],
+            "gloss": "talk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
         ]
       ],
-      "translation": "Grandma called me.\n“Where’s my phone? I can’t find it.”\nI laughed. “Grandma, it’s in your hand!”\n“I know,” she said.\n“I just wanted to hear you talk.”",
+      "translation": "It was snowing today when Grandma called me.\n“Where’s my phone? I can’t find it.”\nI laughed. “Grandma, it’s in your hand!”\n“I know,” she said.\n“I just wanted to hear you talk.”\n“Grandma,” I said, “I wanted to hear you talk, too.”",
       "focus": [
         {
           "term": "手",

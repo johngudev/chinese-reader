@@ -289,7 +289,7 @@
             "py": [
               "kàn"
             ],
-            "gloss": "look"
+            "gloss": "watch, look at"
           },
           {
             "kind": "word",
@@ -340,8 +340,96 @@
         ],
         [
           {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "椅子",
+            "py": [
+              "yǐ",
+              "zi"
+            ],
+            "gloss": "chair"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "游",
+            "py": [
+              "yóu"
+            ],
+            "gloss": "swim"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch, look at"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
             "kind": "punct",
             "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不错",
+            "py": [
+              "bú",
+              "cuò"
+            ],
+            "gloss": "not bad, pretty good"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
             "py": [],
             "gloss": ""
           },
@@ -402,6 +490,47 @@
           {
             "kind": "punct",
             "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks a continuing action"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
             "py": [],
             "gloss": ""
           }
@@ -481,7 +610,7 @@
           }
         ]
       ],
-      "translation": "My little brother told me he can swim now.\nI was so pleased. “Where did you learn?”\n“Online. I watched for a hundred hours!”\n“Have you been in the water yet?”\n“Water? You have to get in the water?”",
+      "translation": "My little brother told me he can swim now.\nI was so pleased. “Where did you learn?”\n“Online. I watched for a hundred hours!”\nHe got on a chair and swam for me.\n“Not bad! Have you been in the water yet?”\nMy brother stared at me.\n“Water? You have to get in the water?”",
       "focus": [
         {
           "term": "游泳",

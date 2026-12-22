@@ -155,6 +155,46 @@
           },
           {
             "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "房间",
+            "py": [
+              "fáng",
+              "jiān"
+            ],
+            "gloss": "room"
+          },
+          {
+            "kind": "word",
+            "text": "休息",
+            "py": [
+              "xiū",
+              "xi"
+            ],
+            "gloss": "rest"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
             "text": "。",
             "py": [],
             "gloss": ""
@@ -218,6 +258,14 @@
           },
           {
             "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
             "text": "问",
             "py": [
               "wèn"
@@ -229,12 +277,23 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "punct",
             "text": "“",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚饭",
+            "py": [
+              "wǎn",
+              "fàn"
+            ],
+            "gloss": "dinner"
           },
           {
             "kind": "word",
@@ -283,40 +342,6 @@
         ],
         [
           {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "快",
-            "py": [
-              "kuài"
-            ],
-            "gloss": "soon, about to"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a change or new situation"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "丈夫",
             "py": [
@@ -331,7 +356,7 @@
             "py": [
               "kàn"
             ],
-            "gloss": "look"
+            "gloss": "look at"
           },
           {
             "kind": "word",
@@ -351,6 +376,31 @@
             "gloss": "cell phone"
           },
           {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不好意思",
+            "py": [
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
+            ],
+            "gloss": "embarrassed"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
             "kind": "word",
             "text": "说",
             "py": [
@@ -360,7 +410,7 @@
           },
           {
             "kind": "punct",
-            "text": "，",
+            "text": "：",
             "py": [],
             "gloss": ""
           }
@@ -371,6 +421,87 @@
             "text": "“",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "know how to, can"
+          },
+          {
+            "kind": "word",
+            "text": "做饭",
+            "py": [
+              "zuò",
+              "fàn"
+            ],
+            "gloss": "cook"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "order (food)"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "外卖",
+            "py": [
+              "wài",
+              "mài"
+            ],
+            "gloss": "takeout, food delivery"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "晚饭",
+            "py": [
+              "wǎn",
+              "fàn"
+            ],
+            "gloss": "dinner"
           },
           {
             "kind": "word",
@@ -427,8 +558,67 @@
           }
         ]
       ],
-      "translation": "“I’m cooking tonight!” the husband said.\nHis wife was delighted.\nAn hour later, she asked, “Is it ready?”\n“Almost,” he said, looking at his phone.\n“It’s already downstairs.”",
+      "translation": "“I’m cooking tonight!” the husband said.\nHis wife was delighted and went to her room to rest.\nAn hour later, she came and asked,\n“Is dinner ready?”\nLooking at his phone, her husband said, embarrassed,\n“I can’t cook, so I ordered takeout.\nDinner is already downstairs.”",
       "focus": [
+        {
+          "term": "外卖",
+          "pinyin": [
+            "wài",
+            "mài"
+          ],
+          "meaning": "takeout, food delivery",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "py": [
+                "chī"
+              ],
+              "gloss": "eat"
+            },
+            {
+              "kind": "word",
+              "text": "外卖",
+              "py": [
+                "wài",
+                "mài"
+              ],
+              "gloss": "takeout, food delivery"
+            },
+            {
+              "kind": "word",
+              "text": "吧",
+              "py": [
+                "ba"
+              ],
+              "gloss": "softens a guess"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
         {
           "term": "已经",
           "pinyin": [
@@ -470,54 +660,6 @@
                 "le"
               ],
               "gloss": "marks a change or new situation"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "楼",
-          "pinyin": [
-            "lóu"
-          ],
-          "meaning": "building; floor",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "家",
-              "py": [
-                "jiā"
-              ],
-              "gloss": "home, family"
-            },
-            {
-              "kind": "word",
-              "text": "在",
-              "py": [
-                "zài"
-              ],
-              "gloss": "be at, be in"
-            },
-            {
-              "kind": "word",
-              "text": "三楼",
-              "py": [
-                "sān",
-                "lóu"
-              ],
-              "gloss": "third floor"
             },
             {
               "kind": "punct",

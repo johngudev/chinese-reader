@@ -1,0 +1,726 @@
+{
+  "english_title": "My Teacher Eats, Too",
+  "title": [
+    {
+      "kind": "word",
+      "text": "老师",
+      "py": [
+        "lǎo",
+        "shī"
+      ],
+      "gloss": "teacher"
+    },
+    {
+      "kind": "word",
+      "text": "也",
+      "py": [
+        "yě"
+      ],
+      "gloss": "also, too"
+    },
+    {
+      "kind": "word",
+      "text": "吃饭",
+      "py": [
+        "chī",
+        "fàn"
+      ],
+      "gloss": "eat a meal"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-08-29",
+  "teaser": "On Saturday, a boy makes a surprising discovery at the supermarket.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "老师",
+          "py": [
+            "lǎo",
+            "shī"
+          ],
+          "gloss": "teacher"
+        },
+        {
+          "kind": "word",
+          "text": "也",
+          "py": [
+            "yě"
+          ],
+          "gloss": "also, too"
+        },
+        {
+          "kind": "word",
+          "text": "吃饭",
+          "py": [
+            "chī",
+            "fàn"
+          ],
+          "gloss": "eat a meal"
+        }
+      ],
+      "english_title": "My Teacher Eats, Too",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "星期六",
+            "py": [
+              "xīng",
+              "qī",
+              "liù"
+            ],
+            "gloss": "Saturday"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and, with"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "超市",
+            "py": [
+              "chāo",
+              "shì"
+            ],
+            "gloss": "supermarket"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "那里",
+            "py": [
+              "nà",
+              "lǐ"
+            ],
+            "gloss": "there"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "学校",
+            "py": [
+              "xué",
+              "xiào"
+            ],
+            "gloss": "school"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "softens a statement"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "鸡蛋",
+            "py": [
+              "jī",
+              "dàn"
+            ],
+            "gloss": "egg"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "softens a statement"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "need to"
+          },
+          {
+            "kind": "word",
+            "text": "吃饭",
+            "py": [
+              "chī",
+              "fàn"
+            ],
+            "gloss": "eat a meal"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "need to"
+          },
+          {
+            "kind": "word",
+            "text": "休息",
+            "py": [
+              "xiū",
+              "xi"
+            ],
+            "gloss": "rest"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "On Saturday, Mom and I went to the supermarket.\nI saw my teacher there!\n“Teacher,” I asked, “don’t you live at school?”\nMy teacher laughed. “I live at home.”\n“And you came to buy eggs, too?”\n“Yes. Teachers have to eat, and they have to rest, too.”",
+      "focus": [
+        {
+          "term": "超市",
+          "pinyin": [
+            "chāo",
+            "shì"
+          ],
+          "meaning": "supermarket",
+          "example": [
+            {
+              "kind": "word",
+              "text": "超市",
+              "py": [
+                "chāo",
+                "shì"
+              ],
+              "gloss": "supermarket"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "py": [
+                "rén"
+              ],
+              "gloss": "person"
+            },
+            {
+              "kind": "word",
+              "text": "很多",
+              "py": [
+                "hěn",
+                "duō"
+              ],
+              "gloss": "many, a lot of"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "笑",
+          "pinyin": [
+            "xiào"
+          ],
+          "meaning": "laugh, smile",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "笑",
+              "py": [
+                "xiào"
+              ],
+              "gloss": "laugh, smile"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "py": [
+                "zhe"
+              ],
+              "gloss": "marks a continuing action"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "py": [
+                "shuō"
+              ],
+              "gloss": "say"
+            },
+            {
+              "kind": "punct",
+              "text": "：",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "punct",
+              "text": "“",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "py": [
+                "hǎo"
+              ],
+              "gloss": "good"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "punct",
+              "text": "”",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

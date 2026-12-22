@@ -213,6 +213,40 @@
         [
           {
             "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "高兴",
+            "py": [
+              "gāo",
+              "xìng"
+            ],
+            "gloss": "happy"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
             "text": "我们",
             "py": [
               "wǒ",
@@ -314,6 +348,36 @@
           },
           {
             "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
             "text": "说",
             "py": [
               "shuō"
@@ -334,6 +398,71 @@
             "py": [],
             "gloss": ""
           },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "read"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "请",
@@ -422,7 +551,7 @@
           }
         ]
       ],
-      "translation": "Today is Mom’s birthday.\nDad gave her flowers, and I gave her a book.\n“Mom,” we asked, “what else would you like?”\nMom said,\n“Please go out and have fun, all of you. Come back tonight.”",
+      "translation": "Today is Mom’s birthday.\nDad gave her flowers, and I gave her a book.\nMom was very happy.\n“Mom,” we asked, “what else would you like?”\nMom thought for a moment and said,\n“I’d like to sit here and read my book.\nPlease go out and have fun, all of you. Come back tonight.”",
       "focus": [
         {
           "term": "送",

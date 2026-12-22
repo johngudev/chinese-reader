@@ -51,12 +51,83 @@
         [
           {
             "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
             "text": "朋友",
             "py": [
               "péng",
               "you"
             ],
             "gloss": "friend"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "喝",
+            "py": [
+              "hē"
+            ],
+            "gloss": "drink"
+          },
+          {
+            "kind": "word",
+            "text": "茶",
+            "py": [
+              "chá"
+            ],
+            "gloss": "tea"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
           },
           {
             "kind": "word",
@@ -195,6 +266,22 @@
             "gloss": "evening"
           },
           {
+            "kind": "word",
+            "text": "八",
+            "py": [
+              "bā"
+            ],
+            "gloss": "eight"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
             "kind": "punct",
             "text": "。",
             "py": [],
@@ -276,6 +363,82 @@
             "text": "。",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "zhōng",
+              "guó"
+            ],
+            "gloss": "China"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
           }
         ],
         [
@@ -309,17 +472,14 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
-            "text": "妈妈",
+            "text": "她",
             "py": [
-              "mā",
-              "ma"
+              "tā"
             ],
-            "gloss": "mom"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -361,7 +521,7 @@
           }
         ]
       ],
-      "translation": "My friend took a look at my watch.\n“Your watch is wrong. It’s nighttime now.”\n“It isn’t wrong. It’s China time.\nI like to know\nif my mom is up yet.”",
+      "translation": "In the evening, a friend came to my place for tea.\nHe took a look at my watch.\n“Your watch is wrong. It’s eight at night.”\n“It isn’t wrong. It’s China time.”\n“Why?”\n“My mom is in China.\nI like to know if she’s up yet.”",
       "focus": [
         {
           "term": "手表",

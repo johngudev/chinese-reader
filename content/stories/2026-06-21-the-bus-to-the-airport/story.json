@@ -138,6 +138,71 @@
         [
           {
             "kind": "word",
+            "text": "外面",
+            "py": [
+              "wài",
+              "miàn"
+            ],
+            "gloss": "outside"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "there is not"
+          },
+          {
+            "kind": "word",
+            "text": "楼",
+            "py": [
+              "lóu"
+            ],
+            "gloss": "building"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "there is not"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
             "text": "我",
             "py": [
               "wǒ"
@@ -255,42 +320,48 @@
         [
           {
             "kind": "word",
-            "text": "他",
+            "text": "司机",
             "py": [
-              "tā"
+              "sī",
+              "jī"
             ],
-            "gloss": "he"
+            "gloss": "driver"
           },
           {
             "kind": "word",
-            "text": "也",
+            "text": "不好意思",
             "py": [
-              "yě"
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
             ],
-            "gloss": "also, too"
+            "gloss": "embarrassed"
           },
           {
             "kind": "word",
-            "text": "问",
+            "text": "地",
             "py": [
-              "wèn"
+              "de"
             ],
-            "gloss": "ask"
+            "gloss": "makes a word describe an action"
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "说",
             "py": [
-              "wǒ"
+              "shuō"
             ],
-            "gloss": "I, me"
+            "gloss": "say"
           },
           {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "punct",
             "text": "“",
@@ -412,7 +483,7 @@
           }
         ]
       ],
-      "translation": "I got on the bus and rode for an hour.\nI went and asked the driver,\n“Excuse me, are we almost at the airport?”\nHe had a question for me, too. “Do you know the way?\nToday is my first day at work.”",
+      "translation": "I got on the bus and rode for an hour.\nThere were no buildings outside, and no people.\nI went and asked the driver,\n“Excuse me, are we almost at the airport?”\nEmbarrassed, the driver said,\n“Do you know the way?\nToday is my first day at work.”",
       "focus": [
         {
           "term": "司机",

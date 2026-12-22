@@ -150,6 +150,22 @@
           },
           {
             "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for shops and businesses"
+          },
+          {
+            "kind": "word",
             "text": "咖啡店",
             "py": [
               "kā",
@@ -433,9 +449,90 @@
             "py": [],
             "gloss": ""
           }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "word",
+            "text": "跟",
+            "py": [
+              "gēn"
+            ],
+            "gloss": "with"
+          },
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "word",
+            "text": "玩",
+            "py": [
+              "wán"
+            ],
+            "gloss": "play, have fun"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "跟",
+            "py": [
+              "gēn"
+            ],
+            "gloss": "with"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "说话",
+            "py": [
+              "shuō",
+              "huà"
+            ],
+            "gloss": "talk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
         ]
       ],
-      "translation": "My dog’s favorite place is the coffee shop.\nEvery afternoon, he waits for me by the door.\nI don’t drink coffee, but I want to go, too.\nWhy?\nThe girl at the shop has a dog, too.",
+      "translation": "My dog’s favorite place is that coffee shop.\nEvery afternoon, he waits for me by the door.\nI don’t drink coffee, but I want to go, too.\nWhy?\nThe girl at the shop has a dog, too.\nThe dogs play with each other,\nand I talk with her.",
       "focus": [
         {
           "term": "只",

@@ -76,12 +76,81 @@
           },
           {
             "kind": "word",
-            "text": "让",
+            "text": "告诉",
             "py": [
-              "ràng"
+              "gào",
+              "su"
             ],
-            "gloss": "tell, have (someone do something)"
+            "gloss": "tell"
           },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa (father’s father)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "need to, have to"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "more"
+          },
+          {
+            "kind": "word",
+            "text": "走路",
+            "py": [
+              "zǒu",
+              "lù"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "爷爷",
@@ -102,30 +171,38 @@
           },
           {
             "kind": "word",
-            "text": "走路",
+            "text": "早上",
             "py": [
-              "zǒu",
-              "lù"
+              "zǎo",
+              "shang"
             ],
-            "gloss": "walk"
+            "gloss": "morning"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all; always"
+          },
+          {
+            "kind": "word",
+            "text": "出去",
+            "py": [
+              "chū",
+              "qù"
+            ],
+            "gloss": "go out"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "爷爷",
-            "py": [
-              "yé",
-              "ye"
-            ],
-            "gloss": "grandpa (father’s father)"
-          },
           {
             "kind": "word",
             "text": "走",
@@ -136,12 +213,37 @@
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "一",
             "py": [
-              "le"
+              "yí"
             ],
-            "gloss": "marks a completed action"
+            "gloss": "one"
           },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hour"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "一",
@@ -167,10 +269,35 @@
             "gloss": "month"
           },
           {
+            "kind": "word",
+            "text": "过去",
+            "py": [
+              "guò",
+              "qù"
+            ],
+            "gloss": "pass, go by"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change or new situation"
+          },
+          {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
           },
           {
             "kind": "word",
@@ -237,6 +364,21 @@
           {
             "kind": "punct",
             "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa (father’s father)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -406,7 +548,7 @@
           }
         ]
       ],
-      "translation": "The doctor told Grandpa to walk every day.\nGrandpa walked for a month and gained three pounds!\n“Where do you walk to every day?” I asked.\nGrandpa smiled.\n“To the dumpling shop, and then back again.”",
+      "translation": "“You need to walk more,” the doctor told Grandpa.\nEvery morning, Grandpa went out\nand walked for an hour.\nA month went by, and he had gained three pounds!\n“Grandpa,” I asked, “where do you walk to every day?”\nGrandpa smiled.\n“To the dumpling shop, and then back again.”",
       "focus": [
         {
           "term": "胖",
