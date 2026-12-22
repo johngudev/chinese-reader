@@ -1,0 +1,882 @@
+{
+  "english_title": "A Winter Storm Hits the US",
+  "title": [
+    {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "United States"
+    },
+    {
+      "kind": "word",
+      "text": "下",
+      "py": [
+        "xià"
+      ],
+      "gloss": "fall, of snow or rain"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action"
+    },
+    {
+      "kind": "word",
+      "text": "大",
+      "py": [
+        "dà"
+      ],
+      "gloss": "big, heavy"
+    },
+    {
+      "kind": "word",
+      "text": "雪",
+      "py": [
+        "xuě"
+      ],
+      "gloss": "snow"
+    },
+    {
+      "kind": "punct",
+      "text": "，",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "很",
+      "py": [
+        "hěn"
+      ],
+      "gloss": "very"
+    },
+    {
+      "kind": "word",
+      "text": "多",
+      "py": [
+        "duō"
+      ],
+      "gloss": "many"
+    },
+    {
+      "kind": "word",
+      "text": "地方",
+      "py": [
+        "dì",
+        "fang"
+      ],
+      "gloss": "places"
+    },
+    {
+      "kind": "word",
+      "text": "停电",
+      "py": [
+        "tíng",
+        "diàn"
+      ],
+      "gloss": "lose power"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a new situation"
+    }
+  ],
+  "date": "2026-01-26",
+  "teaser": "Heavy snow in the north and ice in the south left families across the US struggling to stay warm.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "United States"
+        },
+        {
+          "kind": "word",
+          "text": "下",
+          "py": [
+            "xià"
+          ],
+          "gloss": "fall, of snow or rain"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action"
+        },
+        {
+          "kind": "word",
+          "text": "大",
+          "py": [
+            "dà"
+          ],
+          "gloss": "big, heavy"
+        },
+        {
+          "kind": "word",
+          "text": "雪",
+          "py": [
+            "xuě"
+          ],
+          "gloss": "snow"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "py": [
+            "hěn"
+          ],
+          "gloss": "very"
+        },
+        {
+          "kind": "word",
+          "text": "多",
+          "py": [
+            "duō"
+          ],
+          "gloss": "many"
+        },
+        {
+          "kind": "word",
+          "text": "地方",
+          "py": [
+            "dì",
+            "fang"
+          ],
+          "gloss": "places"
+        },
+        {
+          "kind": "word",
+          "text": "停电",
+          "py": [
+            "tíng",
+            "diàn"
+          ],
+          "gloss": "lose power"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a new situation"
+        }
+      ],
+      "english_title": "A Winter Storm Hits the US",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "地方",
+            "py": [
+              "dì",
+              "fang"
+            ],
+            "gloss": "places"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "fall, of snow or rain"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big, heavy"
+          },
+          {
+            "kind": "word",
+            "text": "雪",
+            "py": [
+              "xuě"
+            ],
+            "gloss": "snow"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in, at"
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "United States"
+          },
+          {
+            "kind": "word",
+            "text": "南方",
+            "py": [
+              "nán",
+              "fāng"
+            ],
+            "gloss": "the south"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有些",
+            "py": [
+              "yǒu",
+              "xiē"
+            ],
+            "gloss": "some"
+          },
+          {
+            "kind": "word",
+            "text": "路",
+            "py": [
+              "lù"
+            ],
+            "gloss": "road"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "冰",
+            "py": [
+              "bīng"
+            ],
+            "gloss": "ice"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "开车",
+            "py": [
+              "kāi",
+              "chē"
+            ],
+            "gloss": "drive"
+          },
+          {
+            "kind": "word",
+            "text": "出门",
+            "py": [
+              "chū",
+              "mén"
+            ],
+            "gloss": "go out"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "drive"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bu"
+            ],
+            "gloss": "marks inability"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "liǎo"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "飞机",
+            "py": [
+              "fēi",
+              "jī"
+            ],
+            "gloss": "aircraft"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "word",
+            "text": "起飞",
+            "py": [
+              "qǐ",
+              "fēi"
+            ],
+            "gloss": "take off"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "孩子",
+            "py": [
+              "hái",
+              "zi"
+            ],
+            "gloss": "child"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "plural marker"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "be able to"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go to"
+          },
+          {
+            "kind": "word",
+            "text": "学校",
+            "py": [
+              "xué",
+              "xiào"
+            ],
+            "gloss": "school"
+          },
+          {
+            "kind": "word",
+            "text": "上课",
+            "py": [
+              "shàng",
+              "kè"
+            ],
+            "gloss": "attend class"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "最",
+            "py": [
+              "zuì"
+            ],
+            "gloss": "most"
+          },
+          {
+            "kind": "word",
+            "text": "难",
+            "py": [
+              "nán"
+            ],
+            "gloss": "hard"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "turns a description into a noun"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "天气",
+            "py": [
+              "tiān",
+              "qì"
+            ],
+            "gloss": "weather"
+          },
+          {
+            "kind": "word",
+            "text": "这么",
+            "py": [
+              "zhè",
+              "me"
+            ],
+            "gloss": "this, so"
+          },
+          {
+            "kind": "word",
+            "text": "冷",
+            "py": [
+              "lěng"
+            ],
+            "gloss": "cold"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有些",
+            "py": [
+              "yǒu",
+              "xiē"
+            ],
+            "gloss": "some"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "停电",
+            "py": [
+              "tíng",
+              "diàn"
+            ],
+            "gloss": "lose power"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Heavy snow fell in many parts of the US.\nIn the southern US, some roads were covered in ice.\nMany people wanted to drive somewhere but couldn’t.\nMany planes couldn’t take off,\nand children couldn’t get to school.\nWorst of all, some families lost power in the bitter cold.",
+      "focus": [
+        {
+          "term": "停电",
+          "pinyin": [
+            "tíng",
+            "diàn"
+          ],
+          "meaning": "to lose power",
+          "example": [
+            {
+              "kind": "word",
+              "text": "昨天",
+              "py": [
+                "zuó",
+                "tiān"
+              ],
+              "gloss": "yesterday"
+            },
+            {
+              "kind": "word",
+              "text": "晚上",
+              "py": [
+                "wǎn",
+                "shang"
+              ],
+              "gloss": "evening"
+            },
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "home"
+            },
+            {
+              "kind": "word",
+              "text": "停电",
+              "py": [
+                "tíng",
+                "diàn"
+              ],
+              "gloss": "lose power"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "冰",
+          "pinyin": [
+            "bīng"
+          ],
+          "meaning": "ice",
+          "example": [
+            {
+              "kind": "word",
+              "text": "路",
+              "py": [
+                "lù"
+              ],
+              "gloss": "road"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "there is"
+            },
+            {
+              "kind": "word",
+              "text": "冰",
+              "py": [
+                "bīng"
+              ],
+              "gloss": "ice"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "开车",
+              "py": [
+                "kāi",
+                "chē"
+              ],
+              "gloss": "drive"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "need to"
+            },
+            {
+              "kind": "word",
+              "text": "小心",
+              "py": [
+                "xiǎo",
+                "xīn"
+              ],
+              "gloss": "be careful"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
