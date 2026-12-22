@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\MailTestController;
 use App\Http\Controllers\NewspaperArticleController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\SavedWordController;
@@ -271,6 +272,12 @@ Route::middleware('auth')->group(function () {
     // AI article creator
     Route::get('/admin/ai-article/create',    [NewspaperArticleController::class, 'aiCreate'])->name('ai-article.create');
     Route::post('/admin/ai-article/generate', [NewspaperArticleController::class, 'aiGenerate'])->name('ai-article.generate');
+});
+
+// Admin — send a test email (gate lives in MailTestController's constructor)
+Route::middleware('auth')->group(function () {
+    Route::get('/admin/mail-test',  [MailTestController::class, 'create'])->name('mail-test.create');
+    Route::post('/admin/mail-test', [MailTestController::class, 'store'])->middleware('throttle:10,1')->name('mail-test.store');
 });
 
 // Public — read one article (wildcard last so it doesn't shadow the routes above)
