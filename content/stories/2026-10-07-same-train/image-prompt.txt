@@ -1,0 +1,11 @@
+IMAGE FOR: Same Train (你去哪儿？), chapter 1
+
+Scene: inside a modern high-speed train, with green fields rushing past the window. Two men sit side by side. One, round-faced and delighted, spreads his arms as if praising a miracle of science. The other has just worked it out: his eyes are wide, his mouth is open, and he is half out of his seat, looking around in panic.
+Important: the contrast between the happy face and the horrified face is the joke. Tickets and screens cannot be read.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File name: 01.webp, saved in this folder. Use exactly this name: story.json already points to it.
+Size: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

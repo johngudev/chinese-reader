@@ -1,0 +1,677 @@
+{
+  "english_title": "The New Student",
+  "title": [
+    {
+      "kind": "word",
+      "text": "新",
+      "py": [
+        "xīn"
+      ],
+      "gloss": "new"
+    },
+    {
+      "kind": "word",
+      "text": "同学",
+      "py": [
+        "tóng",
+        "xué"
+      ],
+      "gloss": "classmate"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-03-01",
+  "teaser": "On the first day of class, an old man walks into the classroom.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "新",
+          "py": [
+            "xīn"
+          ],
+          "gloss": "new"
+        },
+        {
+          "kind": "word",
+          "text": "同学",
+          "py": [
+            "tóng",
+            "xué"
+          ],
+          "gloss": "classmate"
+        }
+      ],
+      "english_title": "The New Student",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "开学",
+            "py": [
+              "kāi",
+              "xué"
+            ],
+            "gloss": "start of the school term"
+          },
+          {
+            "kind": "word",
+            "text": "第一",
+            "py": [
+              "dì",
+              "yī"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter, into"
+          },
+          {
+            "kind": "word",
+            "text": "教室",
+            "py": [
+              "jiào",
+              "shì"
+            ],
+            "gloss": "classroom"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "同学",
+            "py": [
+              "tóng",
+              "xué"
+            ],
+            "gloss": "classmate"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "小时候",
+            "py": [
+              "xiǎo",
+              "shí",
+              "hou"
+            ],
+            "gloss": "in one’s childhood"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "word",
+            "text": "上学",
+            "py": [
+              "shàng",
+              "xué"
+            ],
+            "gloss": "go to school"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "出",
+            "py": [
+              "chū"
+            ],
+            "gloss": "out"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "笔",
+            "py": [
+              "bǐ"
+            ],
+            "gloss": "pen"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "On the first day of school, an old man walked into the classroom.\n“Good morning, teacher!” we all said.\nHe laughed. “I’m not the teacher. I’m your new classmate.\nWhen I was little, I had no money for school.”\nHe sat down next to me and took out his books and pens.\nThe teacher came in. “Good morning, teacher!” said the old man.",
+      "focus": [
+        {
+          "term": "开学",
+          "pinyin": [
+            "kāi",
+            "xué"
+          ],
+          "meaning": "start of the school term",
+          "example": [
+            {
+              "kind": "word",
+              "text": "学校",
+              "py": [
+                "xué",
+                "xiào"
+              ],
+              "gloss": "school"
+            },
+            {
+              "kind": "word",
+              "text": "什么时候",
+              "py": [
+                "shén",
+                "me",
+                "shí",
+                "hou"
+              ],
+              "gloss": "when"
+            },
+            {
+              "kind": "word",
+              "text": "开学",
+              "py": [
+                "kāi",
+                "xué"
+              ],
+              "gloss": "start of the school term"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "教室",
+          "pinyin": [
+            "jiào",
+            "shì"
+          ],
+          "meaning": "classroom",
+          "example": [
+            {
+              "kind": "word",
+              "text": "教室",
+              "py": [
+                "jiào",
+                "shì"
+              ],
+              "gloss": "classroom"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "没有",
+              "py": [
+                "méi",
+                "yǒu"
+              ],
+              "gloss": "not have, there is no"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "py": [
+                "rén"
+              ],
+              "gloss": "person, people"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

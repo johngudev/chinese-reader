@@ -1,0 +1,735 @@
+{
+  "english_title": "The Quiet Taxi",
+  "title": [
+    {
+      "kind": "word",
+      "text": "出租车",
+      "py": [
+        "chū",
+        "zū",
+        "chē"
+      ],
+      "gloss": "taxi"
+    },
+    {
+      "kind": "word",
+      "text": "里",
+      "py": [
+        "lǐ"
+      ],
+      "gloss": "in, inside"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "医生",
+      "py": [
+        "yī",
+        "shēng"
+      ],
+      "gloss": "doctor"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-11-20",
+  "teaser": "A tired doctor falls asleep in the back of a taxi at midnight.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "出租车",
+          "py": [
+            "chū",
+            "zū",
+            "chē"
+          ],
+          "gloss": "taxi"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "py": [
+            "lǐ"
+          ],
+          "gloss": "in, inside"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "医生",
+          "py": [
+            "yī",
+            "shēng"
+          ],
+          "gloss": "doctor"
+        }
+      ],
+      "english_title": "The Quiet Taxi",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "十二",
+            "py": [
+              "shí",
+              "èr"
+            ],
+            "gloss": "twelve"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "医生",
+            "py": [
+              "yī",
+              "shēng"
+            ],
+            "gloss": "doctor"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "get on, go to"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "出租车",
+            "py": [
+              "chū",
+              "zū",
+              "chē"
+            ],
+            "gloss": "taxi"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "累",
+            "py": [
+              "lèi"
+            ],
+            "gloss": "tired"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "下来",
+            "py": [
+              "xià",
+              "lái"
+            ],
+            "gloss": "down"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "睡着",
+            "py": [
+              "shuì",
+              "zháo"
+            ],
+            "gloss": "fall asleep"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in the middle of doing"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "wake (someone) up"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "pass, go by"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "二十",
+            "py": [
+              "èr",
+              "shí"
+            ],
+            "gloss": "twenty"
+          },
+          {
+            "kind": "word",
+            "text": "分钟",
+            "py": [
+              "fēn",
+              "zhōng"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "wake (someone) up"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "累",
+            "py": [
+              "lèi"
+            ],
+            "gloss": "tired"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "more, further"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "一会儿",
+            "py": [
+              "yí",
+              "huì",
+              "r"
+            ],
+            "gloss": "a little while"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "At midnight, a doctor got into my taxi.\nShe was so tired that she fell asleep as soon as she sat down.\nWhen we got to her home, she was still asleep. I didn’t wake her.\nTwenty minutes later, she asked,\n“Why didn’t you wake me?”\n“You’re so tired,” I said. “Sleep a little longer.”",
+      "focus": [
+        {
+          "term": "累",
+          "pinyin": [
+            "lèi"
+          ],
+          "meaning": "tired",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "工作",
+              "py": [
+                "gōng",
+                "zuò"
+              ],
+              "gloss": "work, job"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "累",
+              "py": [
+                "lèi"
+              ],
+              "gloss": "tired"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "一会儿",
+          "pinyin": [
+            "yí",
+            "huì",
+            "r"
+          ],
+          "meaning": "a little while",
+          "example": [
+            {
+              "kind": "word",
+              "text": "请",
+              "py": [
+                "qǐng"
+              ],
+              "gloss": "please; invite"
+            },
+            {
+              "kind": "word",
+              "text": "等",
+              "py": [
+                "děng"
+              ],
+              "gloss": "wait"
+            },
+            {
+              "kind": "word",
+              "text": "一会儿",
+              "py": [
+                "yí",
+                "huì",
+                "r"
+              ],
+              "gloss": "a little while"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

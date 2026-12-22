@@ -1,0 +1,685 @@
+{
+  "english_title": "No Thanks, I’m in a Hurry",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I, me"
+    },
+    {
+      "kind": "word",
+      "text": "今天",
+      "py": [
+        "jīn",
+        "tiān"
+      ],
+      "gloss": "today"
+    },
+    {
+      "kind": "word",
+      "text": "很",
+      "py": [
+        "hěn"
+      ],
+      "gloss": "very"
+    },
+    {
+      "kind": "word",
+      "text": "忙",
+      "py": [
+        "máng"
+      ],
+      "gloss": "busy"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-04-25",
+  "teaser": "A driver stuck in traffic offers an old man a ride.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "今天",
+          "py": [
+            "jīn",
+            "tiān"
+          ],
+          "gloss": "today"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "py": [
+            "hěn"
+          ],
+          "gloss": "very"
+        },
+        {
+          "kind": "word",
+          "text": "忙",
+          "py": [
+            "máng"
+          ],
+          "gloss": "busy"
+        }
+      ],
+      "english_title": "No Thanks, I’m in a Hurry",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "路上",
+            "py": [
+              "lù",
+              "shang"
+            ],
+            "gloss": "on the road, on the way"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "drive"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "慢",
+            "py": [
+              "màn"
+            ],
+            "gloss": "slow"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "word",
+            "text": "走路",
+            "py": [
+              "zǒu",
+              "lù"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "哪儿",
+            "py": [
+              "nǎ",
+              "r"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "get on, go to"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "前面",
+            "py": [
+              "qián",
+              "miàn"
+            ],
+            "gloss": "in front, ahead"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "谢谢",
+            "py": [
+              "xiè",
+              "xie"
+            ],
+            "gloss": "thank you"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "但是",
+            "py": [
+              "dàn",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "忙",
+            "py": [
+              "máng"
+            ],
+            "gloss": "busy"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "时间",
+            "py": [
+              "shí",
+              "jiān"
+            ],
+            "gloss": "time"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "There were a lot of cars on the road, and mine was moving slowly.\nAn old man was walking beside me.\n“Where are you going, sir?” I said. “Get in!”\nHe looked at the cars ahead, smiled and said,\n“Thank you! But I’m very busy today.\nI don’t have time to go by car.”",
+      "focus": [
+        {
+          "term": "路上",
+          "pinyin": [
+            "lù",
+            "shang"
+          ],
+          "meaning": "on the road, on the way",
+          "example": [
+            {
+              "kind": "word",
+              "text": "路上",
+              "py": [
+                "lù",
+                "shang"
+              ],
+              "gloss": "on the road, on the way"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "很多",
+              "py": [
+                "hěn",
+                "duō"
+              ],
+              "gloss": "many, a lot of"
+            },
+            {
+              "kind": "word",
+              "text": "人",
+              "py": [
+                "rén"
+              ],
+              "gloss": "person, people"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "走路",
+          "pinyin": [
+            "zǒu",
+            "lù"
+          ],
+          "meaning": "walk",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "每天",
+              "py": [
+                "měi",
+                "tiān"
+              ],
+              "gloss": "every day"
+            },
+            {
+              "kind": "word",
+              "text": "走路",
+              "py": [
+                "zǒu",
+                "lù"
+              ],
+              "gloss": "walk"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "word",
+              "text": "学校",
+              "py": [
+                "xué",
+                "xiào"
+              ],
+              "gloss": "school"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

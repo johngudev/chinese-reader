@@ -1,0 +1,703 @@
+{
+  "english_title": "Left, Right",
+  "title": [
+    {
+      "kind": "word",
+      "text": "往",
+      "py": [
+        "wǎng"
+      ],
+      "gloss": "toward"
+    },
+    {
+      "kind": "word",
+      "text": "左",
+      "py": [
+        "zuǒ"
+      ],
+      "gloss": "left"
+    },
+    {
+      "kind": "punct",
+      "text": "，",
+      "py": [],
+      "gloss": ""
+    },
+    {
+      "kind": "word",
+      "text": "往",
+      "py": [
+        "wǎng"
+      ],
+      "gloss": "toward"
+    },
+    {
+      "kind": "word",
+      "text": "右",
+      "py": [
+        "yòu"
+      ],
+      "gloss": "right"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-05-17",
+  "teaser": "When the teacher says left, they both go right.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "往",
+          "py": [
+            "wǎng"
+          ],
+          "gloss": "toward"
+        },
+        {
+          "kind": "word",
+          "text": "左",
+          "py": [
+            "zuǒ"
+          ],
+          "gloss": "left"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "往",
+          "py": [
+            "wǎng"
+          ],
+          "gloss": "toward"
+        },
+        {
+          "kind": "word",
+          "text": "右",
+          "py": [
+            "yòu"
+          ],
+          "gloss": "right"
+        }
+      ],
+      "english_title": "Left, Right",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "丈夫",
+            "py": [
+              "zhàng",
+              "fu"
+            ],
+            "gloss": "husband"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "学",
+            "py": [
+              "xué"
+            ],
+            "gloss": "learn, study"
+          },
+          {
+            "kind": "word",
+            "text": "跳舞",
+            "py": [
+              "tiào",
+              "wǔ"
+            ],
+            "gloss": "dance"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "左",
+            "py": [
+              "zuǒ"
+            ],
+            "gloss": "left"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "both"
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "右",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "right"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "右",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "right"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "both"
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "左",
+            "py": [
+              "zuǒ"
+            ],
+            "gloss": "left"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "word",
+            "text": "不好意思",
+            "py": [
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
+            ],
+            "gloss": "embarrassed"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "对不起",
+            "py": [
+              "duì",
+              "bu",
+              "qǐ"
+            ],
+            "gloss": "sorry"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没关系",
+            "py": [
+              "méi",
+              "guān",
+              "xi"
+            ],
+            "gloss": "it doesn’t matter"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "每次",
+            "py": [
+              "měi",
+              "cì"
+            ],
+            "gloss": "every time"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "但是",
+            "py": [
+              "dàn",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "每次",
+            "py": [
+              "měi",
+              "cì"
+            ],
+            "gloss": "every time"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "A husband and wife are learning to dance together.\n“To the left!” says the teacher. They both go right.\n“To the right!” says the teacher. They both go left.\n“I’m sorry, teacher,” says the wife, embarrassed.\nThe teacher laughs. “That’s all right! You get it wrong every time,\nbut every time, you get it wrong together!”",
+      "focus": [
+        {
+          "term": "往",
+          "pinyin": [
+            "wǎng"
+          ],
+          "meaning": "toward",
+          "example": [
+            {
+              "kind": "word",
+              "text": "往",
+              "py": [
+                "wǎng"
+              ],
+              "gloss": "toward"
+            },
+            {
+              "kind": "word",
+              "text": "前",
+              "py": [
+                "qián"
+              ],
+              "gloss": "front, ahead"
+            },
+            {
+              "kind": "word",
+              "text": "走",
+              "py": [
+                "zǒu"
+              ],
+              "gloss": "walk, go"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "就",
+              "py": [
+                "jiù"
+              ],
+              "gloss": "then, right away"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "py": [
+                "dào"
+              ],
+              "gloss": "arrive, reach"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "跳舞",
+          "pinyin": [
+            "tiào",
+            "wǔ"
+          ],
+          "meaning": "dance",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "py": [
+                "xǐ",
+                "huan"
+              ],
+              "gloss": "like"
+            },
+            {
+              "kind": "word",
+              "text": "跳舞",
+              "py": [
+                "tiào",
+                "wǔ"
+              ],
+              "gloss": "dance"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

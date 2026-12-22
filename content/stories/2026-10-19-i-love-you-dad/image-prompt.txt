@@ -1,0 +1,11 @@
+IMAGE FOR: I Love You, Dad (爸爸，我爱你), chapter 1
+
+Scene: a picture in two halves joined by a soft diagonal edge. On the left, a Chinese father in his fifties sits on his sofa at home in the evening, frozen with the phone at his ear, his eyes wide and his ears bright red. On the right, his daughter, a university student in a warm coat, walks through an old European town in the morning, laughing into her phone.
+Important: the father’s embarrassed, suspicious face is the joke. Both people are clearly visible.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File name: 01.webp, saved in this folder. Use exactly this name: story.json already points to it.
+Size: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.
