@@ -251,6 +251,17 @@
     .sl .sl-sheet-all .sl-row { min-height: 2.55em; padding-top: .43em; }
     .sl .sl-sheet .sl-trans { padding: 14px 0; border-top: 1px solid #999; font: 14.5pt/1.35 Georgia, serif; }
 
+    /* A signed-in reader's new words, on paper. */
+    .sl .sl-sheet[data-pinyin="new"] .sl-new rt { display: revert; }
+    .sl .sl-sheet[data-pinyin="new"] .sl-new, .sl .sl-sheet[data-pinyin="new"] .sl-new rt,
+    .sl .sl-sheet[data-pinyin="all"] .sl-new, .sl .sl-sheet[data-pinyin="all"] .sl-new rt { color: var(--sl-red); }
+    .sl .sl-sheet[data-pinyin="new"] .sl-story .sl-row { min-height: 1.95em; }
+    .sl .sl-newlist { border-top: 1px solid #999; }
+    .sl .sl-newlist-body { columns: 3; column-gap: 22px; padding-top: 7px; font-size: 13px; line-height: 1.5; }
+    .sl .sl-newlist-body div { break-inside: avoid; }
+    .sl .sl-newlist-body b { font-size: 16px; font-weight: 600; }
+    .sl .sl-newlist-body span { color: var(--sl-red); }
+
     /* A chapter too long for one sheet at the smallest size is allowed
        to run on to a further page rather than being cut off. */
     .sl .sl-sheet.is-long { height: auto; min-height: 11in; overflow: visible; break-inside: auto; }

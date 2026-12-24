@@ -134,7 +134,8 @@ document.addEventListener('alpine:init', () => {
          * Make every sheet fit its page. The passage steps down in size
          * until nothing runs off the sheet; a chapter that still does not
          * fit at the smallest size is let run on to another page, so no
-         * text is ever cut off.
+         * text is ever cut off. The list of new words only takes up space
+         * that is left: it never makes the text smaller or adds a page.
          */
         fitSheets() {
             const root = document.querySelector('.sl-print');
@@ -142,8 +143,18 @@ document.addEventListener('alpine:init', () => {
 
             root.classList.add('is-measuring');
 
+            // A reader who hides pinyin on screen gets a plain Reading sheet.
+            if (cfg.modes.includes('new')) {
+                root.querySelectorAll('.sl-sheet-read').forEach((sheet) => {
+                    sheet.dataset.pinyin = this.mode === 'none' ? 'none' : 'new';
+                });
+            }
+
             root.querySelectorAll('.sl-sheet').forEach((sheet) => {
                 sheet.classList.remove('is-long');
+
+                const list = sheet.querySelector('.sl-newlist');
+                if (list) list.hidden = true;
 
                 const fits = () => sheet.scrollHeight <= sheet.clientHeight + 1
                     && Array.from(sheet.querySelectorAll('.sl-row')).every((row) => row.scrollWidth <= row.clientWidth + 1);
@@ -157,6 +168,13 @@ document.addEventListener('alpine:init', () => {
                 if (!ok) {
                     sheet.style.setProperty('--sl-fs', '16pt');
                     sheet.classList.add('is-long');
+                }
+
+                if (list) {
+                    const pages = () => Math.ceil((sheet.scrollHeight - 1) / (11 * 96));   // 11in sheets
+                    const before = pages();
+                    list.hidden = false;
+                    list.hidden = pages() > before;
                 }
             });
 
