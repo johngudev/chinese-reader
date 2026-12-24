@@ -1,0 +1,406 @@
+{{--
+    HSK words: every word of one level at a time, as tiles. A click moves a
+    word on: unknown (gray) -> learning (orange) -> known (green) -> unknown.
+    The icon in a tile's top left corner opens the word in a popup, which on
+    a phone is a sheet from the bottom.
+
+    What each click does is set in one place: tileClick() and cornerClick()
+    in the script. Swap the two lines there to swap the clicks.
+
+    $levels  [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
+
+    Phase 1: clicks are not saved. Phase 2 saves them from setStatus() and
+    toggleAll() below, and removes the preview note.
+
+    Styles are kept in the page (all under .hw), so it works without
+    running `npm run build`.
+--}}
+<x-app-layout>
+    <x-slot name="title">HSK Words</x-slot>
+
+    <x-slot name="header">
+        <h2 class="text-xl font-semibold leading-tight text-gray-800">
+            HSK 词汇 · HSK Words
+        </h2>
+    </x-slot>
+
+    <style>
+        .hw { max-width: 80rem; margin: 0 auto; padding: 20px 8px 64px; color: #374151; }
+        .hw-card { background: #fff; border-radius: 16px; padding: 20px 16px 24px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 0 0 1px #f3f4f6; }
+        @media (min-width: 640px) { .hw { padding: 32px 24px 72px; } .hw-card { padding: 28px 32px 36px; } }
+
+        .hw-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .hw-bar { justify-content: space-between; gap: 12px 24px; margin-top: 20px; }
+        .hw-note { margin-top: 16px; font-size: 13px; color: #6b7280; }
+
+        .hw-btn { border: 1px solid #d1d5db; border-radius: 8px; background: #fff; padding: 7px 14px; font-size: 14px; font-weight: 500; color: #374151; }
+        .hw-btn:hover { border-color: #9ca3af; }
+        .hw-btn small { margin-left: 4px; font-size: 12px; font-weight: 400; color: #6b7280; }
+        .hw-btn[aria-pressed="true"] { border-color: #4f46e5; background: #4f46e5; color: #fff; }
+        .hw-btn[aria-pressed="true"] small { color: #e0e7ff; }
+
+        .hw-key { border-width: 1px; border-style: solid; border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 500; }
+        .hw-key b { margin-left: 4px; font-weight: 600; }
+
+        .hw-unknown  { background: #f3f4f6; border-color: #e5e7eb; color: #4b5563; }
+        .hw-learning { background: #ffedd5; border-color: #fdba74; color: #7c2d12; }
+        .hw-known    { background: #dcfce7; border-color: #86efac; color: #14532d; }
+
+        .hw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 8px; margin-top: 20px; }
+
+        .hw-tile { position: relative; display: flex; border-width: 1px; border-style: solid; border-radius: 10px; }
+        .hw-tile.hw-open { box-shadow: 0 0 0 2px #4f46e5; }
+        .hw-main {
+            flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center;
+            min-height: 102px; border-radius: 9px; padding: 14px 8px 10px;
+            text-align: center; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+        }
+        .hw-corner {
+            position: absolute; top: 0; left: 0; width: 36px; height: 36px; display: grid; place-items: center;
+            border-radius: 9px; opacity: .55; touch-action: manipulation;
+        }
+        .hw-corner:hover, .hw-open .hw-corner { opacity: 1; }
+        .hw-corner svg { width: 16px; height: 16px; }
+        .hw-tile:not(.hw-open):hover { box-shadow: 0 1px 4px rgba(0, 0, 0, .14); }
+        .hw-main:focus-visible, .hw-corner:focus-visible, .hw-btn:focus-visible, .hw-popup button:focus-visible { outline: 2px solid #4f46e5; outline-offset: 2px; }
+
+        .hw-han { font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif; font-size: 25px; font-weight: 600; line-height: 1.3; }
+        .hw-py  { margin-top: 2px; font-size: 13px; line-height: 18px; }
+        .hw-en  { margin-top: 4px; font-size: 12.5px; line-height: 17px; overflow-wrap: anywhere; }
+        .hw-grid:not(.hw-with-pinyin) .hw-py, .hw-grid:not(.hw-with-english) .hw-en { display: none; }
+        {{-- Without English the tiles keep their width and get shorter. --}}
+        .hw-grid:not(.hw-with-english) .hw-main { min-height: 58px; justify-content: center; padding: 10px 8px; }
+
+        {{-- Not by color alone: a dot for learning, a check for known. --}}
+        .hw-mark { position: absolute; top: 4px; right: 8px; pointer-events: none; font-size: 13px; line-height: 18px; }
+        .hw-learning .hw-mark::before { content: ""; display: block; width: 7px; height: 7px; margin-top: 5px; border-radius: 50%; background: currentColor; }
+        .hw-known .hw-mark::before { content: "✓"; font-weight: 700; }
+
+        .hw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        {{-- The word popup. A native <dialog>: the browser keeps the keyboard
+             inside it, closes it on Esc and blocks the page behind it. It
+             hangs from a fixed height, so its top stays put from word to word. --}}
+        html { scrollbar-gutter: stable; }
+        html:has(.hw-popup[open]) { overflow: hidden; }
+        .hw-popup {
+            width: calc(100% - 32px); max-width: 520px; max-height: 84vh; margin: 8vh auto auto; border: 0; border-radius: 18px; padding: 0;
+            overflow-y: auto; overscroll-behavior: contain; background: #fff; color: #374151; font-size: 15px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .28);
+        }
+        .hw-popup::backdrop { background: rgba(17, 24, 39, .45); }
+        .hw-popup:focus { outline: none; }
+        .hw-inside { padding: 16px 24px 26px; }
+        @media (max-width: 639px) {
+            .hw-popup { width: 100%; max-width: none; margin: auto 0 0; border-radius: 18px 18px 0 0; }
+            .hw-inside { padding: 14px 18px max(24px, env(safe-area-inset-bottom)); }
+        }
+        .hw-top { display: flex; align-items: center; gap: 4px; }
+        .hw-top > :first-child { margin-right: auto; }
+        .hw-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; color: #4b5563; }
+        .hw-icon:hover { background: #f3f4f6; }
+        .hw-icon svg { width: 18px; height: 18px; }
+        .hw-big { font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif; font-size: 42px; font-weight: 600; line-height: 1.25; color: #111827; }
+        .hw-status { display: flex; gap: 6px; margin-top: 14px; }
+        .hw-status button { flex: 1; border: 1px solid #d1d5db; border-radius: 8px; padding: 7px 0; font-size: 13px; font-weight: 500; }
+        .hw-status button[aria-pressed="true"].hw-unknown { border-color: #9ca3af; }
+        .hw-label { margin-top: 20px; font-size: 12px; font-weight: 600; color: #6b7280; }
+        .hw-sentence { margin-top: 6px; font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif; font-size: 20px; line-height: 1.5; color: #111827; }
+        .hw-sentence b { color: #c0392b; }
+        .hw-soft { color: #6b7280; }
+        .hw-link { margin-top: 6px; font-size: 13px; font-weight: 500; color: #4f46e5; }
+        .hw-link:hover { text-decoration: underline; }
+        .hw-char { display: flex; gap: 14px; margin-top: 10px; border-top: 1px solid #f3f4f6; padding-top: 10px; }
+        .hw-char > span { font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif; font-size: 30px; font-weight: 600; line-height: 1.2; color: #111827; }
+        .hw-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+        .hw-chip { border-width: 1px; border-style: solid; border-radius: 7px; padding: 3px 9px; font-size: 14px; }
+        .hw-chip:hover { border-color: #6b7280; }
+
+        .hw-credit { margin-top: 16px; padding: 0 8px; font-size: 12px; color: #6b7280; }
+        .hw-credit a { text-decoration: underline; }
+    </style>
+
+    <div class="hw" x-data="hskWords({ levels: @js($levels) })">
+        <div class="hw-card">
+
+            <div class="hw-row" role="group" aria-label="HSK level">
+                <template x-for="l in levels" :key="l.level">
+                    <button type="button" class="hw-btn" :aria-pressed="l.level === level" @click="show(l.level)">
+                        <span x-text="'HSK ' + l.level"></span>
+                        <small x-text="l.words.length + ' words'"></small>
+                    </button>
+                </template>
+            </div>
+
+            <div class="hw-row hw-bar">
+                <div class="hw-row">
+                    <span class="hw-key hw-unknown">Unknown <b x-text="count('unknown')"></b></span>
+                    <span class="hw-key hw-learning">Learning <b x-text="count('learning')"></b></span>
+                    <span class="hw-key hw-known">Known <b x-text="count('known')"></b></span>
+                </div>
+                <div class="hw-row">
+                    <button type="button" class="hw-btn" @click="toggle('english')" x-text="english ? 'Hide English' : 'Show English'">Hide English</button>
+                    <button type="button" class="hw-btn" @click="toggle('pinyin')" x-text="pinyin ? 'Hide pinyin' : 'Show pinyin'">Show pinyin</button>
+                    <button type="button" class="hw-btn" x-show="undo || count('known') < words.length" @click="toggleAll()"
+                            x-text="undo ? 'Undo' : 'Mark all HSK ' + level + ' as known'">Mark all as known</button>
+                </div>
+            </div>
+
+            <p class="hw-note">
+                Click a word to change it: unknown, learning, known. Click the corner icon to open it.
+                Preview: changes aren’t saved yet and reset when you reload the page.
+            </p>
+
+            <div class="hw-grid" :class="{ 'hw-with-english': english, 'hw-with-pinyin': pinyin }">
+                <template x-for="w in words" :key="w.word">
+                    <div class="hw-tile" :class="['hw-' + w.status, opened && opened.word === w.word ? 'hw-open' : '']" :data-word="w.word">
+                        <button type="button" class="hw-main" @click="tileClick(w)">
+                            <span class="hw-han" lang="zh-Hans" x-text="w.word"></span>
+                            <span class="hw-py" x-text="w.pinyin"></span>
+                            <span class="hw-en" x-text="w.english"></span>
+                            <span class="hw-sr" x-text="w.status"></span>
+                        </button>
+                        <button type="button" class="hw-corner" @click="cornerClick(w)" :aria-label="'Open ' + w.word">
+                            <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.04-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" /></svg>
+                        </button>
+                        <span class="hw-mark" aria-hidden="true"></span>
+                    </div>
+                </template>
+            </div>
+        </div>
+
+        {{-- A click on the dialog itself, not its contents, is a click outside.
+             It must also start there, so selecting text never closes it. --}}
+        <dialog class="hw-popup" tabindex="-1" :aria-label="opened ? 'About ' + opened.word : ''" x-data="{ outside: false }" @mousedown="outside = $event.target === $el" @click.self="outside && close()" @close="closed()">
+            <template x-if="opened">
+                <div class="hw-inside">
+                    <div class="hw-top">
+                        <span>
+                            <button type="button" class="hw-link" style="margin: 0" x-show="trail.length" @click="back()">
+                                ← <span lang="zh-Hans" x-text="trail.length ? trail[trail.length - 1].word : ''"></span>
+                            </button>
+                            <span class="hw-soft" x-show="! trail.length" x-text="'HSK ' + levelOf(opened)"></span>
+                        </span>
+                        <button type="button" class="hw-icon" aria-label="Close" @click="close()">
+                            <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+                        </button>
+                    </div>
+
+                    <p class="hw-big" lang="zh-Hans" x-text="opened.word"></p>
+                    <p x-text="opened.pinyin"></p>
+                    <p x-text="opened.english"></p>
+
+                    <div class="hw-status" role="group" aria-label="Status">
+                        <template x-for="s in ['unknown', 'learning', 'known']" :key="s">
+                            <button type="button" :class="opened.status === s ? 'hw-' + s : ''" :aria-pressed="opened.status === s"
+                                    @click="setStatus(opened, s)" x-text="s[0].toUpperCase() + s.slice(1)"></button>
+                        </template>
+                    </div>
+
+                    <p class="hw-label hw-soft" x-show="! details && ! failed">Loading…</p>
+                    <p class="hw-label" x-show="failed">
+                        This word’s details couldn’t be loaded.
+                        <button type="button" class="hw-link" @click="load(opened)">Try again</button>
+                    </p>
+
+                    <template x-if="details">
+                        <div>
+                            <p class="hw-label" x-text="details.examples.length > 1 ? 'Examples' : 'Example'"></p>
+                            <template x-for="e in details.examples" :key="e.chinese">
+                                <div>
+                                    <p class="hw-sentence" lang="zh-Hans"><template x-for="(part, i) in split(e.chinese, opened.word)" :key="i"><span><b x-show="i % 2" x-text="i % 2 ? part : ''"></b><span x-text="i % 2 ? '' : part"></span></span></template></p>
+                                    <p class="hw-soft" x-show="translation" x-text="e.pinyin"></p>
+                                    <p x-show="translation" x-text="e.english"></p>
+                                </div>
+                            </template>
+                            <button type="button" class="hw-link" @click="toggle('translation')" x-text="translation ? 'Hide translation' : 'Show translation'"></button>
+
+                            <p class="hw-label" x-text="opened.word.length > 1 ? 'Characters' : 'Words with ' + opened.word"></p>
+                            <template x-for="(c, i) in details.characters" :key="i">
+                                <div :class="opened.word.length > 1 ? 'hw-char' : ''">
+                                    <span lang="zh-Hans" x-show="opened.word.length > 1" x-text="c.character"></span>
+                                    <div>
+                                        <p x-show="c.meaning" x-text="c.pinyin + ' · ' + c.meaning"></p>
+                                        <div class="hw-chips" x-data="{ all: false }">
+                                            <template x-for="w in related(c.character).slice(0, all ? undefined : 12)" :key="w.word">
+                                                <button type="button" class="hw-chip" :class="'hw-' + w.status" lang="zh-Hans" @click="follow(w)">
+                                                    <span x-text="w.word"></span><span class="hw-sr" lang="en" x-text="w.status"></span>
+                                                </button>
+                                            </template>
+                                            <button type="button" class="hw-link" style="margin: 0" x-show="! all && related(c.character).length > 12" @click="all = true"
+                                                    x-text="'+' + (related(c.character).length - 12) + ' more'"></button>
+                                        </div>
+                                        <p class="hw-soft" x-show="! related(c.character).length">No other HSK 1–4 words use it.</p>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                    </template>
+                </div>
+            </template>
+        </dialog>
+
+        <p class="hw-credit">
+            HSK 3.0 word data: hsk3-vocabulary by Yujay
+            (<a href="https://hanzidrill.com/open-data" target="_blank" rel="noopener">hanzidrill.com/open-data</a>),
+            <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, adapted.
+        </p>
+    </div>
+
+    <script>
+        document.addEventListener('alpine:init', () => {
+            const NEXT = { unknown: 'learning', learning: 'known', known: 'unknown' };
+
+            // Show / hide choices, kept in this browser. Storage can be
+            // blocked (private windows), so the page never depends on it.
+            const remembered = (key, fallback) => {
+                try {
+                    const value = localStorage.getItem('hsk-words.' + key);
+                    return value === null ? fallback : value === '1';
+                } catch { return fallback; }
+            };
+
+            Alpine.data('hskWords', ({ levels }) => {
+
+            // Where each word is, and which words use each character, as
+            // [level index, word index]. Built once.
+            const place = {}, using = {};
+            levels.forEach((l, i) => l.words.forEach((w, j) => {
+                place[w.word] = [i, j];
+                new Set(w.word).forEach(c => (using[c] ??= []).push([i, j]));
+            }));
+
+            const loaded = {};   // word => details, so a word loads once
+            let root;            // the page's element, set in init()
+
+            return {
+                levels,
+                level: levels[0].level,
+                english: remembered('english', true),
+                pinyin: remembered('pinyin', false),
+                undo: null,   // the level's statuses before "Mark all"
+
+                opened: null,        // the word in the popup
+                details: null,       // its examples and characters, once loaded
+                failed: false,
+                trail: [],           // words to go back to
+                translation: remembered('translation', true),
+
+                init() {
+                    root = this.$root;
+                },
+
+                // What a click on a tile and on its corner icon does.
+                tileClick(word)   { this.next(word); },
+                cornerClick(word) { this.trail = []; this.open(word); },
+
+                get words() {
+                    return this.levels.find(l => l.level === this.level).words;
+                },
+
+                count(status) {
+                    return this.words.filter(w => w.status === status).length;
+                },
+
+                show(level) {
+                    this.level = level;
+                    this.undo = null;
+                },
+
+                toggle(key) {
+                    this[key] = ! this[key];
+                    try { localStorage.setItem('hsk-words.' + key, this[key] ? '1' : '0'); } catch {}
+                },
+
+                next(word) {
+                    this.setStatus(word, NEXT[word.status]);
+                },
+
+                setStatus(word, status) {
+                    this.undo = null;
+                    word.status = status;
+                },
+
+                // ── The word popup ─────────────────────────────────
+
+                open(word) {
+                    const popup = root.querySelector('.hw-popup');
+                    this.opened = word;
+                    this.load(word);
+                    this.$nextTick(() => {
+                        if (! popup.open) { popup.showModal(); popup.focus({ preventScroll: true }); }
+                        popup.scrollTop = 0;
+                        // The button that was pressed may be gone.
+                        if (! popup.contains(document.activeElement)) popup.focus({ preventScroll: true });
+                        this.tile(word)?.scrollIntoView({ block: 'nearest' });
+                    });
+                },
+
+                close() {
+                    root.querySelector('.hw-popup').close();
+                },
+
+                // Runs however the popup was closed, Esc included.
+                closed() {
+                    const tile = this.tile(this.opened);
+                    this.opened = null;
+                    this.trail = [];
+                    tile?.querySelector('.hw-corner').focus({ preventScroll: true });
+                },
+
+                follow(word) {
+                    this.trail.push(this.opened);
+                    this.open(word);
+                },
+
+                back() {
+                    this.open(this.trail.pop());
+                },
+
+                async load(word) {
+                    this.failed = false;
+                    this.details = loaded[word.word] ?? null;
+                    if (this.details) return;
+                    try {
+                        const res = await fetch('/hsk-words/' + encodeURIComponent(word.word), { headers: { Accept: 'application/json' } });
+                        if (! res.ok) throw new Error();
+                        loaded[word.word] = await res.json();
+                        if (this.opened?.word === word.word) this.details = loaded[word.word];
+                    } catch {
+                        if (this.opened?.word === word.word) this.failed = true;
+                    }
+                },
+
+                tile(word) {
+                    return root.querySelector('[data-word="' + word.word + '"]');
+                },
+
+                levelOf(word) {
+                    return this.levels[place[word.word][0]].level;
+                },
+
+                // Other words with this character, lowest level first.
+                related(character) {
+                    return (using[character] ?? [])
+                        .map(([i, j]) => this.levels[i].words[j])
+                        .filter(w => w.word !== this.opened?.word);
+                },
+
+                // Odd parts are the word itself.
+                split(sentence, word) {
+                    return sentence.split(word).flatMap((part, i) => i ? [word, part] : [part]);
+                },
+
+                toggleAll() {
+                    if (this.undo) {
+                        this.words.forEach((w, i) => w.status = this.undo[i]);
+                        this.undo = null;
+                        return;
+                    }
+                    this.undo = this.words.map(w => w.status);
+                    this.words.forEach(w => w.status = 'known');
+                },
+            };
+            });
+        });
+    </script>
+</x-app-layout>

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\HskWordsController;
 use App\Http\Controllers\MailTestController;
 use App\Http\Controllers\NewspaperArticleController;
 use App\Http\Controllers\ProfileController;
@@ -246,6 +247,10 @@ Route::post('/saved-words/{savedWord}/promote', [SavedWordController::class, 'pr
 Route::delete('/saved-words/{savedWord}', [SavedWordController::class, 'destroy']);
 
 Route::get('/saved-words', [SavedWordController::class, 'index'])->name('saved-words');
+
+// The user's HSK words, by level. Not linked in the menu until clicks are saved.
+Route::get('/hsk-words', [HskWordsController::class, 'index'])->name('hsk-words');
+Route::get('/hsk-words/{word}', [HskWordsController::class, 'show'])->name('hsk-words.show');   // JSON, for the word popup
 
 /*
 |--------------------------------------------------------------------------
