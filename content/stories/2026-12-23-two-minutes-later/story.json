@@ -1,0 +1,939 @@
+{
+  "hsk_level": 4,
+  "english_title": "Two Minutes Later",
+  "title": [
+    {
+      "kind": "word",
+      "text": "晚",
+      "py": [
+        "wǎn"
+      ],
+      "gloss": "late"
+    },
+    {
+      "kind": "word",
+      "text": "两",
+      "py": [
+        "liǎng"
+      ],
+      "gloss": "two"
+    },
+    {
+      "kind": "word",
+      "text": "分钟",
+      "py": [
+        "fēn",
+        "zhōng"
+      ],
+      "gloss": "minute"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "A passenger’s small request changes the morning commute.",
+  "chapters": [
+    {
+      "english_title": "Two Minutes Later",
+      "title": [
+        {
+          "kind": "word",
+          "text": "晚",
+          "py": [
+            "wǎn"
+          ],
+          "gloss": "late"
+        },
+        {
+          "kind": "word",
+          "text": "两",
+          "py": [
+            "liǎng"
+          ],
+          "gloss": "two"
+        },
+        {
+          "kind": "word",
+          "text": "分钟",
+          "py": [
+            "fēn",
+            "zhōng"
+          ],
+          "gloss": "minute"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "早上",
+            "py": [
+              "zǎo",
+              "shang"
+            ],
+            "gloss": "morning"
+          },
+          {
+            "kind": "word",
+            "text": "六",
+            "py": [
+              "liù"
+            ],
+            "gloss": "six"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "开车",
+            "py": [
+              "kāi",
+              "chē"
+            ],
+            "gloss": "drive a car"
+          },
+          {
+            "kind": "word",
+            "text": "经过",
+            "py": [
+              "jīng",
+              "guò"
+            ],
+            "gloss": "to pass by"
+          },
+          {
+            "kind": "word",
+            "text": "医院",
+            "py": [
+              "yī",
+              "yuàn"
+            ],
+            "gloss": "hospital"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "站台",
+            "py": [
+              "zhàn",
+              "tái"
+            ],
+            "gloss": "platform at a bus stop or station"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "总",
+            "py": [
+              "zǒng"
+            ],
+            "gloss": "always"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "measure word for people (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "老人",
+            "py": [
+              "lǎo",
+              "rén"
+            ],
+            "gloss": "old person"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "晚",
+            "py": [
+              "wǎn"
+            ],
+            "gloss": "late"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "分钟",
+            "py": [
+              "fēn",
+              "zhōng"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "夜班",
+            "py": [
+              "yè",
+              "bān"
+            ],
+            "gloss": "night shift"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "常常",
+            "py": [
+              "cháng",
+              "cháng"
+            ],
+            "gloss": "often"
+          },
+          {
+            "kind": "word",
+            "text": "赶",
+            "py": [
+              "gǎn"
+            ],
+            "gloss": "hurry to catch"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "趟",
+            "py": [
+              "tàng"
+            ],
+            "gloss": "measure word for trips"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "改",
+            "py": [
+              "gǎi"
+            ],
+            "gloss": "change, correct"
+          },
+          {
+            "kind": "word",
+            "text": "时间",
+            "py": [
+              "shí",
+              "jiān"
+            ],
+            "gloss": "time"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "情况",
+            "py": [
+              "qíng",
+              "kuàng"
+            ],
+            "gloss": "situation"
+          },
+          {
+            "kind": "word",
+            "text": "告诉",
+            "py": [
+              "gào",
+              "su"
+            ],
+            "gloss": "tell"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company, office"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "next"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "月",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "month"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "医院",
+            "py": [
+              "yī",
+              "yuàn"
+            ],
+            "gloss": "hospital"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway, entrance"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, more"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "趟",
+            "py": [
+              "tàng"
+            ],
+            "gloss": "measure word for trips"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "六",
+            "py": [
+              "liù"
+            ],
+            "gloss": "six"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "分",
+            "py": [
+              "fēn"
+            ],
+            "gloss": "minute"
+          },
+          {
+            "kind": "word",
+            "text": "出发",
+            "py": [
+              "chū",
+              "fā"
+            ],
+            "gloss": "to set out"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one (in an ordinal)"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "drive"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "趟",
+            "py": [
+              "tàng"
+            ],
+            "gloss": "measure word for trips"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, moment"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "父女",
+            "py": [
+              "fù",
+              "nǚ"
+            ],
+            "gloss": "father and daughter"
+          },
+          {
+            "kind": "word",
+            "text": "俩",
+            "py": [
+              "liǎ"
+            ],
+            "gloss": "the two (of us)"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one (in an ordinal)"
+          },
+          {
+            "kind": "word",
+            "text": "排",
+            "py": [
+              "pái"
+            ],
+            "gloss": "line up"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "Every morning at six I drove past the hospital. An older man was always at the bus stop.\nHe asked if I could come two minutes later. His daughter worked nights and often missed my bus.\nI couldn’t change the schedule, so I told the company about it.\nThe following month there was an extra bus outside the hospital at 6:10. On my first run, father and daughter sat in the front row.",
+      "focus": [
+        {
+          "term": "站台",
+          "pinyin": [
+            "zhàn",
+            "tái"
+          ],
+          "meaning": "platform at a bus stop or station",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, in"
+            },
+            {
+              "kind": "word",
+              "text": "站台",
+              "py": [
+                "zhàn",
+                "tái"
+              ],
+              "gloss": "platform at a bus stop or station"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on, up"
+            },
+            {
+              "kind": "word",
+              "text": "等",
+              "py": [
+                "děng"
+              ],
+              "gloss": "wait"
+            },
+            {
+              "kind": "word",
+              "text": "车",
+              "py": [
+                "chē"
+              ],
+              "gloss": "car, vehicle"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "夜班",
+          "pinyin": [
+            "yè",
+            "bān"
+          ],
+          "meaning": "night shift",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on, up"
+            },
+            {
+              "kind": "word",
+              "text": "夜班",
+              "py": [
+                "yè",
+                "bān"
+              ],
+              "gloss": "night shift"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
