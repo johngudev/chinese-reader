@@ -12,12 +12,19 @@
     },
     {
       "kind": "word",
-      "text": "三十",
+      "text": "三",
       "py": [
-        "sān",
+        "sān"
+      ],
+      "gloss": "three"
+    },
+    {
+      "kind": "word",
+      "text": "十",
+      "py": [
         "shí"
       ],
-      "gloss": "thirty"
+      "gloss": "ten"
     },
     {
       "kind": "word",
@@ -46,27 +53,42 @@
   ],
   "hsk_level": 4,
   "date": "2026-11-16",
-  "teaser": "A mail carrier finds an old letter behind a desk and decides to deliver it.",
+  "teaser": "A mail carrier finds a letter that should have reached its destination thirty years ago.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "桌子",
+          "text": "迟到",
           "py": [
-            "zhuō",
-            "zi"
+            "chí",
+            "dào"
           ],
-          "gloss": "table, desk"
+          "gloss": "be late"
         },
         {
           "kind": "word",
-          "text": "后面",
+          "text": "三",
           "py": [
-            "hòu",
-            "miàn"
+            "sān"
           ],
-          "gloss": "behind, at the back"
+          "gloss": "three"
+        },
+        {
+          "kind": "word",
+          "text": "十",
+          "py": [
+            "shí"
+          ],
+          "gloss": "ten"
+        },
+        {
+          "kind": "word",
+          "text": "年",
+          "py": [
+            "nián"
+          ],
+          "gloss": "year"
         },
         {
           "kind": "word",
@@ -85,7 +107,7 @@
           "gloss": "letter"
         }
       ],
-      "english_title": "Behind the Desk",
+      "english_title": "Thirty Years Late",
       "image": "01.webp",
       "lines": [
         [
@@ -99,23 +121,6 @@
           },
           {
             "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "工作",
-            "py": [
-              "gōng",
-              "zuò"
-            ],
-            "gloss": "work, job"
-          },
-          {
-            "kind": "word",
             "text": "是",
             "py": [
               "shì"
@@ -124,66 +129,19 @@
           },
           {
             "kind": "word",
-            "text": "送",
+            "text": "邮递员",
             "py": [
-              "sòng"
+              "yóu",
+              "dì",
+              "yuán"
             ],
-            "gloss": "deliver"
-          },
-          {
-            "kind": "word",
-            "text": "信",
-            "py": [
-              "xìn"
-            ],
-            "gloss": "letter"
+            "gloss": "mail carrier"
           },
           {
             "kind": "punct",
             "text": "。",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "上",
-            "py": [
-              "shàng"
-            ],
-            "gloss": "last, previous"
-          },
-          {
-            "kind": "word",
-            "text": "个",
-            "py": [
-              "ge"
-            ],
-            "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
-            "text": "月",
-            "py": [
-              "yuè"
-            ],
-            "gloss": "month"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我们",
-            "py": [
-              "wǒ",
-              "men"
-            ],
-            "gloss": "we, us"
           },
           {
             "kind": "word",
@@ -205,29 +163,18 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "时",
             "py": [
-              "de"
+              "shí"
             ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "时候",
-            "py": [
-              "shí",
-              "hou"
-            ],
-            "gloss": "time, moment"
+            "gloss": "time"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "我",
@@ -259,7 +206,7 @@
               "zhuō",
               "zi"
             ],
-            "gloss": "table, desk"
+            "gloss": "table"
           },
           {
             "kind": "word",
@@ -281,19 +228,11 @@
           },
           {
             "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
             "text": "一",
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -329,54 +268,27 @@
           },
           {
             "kind": "word",
-            "text": "封",
+            "text": "是",
             "py": [
-              "fēng"
+              "shì"
             ],
-            "gloss": "measure word for letters"
+            "gloss": "be"
           },
           {
             "kind": "word",
-            "text": "信",
+            "text": "三",
             "py": [
-              "xìn"
+              "sān"
             ],
-            "gloss": "letter"
+            "gloss": "three"
           },
           {
             "kind": "word",
-            "text": "已经",
+            "text": "十",
             "py": [
-              "yǐ",
-              "jīng"
-            ],
-            "gloss": "already"
-          },
-          {
-            "kind": "word",
-            "text": "迟到",
-            "py": [
-              "chí",
-              "dào"
-            ],
-            "gloss": "be late"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "三十",
-            "py": [
-              "sān",
               "shí"
             ],
-            "gloss": "thirty"
+            "gloss": "ten"
           },
           {
             "kind": "word",
@@ -387,8 +299,32 @@
             "gloss": "year"
           },
           {
+            "kind": "word",
+            "text": "前",
+            "py": [
+              "qián"
+            ],
+            "gloss": "front, ahead"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "信",
+            "py": [
+              "xìn"
+            ],
+            "gloss": "letter"
+          },
+          {
             "kind": "punct",
-            "text": "！",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -404,77 +340,53 @@
           },
           {
             "kind": "word",
-            "text": "考虑",
+            "text": "按",
             "py": [
-              "kǎo",
-              "lǜ"
+              "àn"
             ],
-            "gloss": "think over, consider"
+            "gloss": "according to"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "信封",
             "py": [
-              "le"
+              "xìn",
+              "fēng"
             ],
-            "gloss": "marks a completed action or a change"
+            "gloss": "envelope"
           },
           {
             "kind": "word",
-            "text": "一下",
+            "text": "上",
             "py": [
-              "yí",
-              "xià"
+              "shàng"
             ],
-            "gloss": "briefly (softens a request)"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "gloss": "on, above"
           },
           {
             "kind": "word",
-            "text": "还是",
+            "text": "的",
             "py": [
-              "hái",
-              "shi"
+              "de"
             ],
-            "gloss": "still"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "word",
-            "text": "决定",
+            "text": "地址",
             "py": [
-              "jué",
-              "dìng"
+              "dì",
+              "zhǐ"
             ],
-            "gloss": "decide"
+            "gloss": "address"
           },
           {
             "kind": "word",
-            "text": "把",
+            "text": "找",
             "py": [
-              "bǎ"
+              "zhǎo"
             ],
-            "gloss": "shows what the action is done to"
-          },
-          {
-            "kind": "word",
-            "text": "它",
-            "py": [
-              "tā"
-            ],
-            "gloss": "it"
-          },
-          {
-            "kind": "word",
-            "text": "送",
-            "py": [
-              "sòng"
-            ],
-            "gloss": "deliver"
+            "gloss": "look for"
           },
           {
             "kind": "word",
@@ -482,7 +394,32 @@
             "py": [
               "dào"
             ],
-            "gloss": "shows an action succeeded"
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "measure word for people (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
           },
           {
             "kind": "punct",
@@ -494,255 +431,11 @@
         [
           {
             "kind": "word",
-            "text": "没",
+            "text": "她",
             "py": [
-              "méi"
+              "tā"
             ],
-            "gloss": "did not, have not"
-          },
-          {
-            "kind": "word",
-            "text": "想到",
-            "py": [
-              "xiǎng",
-              "dào"
-            ],
-            "gloss": "expect, think of"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "收",
-            "py": [
-              "shōu"
-            ],
-            "gloss": "receive, collect"
-          },
-          {
-            "kind": "word",
-            "text": "信",
-            "py": [
-              "xìn"
-            ],
-            "gloss": "letter"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "turns a description into a noun"
-          },
-          {
-            "kind": "word",
-            "text": "奶奶",
-            "py": [
-              "nǎi",
-              "nai"
-            ],
-            "gloss": "grandma; a polite name for an old woman"
-          },
-          {
-            "kind": "word",
-            "text": "还",
-            "py": [
-              "hái"
-            ],
-            "gloss": "still, also"
-          },
-          {
-            "kind": "word",
-            "text": "住",
-            "py": [
-              "zhù"
-            ],
-            "gloss": "live"
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "be at, be in"
-          },
-          {
-            "kind": "word",
-            "text": "那里",
-            "py": [
-              "nà",
-              "lǐ"
-            ],
-            "gloss": "there"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "My job is to deliver mail.\nLast month, when we were moving to a new office,\nI found a letter behind an old desk.\nIt was already thirty years late!\nI thought about it for a moment and decided to deliver it all the same.\nTo my surprise, the old lady it was addressed to still lived there.",
-      "focus": [
-        {
-          "term": "考虑",
-          "pinyin": [
-            "kǎo",
-            "lǜ"
-          ],
-          "meaning": "think over, consider",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "要",
-              "py": [
-                "yào"
-              ],
-              "gloss": "need to, have to"
-            },
-            {
-              "kind": "word",
-              "text": "考虑",
-              "py": [
-                "kǎo",
-                "lǜ"
-              ],
-              "gloss": "think over, consider"
-            },
-            {
-              "kind": "word",
-              "text": "一下",
-              "py": [
-                "yí",
-                "xià"
-              ],
-              "gloss": "briefly (softens a request)"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "决定",
-          "pinyin": [
-            "jué",
-            "dìng"
-          ],
-          "meaning": "decide",
-          "example": [
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "word",
-              "text": "决定",
-              "py": [
-                "jué",
-                "dìng"
-              ],
-              "gloss": "decide"
-            },
-            {
-              "kind": "word",
-              "text": "学",
-              "py": [
-                "xué"
-              ],
-              "gloss": "learn, study"
-            },
-            {
-              "kind": "word",
-              "text": "汉语",
-              "py": [
-                "hàn",
-                "yǔ"
-              ],
-              "gloss": "Chinese language"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "星期六",
-          "py": [
-            "xīng",
-            "qī",
-            "liù"
-          ],
-          "gloss": "Saturday"
-        },
-        {
-          "kind": "word",
-          "text": "下午",
-          "py": [
-            "xià",
-            "wǔ"
-          ],
-          "gloss": "afternoon"
-        },
-        {
-          "kind": "word",
-          "text": "三",
-          "py": [
-            "sān"
-          ],
-          "gloss": "three"
-        },
-        {
-          "kind": "word",
-          "text": "点",
-          "py": [
-            "diǎn"
-          ],
-          "gloss": "o’clock"
-        }
-      ],
-      "english_title": "Saturday at Three",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "奶奶",
-            "py": [
-              "nǎi",
-              "nai"
-            ],
-            "gloss": "grandma; a polite name for an old woman"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -775,13 +468,20 @@
           },
           {
             "kind": "word",
-            "text": "星期六",
+            "text": "星期",
             "py": [
               "xīng",
-              "qī",
+              "qī"
+            ],
+            "gloss": "week"
+          },
+          {
+            "kind": "word",
+            "text": "六",
+            "py": [
               "liù"
             ],
-            "gloss": "Saturday"
+            "gloss": "six"
           },
           {
             "kind": "word",
@@ -813,9 +513,7 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "我",
@@ -862,7 +560,9 @@
             "text": "。",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "你",
@@ -923,7 +623,7 @@
             "py": [
               "zǒu"
             ],
-            "gloss": "leave"
+            "gloss": "walk, go"
           },
           {
             "kind": "punct",
@@ -949,20 +649,27 @@
           },
           {
             "kind": "word",
-            "text": "马上",
+            "text": "把",
             "py": [
-              "mǎ",
-              "shàng"
+              "bǎ"
             ],
-            "gloss": "right away"
+            "gloss": "marks an affected object"
           },
           {
             "kind": "word",
-            "text": "叫",
+            "text": "信",
             "py": [
-              "jiào"
+              "xìn"
             ],
-            "gloss": "tell, ask (someone to do something)"
+            "gloss": "letter"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
           },
           {
             "kind": "word",
@@ -972,15 +679,6 @@
               "fu"
             ],
             "gloss": "husband"
-          },
-          {
-            "kind": "word",
-            "text": "过来",
-            "py": [
-              "guò",
-              "lái"
-            ],
-            "gloss": "come over"
           },
           {
             "kind": "word",
@@ -995,9 +693,7 @@
             "text": "。",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "丈夫",
@@ -1006,23 +702,6 @@
               "fu"
             ],
             "gloss": "husband"
-          },
-          {
-            "kind": "word",
-            "text": "激动",
-            "py": [
-              "jī",
-              "dòng"
-            ],
-            "gloss": "excited, moved"
-          },
-          {
-            "kind": "word",
-            "text": "地",
-            "py": [
-              "de"
-            ],
-            "gloss": "makes a word describe an action"
           },
           {
             "kind": "word",
@@ -1054,21 +733,11 @@
           },
           {
             "kind": "word",
-            "text": "早就",
+            "text": "说",
             "py": [
-              "zǎo",
-              "jiù"
+              "shuō"
             ],
-            "gloss": "long ago, long since"
-          },
-          {
-            "kind": "word",
-            "text": "告诉",
-            "py": [
-              "gào",
-              "su"
-            ],
-            "gloss": "tell"
+            "gloss": "say, speak"
           },
           {
             "kind": "word",
@@ -1078,22 +747,6 @@
             ],
             "gloss": "marks a past experience"
           },
-          {
-            "kind": "word",
-            "text": "你",
-            "py": [
-              "nǐ"
-            ],
-            "gloss": "you"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
           {
             "kind": "word",
             "text": "我",
@@ -1125,6 +778,14 @@
               "xìn"
             ],
             "gloss": "letter"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
           },
           {
             "kind": "punct",
@@ -1159,19 +820,11 @@
           },
           {
             "kind": "word",
-            "text": "着",
+            "text": "了",
             "py": [
-              "zhe"
+              "le"
             ],
-            "gloss": "marks an ongoing state or action"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
+            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "punct",
@@ -1211,19 +864,12 @@
           },
           {
             "kind": "word",
-            "text": "晚",
+            "text": "迟到",
             "py": [
-              "wǎn"
-            ],
-            "gloss": "late"
-          },
-          {
-            "kind": "word",
-            "text": "到",
-            "py": [
+              "chí",
               "dào"
             ],
-            "gloss": "arrive, reach"
+            "gloss": "be late"
           },
           {
             "kind": "word",
@@ -1235,12 +881,19 @@
           },
           {
             "kind": "word",
-            "text": "三十",
+            "text": "三",
             "py": [
-              "sān",
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
               "shí"
             ],
-            "gloss": "thirty"
+            "gloss": "ten"
           },
           {
             "kind": "word",
@@ -1264,48 +917,50 @@
           }
         ]
       ],
-      "translation": "The old lady opened the letter. “On Saturday at three,\nI’ll wait for you in the park. I won’t leave until you come.”\nShe called her husband at once to come and look.\n“I told you long ago,” he said excitedly,\n“that I wrote you a letter!”\n“I’m sorry,” she said with a smile. “I’m thirty years late.”",
+      "translation": "I deliver the mail. When we moved offices, I found a letter behind an old desk.\nIt was thirty years old.\nI went to the address on the envelope and found an elderly woman.\nShe opened the letter. “I’ll wait for you in the park at three on Saturday afternoon.\nI won’t leave until you come.”\nShe showed her husband. “I told you I wrote!” he said.\nShe smiled. “I’m sorry I’m thirty years late.”",
       "focus": [
         {
-          "term": "激动",
+          "term": "邮递员",
           "pinyin": [
-            "jī",
-            "dòng"
+            "yóu",
+            "dì",
+            "yuán"
           ],
-          "meaning": "excited, moved",
+          "meaning": "mail carrier",
           "example": [
             {
               "kind": "word",
-              "text": "她",
+              "text": "邮递员",
               "py": [
-                "tā"
+                "yóu",
+                "dì",
+                "yuán"
               ],
-              "gloss": "she, her"
+              "gloss": "mail carrier"
             },
             {
               "kind": "word",
-              "text": "激动",
+              "text": "来",
               "py": [
-                "jī",
-                "dòng"
+                "lái"
               ],
-              "gloss": "excited, moved"
+              "gloss": "come"
             },
             {
               "kind": "word",
-              "text": "得",
+              "text": "送",
               "py": [
-                "de"
+                "sòng"
               ],
-              "gloss": "links a verb to how it is done"
+              "gloss": "deliver"
             },
             {
               "kind": "word",
-              "text": "哭",
+              "text": "信",
               "py": [
-                "kū"
+                "xìn"
               ],
-              "gloss": "cry"
+              "gloss": "letter"
             },
             {
               "kind": "word",
@@ -1324,46 +979,70 @@
           ]
         },
         {
-          "term": "早就",
+          "term": "信封",
           "pinyin": [
-            "zǎo",
-            "jiù"
+            "xìn",
+            "fēng"
           ],
-          "meaning": "long ago, long since",
+          "meaning": "envelope",
           "example": [
             {
               "kind": "word",
-              "text": "我",
+              "text": "信封",
               "py": [
-                "wǒ"
+                "xìn",
+                "fēng"
               ],
-              "gloss": "I, me"
+              "gloss": "envelope"
             },
             {
               "kind": "word",
-              "text": "早就",
+              "text": "上",
               "py": [
-                "zǎo",
-                "jiù"
+                "shàng"
               ],
-              "gloss": "long ago, long since"
+              "gloss": "on, above"
             },
             {
               "kind": "word",
-              "text": "知道",
+              "text": "写",
               "py": [
-                "zhī",
-                "dào"
+                "xiě"
               ],
-              "gloss": "know"
+              "gloss": "write"
             },
             {
               "kind": "word",
-              "text": "了",
+              "text": "着",
               "py": [
-                "le"
+                "zhe"
               ],
-              "gloss": "marks a completed action or a change"
+              "gloss": "marks an ongoing state or action"
+            },
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "名字",
+              "py": [
+                "míng",
+                "zi"
+              ],
+              "gloss": "name"
             },
             {
               "kind": "punct",
