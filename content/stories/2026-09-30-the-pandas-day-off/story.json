@@ -18,7 +18,7 @@
         "qǐng",
         "jià"
       ],
-      "gloss": "ask for time off"
+      "gloss": "take leave"
     },
     {
       "kind": "word",
@@ -31,34 +31,10 @@
   ],
   "hsk_level": 3,
   "date": "2026-09-30",
-  "teaser": "The zoo is full of visitors, and the panda is sick.",
+  "teaser": "The zoo needs someone to fill in for the panda. One visitor is watching very closely.",
   "chapters": [
     {
       "title": [
-        {
-          "kind": "word",
-          "text": "新",
-          "py": [
-            "xīn"
-          ],
-          "gloss": "new"
-        },
-        {
-          "kind": "word",
-          "text": "来",
-          "py": [
-            "lái"
-          ],
-          "gloss": "come"
-        },
-        {
-          "kind": "word",
-          "text": "的",
-          "py": [
-            "de"
-          ],
-          "gloss": "turns a description into a noun"
-        },
         {
           "kind": "word",
           "text": "大熊猫",
@@ -68,9 +44,26 @@
             "māo"
           ],
           "gloss": "giant panda"
+        },
+        {
+          "kind": "word",
+          "text": "请假",
+          "py": [
+            "qǐng",
+            "jià"
+          ],
+          "gloss": "take leave"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or a change"
         }
       ],
-      "english_title": "The New Panda",
+      "english_title": "The Panda’s Day Off",
       "image": "01.webp",
       "lines": [
         [
@@ -90,7 +83,7 @@
             "py": [
               "bìng"
             ],
-            "gloss": "be sick; illness"
+            "gloss": "be sick"
           },
           {
             "kind": "word",
@@ -117,15 +110,6 @@
           },
           {
             "kind": "word",
-            "text": "今天",
-            "py": [
-              "jīn",
-              "tiān"
-            ],
-            "gloss": "today"
-          },
-          {
-            "kind": "word",
             "text": "动物园",
             "py": [
               "dòng",
@@ -144,28 +128,44 @@
           },
           {
             "kind": "word",
-            "text": "有",
+            "text": "来",
             "py": [
-              "yǒu"
+              "lái"
             ],
-            "gloss": "have, there is"
+            "gloss": "come"
           },
           {
             "kind": "word",
-            "text": "很多",
+            "text": "了",
             "py": [
-              "hěn",
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
               "duō"
             ],
-            "gloss": "many, a lot of"
+            "gloss": "many, much"
           },
           {
             "kind": "word",
-            "text": "人",
+            "text": "游客",
             "py": [
-              "rén"
+              "yóu",
+              "kè"
             ],
-            "gloss": "person, people"
+            "gloss": "visitor"
           },
           {
             "kind": "punct",
@@ -186,14 +186,6 @@
           },
           {
             "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
             "text": "着急",
             "py": [
               "zháo",
@@ -202,10 +194,12 @@
             "gloss": "worried, anxious"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
           },
           {
             "kind": "word",
@@ -213,7 +207,7 @@
             "py": [
               "duì"
             ],
-            "gloss": "to, toward"
+            "gloss": "to"
           },
           {
             "kind": "word",
@@ -236,14 +230,21 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
           },
           {
             "kind": "word",
@@ -259,7 +260,7 @@
             "py": [
               "lái"
             ],
-            "gloss": "(let me) do, take a turn"
+            "gloss": "come"
           },
           {
             "kind": "word",
@@ -267,7 +268,7 @@
             "py": [
               "dāng"
             ],
-            "gloss": "be, work as"
+            "gloss": "act as, play the part of"
           },
           {
             "kind": "word",
@@ -321,9 +322,9 @@
             "kind": "word",
             "text": "上",
             "py": [
-              "shàng"
+              "shang"
             ],
-            "gloss": "shows an action reaches its goal"
+            "gloss": "on, after put"
           },
           {
             "kind": "word",
@@ -357,7 +358,9 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "坐",
@@ -387,9 +390,9 @@
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
+            "gloss": "on, above"
           },
           {
             "kind": "word",
@@ -431,39 +434,15 @@
             "py": [
               "dōu"
             ],
-            "gloss": "all"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
-            "text": "很",
+            "text": "在",
             "py": [
-              "hěn"
+              "zài"
             ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "开心",
-            "py": [
-              "kāi",
-              "xīn"
-            ],
-            "gloss": "happy"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "一直",
-            "py": [
-              "yì",
-              "zhí"
-            ],
-            "gloss": "all the time, continuously"
+            "gloss": "marks an action in progress"
           },
           {
             "kind": "word",
@@ -496,132 +475,7 @@
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "The panda was sick, but there were lots of people at the zoo today.\nThe manager was worried. He said to me,\n“You be the panda!”\nI put on a panda suit, sat on the grass and ate apples.\nEveryone was delighted and kept taking photos of me.",
-      "focus": [
-        {
-          "term": "当",
-          "pinyin": [
-            "dāng"
-          ],
-          "meaning": "be, work as",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "想",
-              "py": [
-                "xiǎng"
-              ],
-              "gloss": "want to"
-            },
-            {
-              "kind": "word",
-              "text": "当",
-              "py": [
-                "dāng"
-              ],
-              "gloss": "be, work as"
-            },
-            {
-              "kind": "word",
-              "text": "医生",
-              "py": [
-                "yī",
-                "shēng"
-              ],
-              "gloss": "doctor"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "拍照",
-          "pinyin": [
-            "pāi",
-            "zhào"
-          ],
-          "meaning": "take a photo",
-          "example": [
-            {
-              "kind": "word",
-              "text": "请",
-              "py": [
-                "qǐng"
-              ],
-              "gloss": "please; invite"
-            },
-            {
-              "kind": "word",
-              "text": "帮",
-              "py": [
-                "bāng"
-              ],
-              "gloss": "help"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "拍照",
-              "py": [
-                "pāi",
-                "zhào"
-              ],
-              "gloss": "take a photo"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "下班",
-          "py": [
-            "xià",
-            "bān"
-          ],
-          "gloss": "finish work"
-        },
-        {
-          "kind": "word",
-          "text": "了",
-          "py": [
-            "le"
-          ],
-          "gloss": "marks a completed action or a change"
-        }
-      ],
-      "english_title": "Going Home",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
@@ -641,63 +495,36 @@
           },
           {
             "kind": "word",
-            "text": "小女孩儿",
+            "text": "小",
             "py": [
-              "xiǎo",
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "女孩儿",
+            "py": [
               "nǚ",
               "hái",
               "r"
             ],
-            "gloss": "little girl"
+            "gloss": "girl"
           },
           {
             "kind": "word",
-            "text": "看",
+            "text": "问",
             "py": [
-              "kàn"
+              "wèn"
             ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "久",
-            "py": [
-              "jiǔ"
-            ],
-            "gloss": "long (time)"
+            "gloss": "ask"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -731,6 +558,15 @@
           },
           {
             "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "how, how come"
+          },
+          {
+            "kind": "word",
             "text": "有",
             "py": [
               "yǒu"
@@ -745,75 +581,6 @@
               "biǎo"
             ],
             "gloss": "wristwatch"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "妈妈",
-            "py": [
-              "mā",
-              "ma"
-            ],
-            "gloss": "mom"
-          },
-          {
-            "kind": "word",
-            "text": "笑",
-            "py": [
-              "xiào"
-            ],
-            "gloss": "laugh, smile"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "怎么",
-            "py": [
-              "zěn",
-              "me"
-            ],
-            "gloss": "how"
-          },
-          {
-            "kind": "word",
-            "text": "可能",
-            "py": [
-              "kě",
-              "néng"
-            ],
-            "gloss": "maybe, possible"
           },
           {
             "kind": "punct",
@@ -869,58 +636,20 @@
           },
           {
             "kind": "word",
-            "text": "太",
-            "py": [
-              "tài"
-            ],
-            "gloss": "too, so"
-          },
-          {
-            "kind": "word",
-            "text": "累",
-            "py": [
-              "lèi"
-            ],
-            "gloss": "tired"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "站",
             "py": [
               "zhàn"
             ],
-            "gloss": "stand"
+            "gloss": "stop, stand"
           },
           {
             "kind": "word",
             "text": "起来",
             "py": [
               "qǐ",
-              "lái"
+              "lai"
             ],
-            "gloss": "up"
-          },
-          {
-            "kind": "word",
-            "text": "就",
-            "py": [
-              "jiù"
-            ],
-            "gloss": "then, right away"
+            "gloss": "get up, begin"
           },
           {
             "kind": "word",
@@ -956,14 +685,11 @@
         [
           {
             "kind": "word",
-            "text": "小女孩儿",
+            "text": "她",
             "py": [
-              "xiǎo",
-              "nǚ",
-              "hái",
-              "r"
+              "tā"
             ],
-            "gloss": "little girl"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -987,9 +713,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -1074,88 +798,113 @@
           }
         ]
       ],
-      "translation": "A little girl looked at me for a long time.\n“Mom, the panda has a watch!”\nHer mother laughed. “How could it?”\nAt five o’clock, I was so tired that I stood up and walked out.\nThe little girl said loudly,\n“Look, Mom! The panda has finished work!”",
+      "translation": "Our panda was sick, but the zoo was full of visitors.\nThe anxious manager said, “You’ll have to be the panda today!”\nI put on a panda suit\nand sat on the grass eating an apple.\nEveryone was taking pictures of me.\nA little girl asked, “Mom, why does the panda have a watch?”\nAt five I stood up and headed out.\n“Mom, look!” she called. “The panda’s getting off work!”",
       "focus": [
         {
-          "term": "可能",
+          "term": "当",
           "pinyin": [
-            "kě",
-            "néng"
+            "dāng"
           ],
-          "meaning": "possible",
+          "meaning": "to play the part of",
           "example": [
             {
               "kind": "word",
-              "text": "这",
+              "text": "今天",
               "py": [
-                "zhè"
+                "jīn",
+                "tiān"
               ],
-              "gloss": "this"
+              "gloss": "today"
             },
             {
               "kind": "word",
-              "text": "不",
+              "text": "我",
               "py": [
-                "bù"
+                "wǒ"
               ],
-              "gloss": "not"
+              "gloss": "I, me"
             },
             {
               "kind": "word",
-              "text": "可能",
+              "text": "来",
               "py": [
-                "kě",
-                "néng"
+                "lái"
               ],
-              "gloss": "maybe, possible"
+              "gloss": "come"
+            },
+            {
+              "kind": "word",
+              "text": "当",
+              "py": [
+                "dāng"
+              ],
+              "gloss": "act as, play the part of"
+            },
+            {
+              "kind": "word",
+              "text": "老师",
+              "py": [
+                "lǎo",
+                "shī"
+              ],
+              "gloss": "teacher"
             },
             {
               "kind": "punct",
-              "text": "！",
+              "text": "。",
               "py": [],
               "gloss": ""
             }
           ]
         },
         {
-          "term": "站",
+          "term": "大声",
           "pinyin": [
-            "zhàn"
+            "dà",
+            "shēng"
           ],
-          "meaning": "stand",
+          "meaning": "in a loud voice",
           "example": [
             {
               "kind": "word",
-              "text": "他",
+              "text": "请",
               "py": [
-                "tā"
+                "qǐng"
               ],
-              "gloss": "he, him"
+              "gloss": "please; invite"
             },
             {
               "kind": "word",
-              "text": "站",
+              "text": "大声",
               "py": [
-                "zhàn"
+                "dà",
+                "shēng"
               ],
-              "gloss": "stand"
+              "gloss": "loudly"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "读",
               "py": [
-                "zài"
+                "dú"
               ],
-              "gloss": "be at, be in"
+              "gloss": "read"
             },
             {
               "kind": "word",
-              "text": "门口",
+              "text": "一",
               "py": [
-                "mén",
-                "kǒu"
+                "yì"
               ],
-              "gloss": "doorway, entrance"
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "遍",
+              "py": [
+                "biàn"
+              ],
+              "gloss": "time (from beginning to end)"
             },
             {
               "kind": "punct",
