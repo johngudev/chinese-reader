@@ -1,0 +1,733 @@
+{
+  "english_title": "Our Dog",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I, me"
+    },
+    {
+      "kind": "word",
+      "text": "家",
+      "py": [
+        "jiā"
+      ],
+      "gloss": "home, family"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "狗",
+      "py": [
+        "gǒu"
+      ],
+      "gloss": "dog"
+    }
+  ],
+  "hsk_level": 1,
+  "date": "2026-12-23",
+  "teaser": "Max has a special way of welcoming Jack home.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "py": [
+            "jiā"
+          ],
+          "gloss": "home, family"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "狗",
+          "py": [
+            "gǒu"
+          ],
+          "gloss": "dog"
+        }
+      ],
+      "english_title": "Our Dog",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure word for animals"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "be called"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Max",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "今年",
+            "py": [
+              "jīn",
+              "nián"
+            ],
+            "gloss": "this year"
+          },
+          {
+            "kind": "word",
+            "text": "五",
+            "py": [
+              "wǔ"
+            ],
+            "gloss": "five"
+          },
+          {
+            "kind": "word",
+            "text": "岁",
+            "py": [
+              "suì"
+            ],
+            "gloss": "years old"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "玩",
+            "py": [
+              "wán"
+            ],
+            "gloss": "play, have fun"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "开车",
+            "py": [
+              "kāi",
+              "chē"
+            ],
+            "gloss": "drive a car"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Max",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "听见",
+            "py": [
+              "tīng",
+              "jiàn"
+            ],
+            "gloss": "hear"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "car, vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "高兴",
+            "py": [
+              "gāo",
+              "xìng"
+            ],
+            "gloss": "happy, glad"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure word for a single shoe"
+          },
+          {
+            "kind": "word",
+            "text": "鞋",
+            "py": [
+              "xié"
+            ],
+            "gloss": "shoe"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "how many"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure word for a single shoe"
+          },
+          {
+            "kind": "word",
+            "text": "鞋",
+            "py": [
+              "xié"
+            ],
+            "gloss": "shoe"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "We have a big dog.\nHis name is Max.\nHe’s five this year.\nHe loves playing with me.\nToday I drove home.\nMax heard my car.\nHe was very happy.\nHe ran over and brought me a shoe.\nI asked him, “How many shoes do I have?”\nHe ran back inside!",
+      "focus": [
+        {
+          "term": "鞋",
+          "pinyin": [
+            "xié"
+          ],
+          "meaning": "shoe",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "鞋",
+              "py": [
+                "xié"
+              ],
+              "gloss": "shoe"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "py": [
+                "nǎ",
+                "r"
+              ],
+              "gloss": "where"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "跑",
+          "pinyin": [
+            "pǎo"
+          ],
+          "meaning": "to run",
+          "example": [
+            {
+              "kind": "word",
+              "text": "狗",
+              "py": [
+                "gǒu"
+              ],
+              "gloss": "dog"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "外边",
+              "py": [
+                "wài",
+                "bian"
+              ],
+              "gloss": "outside"
+            },
+            {
+              "kind": "word",
+              "text": "跑",
+              "py": [
+                "pǎo"
+              ],
+              "gloss": "run"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
