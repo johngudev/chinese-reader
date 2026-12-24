@@ -1,0 +1,936 @@
+{
+  "english_title": "My First Passenger",
+  "title": [
+    {
+      "kind": "word",
+      "text": "第",
+      "py": [
+        "dì"
+      ],
+      "gloss": "prefix forming ordinal numbers (第一 'first')"
+    },
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yī"
+      ],
+      "gloss": "one"
+    },
+    {
+      "kind": "word",
+      "text": "位",
+      "py": [
+        "wèi"
+      ],
+      "gloss": "polite measure for people"
+    },
+    {
+      "kind": "word",
+      "text": "乘客",
+      "py": [
+        "chéng",
+        "kè"
+      ],
+      "gloss": "passenger"
+    }
+  ],
+  "date": "2026-12-24",
+  "hsk_level": 4,
+  "teaser": "A new bus driver notices how tightly her instructor is holding on.",
+  "chapters": [
+    {
+      "english_title": "My First Passenger",
+      "title": [
+        {
+          "kind": "word",
+          "text": "第",
+          "py": [
+            "dì"
+          ],
+          "gloss": "prefix forming ordinal numbers (第一 'first')"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yī"
+          ],
+          "gloss": "one"
+        },
+        {
+          "kind": "word",
+          "text": "位",
+          "py": [
+            "wèi"
+          ],
+          "gloss": "polite measure for people"
+        },
+        {
+          "kind": "word",
+          "text": "乘客",
+          "py": [
+            "chéng",
+            "kè"
+          ],
+          "gloss": "passenger"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "当",
+            "py": [
+              "dāng"
+            ],
+            "gloss": "work as"
+          },
+          {
+            "kind": "word",
+            "text": "公交车",
+            "py": [
+              "gōng",
+              "jiāo",
+              "chē"
+            ],
+            "gloss": "bus (public transit)"
+          },
+          {
+            "kind": "word",
+            "text": "司机",
+            "py": [
+              "sī",
+              "jī"
+            ],
+            "gloss": "driver"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "prefix forming ordinal numbers (第一 'first')"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "教练",
+            "py": [
+              "jiào",
+              "liàn"
+            ],
+            "gloss": "instructor"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "身边",
+            "py": [
+              "shēn",
+              "biān"
+            ],
+            "gloss": "at one's side"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure for one of a pair or an animal"
+          },
+          {
+            "kind": "word",
+            "text": "手",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "hand"
+          },
+          {
+            "kind": "word",
+            "text": "一直",
+            "py": [
+              "yì",
+              "zhí"
+            ],
+            "gloss": "continuously"
+          },
+          {
+            "kind": "word",
+            "text": "抓",
+            "py": [
+              "zhuā"
+            ],
+            "gloss": "grip"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "particle marking continuing state or manner"
+          },
+          {
+            "kind": "word",
+            "text": "扶手",
+            "py": [
+              "fú",
+              "shǒu"
+            ],
+            "gloss": "handrail"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "最后",
+            "py": [
+              "zuì",
+              "hòu"
+            ],
+            "gloss": "last"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stop"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "开车",
+            "py": [
+              "kāi",
+              "chē"
+            ],
+            "gloss": "drive"
+          },
+          {
+            "kind": "word",
+            "text": "真",
+            "py": [
+              "zhēn"
+            ],
+            "gloss": "really"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have or there is"
+          },
+          {
+            "kind": "word",
+            "text": "那么",
+            "py": [
+              "nà",
+              "me"
+            ],
+            "gloss": "so"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "担心",
+            "py": [
+              "dān",
+              "xīn"
+            ],
+            "gloss": "worry"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "particle marking continuing state or manner"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "那么",
+            "py": [
+              "nà",
+              "me"
+            ],
+            "gloss": "so"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many"
+          },
+          {
+            "kind": "word",
+            "text": "学生",
+            "py": [
+              "xué",
+              "shēng"
+            ],
+            "gloss": "student"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "prefix forming ordinal numbers (第一 'first')"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time or occasion"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself"
+          },
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "open"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "车",
+            "py": [
+              "chē"
+            ],
+            "gloss": "vehicle"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "回去",
+            "py": [
+              "huí",
+              "qù"
+            ],
+            "gloss": "go back"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "路上",
+            "py": [
+              "lù",
+              "shàng"
+            ],
+            "gloss": "on the road"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "终于",
+            "py": [
+              "zhōng",
+              "yú"
+            ],
+            "gloss": "finally"
+          },
+          {
+            "kind": "word",
+            "text": "放",
+            "py": [
+              "fàng"
+            ],
+            "gloss": "put"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "open"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "手",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "hand"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "take"
+          },
+          {
+            "kind": "word",
+            "text": "出",
+            "py": [
+              "chū"
+            ],
+            "gloss": "go out"
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "mobile phone"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "word",
+            "text": "拍",
+            "py": [
+              "pāi"
+            ],
+            "gloss": "take a photo"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "张",
+            "py": [
+              "zhāng"
+            ],
+            "gloss": "measure for flat things and mouths"
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photo"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "On my first day driving a bus, my instructor sat beside me, gripping the handrail the whole time. At the last stop I asked, “Does my driving really worry you that much?” He smiled. “I’ve taught so many students, but this is my first time riding on a bus driven by my own daughter.” On the way back he finally let go and took a photo for Mom.",
+      "focus": [
+        {
+          "term": "抓",
+          "pinyin": [
+            "zhuā"
+          ],
+          "meaning": "grip",
+          "example": [
+            {
+              "kind": "word",
+              "text": "请",
+              "py": [
+                "qǐng"
+              ],
+              "gloss": "invite"
+            },
+            {
+              "kind": "word",
+              "text": "抓",
+              "py": [
+                "zhuā"
+              ],
+              "gloss": "grip"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "py": [
+                "hǎo"
+              ],
+              "gloss": "good"
+            },
+            {
+              "kind": "word",
+              "text": "扶手",
+              "py": [
+                "fú",
+                "shǒu"
+              ],
+              "gloss": "handrail"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "扶手",
+          "pinyin": [
+            "fú",
+            "shǒu"
+          ],
+          "meaning": "handrail",
+          "example": [
+            {
+              "kind": "word",
+              "text": "车",
+              "py": [
+                "chē"
+              ],
+              "gloss": "vehicle"
+            },
+            {
+              "kind": "word",
+              "text": "门",
+              "py": [
+                "mén"
+              ],
+              "gloss": "door"
+            },
+            {
+              "kind": "word",
+              "text": "旁边",
+              "py": [
+                "páng",
+                "biān"
+              ],
+              "gloss": "beside"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have or there is"
+            },
+            {
+              "kind": "word",
+              "text": "扶手",
+              "py": [
+                "fú",
+                "shǒu"
+              ],
+              "gloss": "handrail"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
