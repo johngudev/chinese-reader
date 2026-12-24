@@ -1,0 +1,1068 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Only Song He Knew",
+  "title": [
+    {
+      "kind": "word",
+      "text": "他",
+      "py": [
+        "tā"
+      ],
+      "gloss": "he, him"
+    },
+    {
+      "kind": "word",
+      "text": "只",
+      "py": [
+        "zhǐ"
+      ],
+      "gloss": "only"
+    },
+    {
+      "kind": "word",
+      "text": "会",
+      "py": [
+        "huì"
+      ],
+      "gloss": "can, will"
+    },
+    {
+      "kind": "word",
+      "text": "唱",
+      "py": [
+        "chàng"
+      ],
+      "gloss": "sing"
+    },
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yì"
+      ],
+      "gloss": "one, a"
+    },
+    {
+      "kind": "word",
+      "text": "首",
+      "py": [
+        "shǒu"
+      ],
+      "gloss": "measure word for songs"
+    },
+    {
+      "kind": "word",
+      "text": "歌",
+      "py": [
+        "gē"
+      ],
+      "gloss": "song"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "At his brother’s wedding, a singer forgets the words to a childhood song.",
+  "chapters": [
+    {
+      "english_title": "The Only Song He Knew",
+      "title": [
+        {
+          "kind": "word",
+          "text": "他",
+          "py": [
+            "tā"
+          ],
+          "gloss": "he, him"
+        },
+        {
+          "kind": "word",
+          "text": "只",
+          "py": [
+            "zhǐ"
+          ],
+          "gloss": "only"
+        },
+        {
+          "kind": "word",
+          "text": "会",
+          "py": [
+            "huì"
+          ],
+          "gloss": "can, will"
+        },
+        {
+          "kind": "word",
+          "text": "唱",
+          "py": [
+            "chàng"
+          ],
+          "gloss": "sing"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yì"
+          ],
+          "gloss": "one, a"
+        },
+        {
+          "kind": "word",
+          "text": "首",
+          "py": [
+            "shǒu"
+          ],
+          "gloss": "measure word for songs"
+        },
+        {
+          "kind": "word",
+          "text": "歌",
+          "py": [
+            "gē"
+          ],
+          "gloss": "song"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "哥哥",
+            "py": [
+              "gē",
+              "ge"
+            ],
+            "gloss": "older brother"
+          },
+          {
+            "kind": "word",
+            "text": "结婚",
+            "py": [
+              "jié",
+              "hūn"
+            ],
+            "gloss": "get married"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "婚礼",
+            "py": [
+              "hūn",
+              "lǐ"
+            ],
+            "gloss": "wedding"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "歌",
+            "py": [
+              "gē"
+            ],
+            "gloss": "song"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, will"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "首",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "measure word for songs"
+          },
+          {
+            "kind": "word",
+            "text": "歌",
+            "py": [
+              "gē"
+            ],
+            "gloss": "song"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "小时候",
+            "py": [
+              "xiǎo",
+              "shí",
+              "hou"
+            ],
+            "gloss": "in one’s childhood"
+          },
+          {
+            "kind": "word",
+            "text": "哥哥",
+            "py": [
+              "gē",
+              "ge"
+            ],
+            "gloss": "older brother"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "刚",
+            "py": [
+              "gāng"
+            ],
+            "gloss": "just, only just"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "忘",
+            "py": [
+              "wàng"
+            ],
+            "gloss": "forget"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "后面",
+            "py": [
+              "hòu",
+              "miàn"
+            ],
+            "gloss": "behind, at the back"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "词",
+            "py": [
+              "cí"
+            ],
+            "gloss": "word"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "哥哥",
+            "py": [
+              "gē",
+              "ge"
+            ],
+            "gloss": "older brother"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "下面",
+            "py": [
+              "xià",
+              "miàn"
+            ],
+            "gloss": "below, under"
+          },
+          {
+            "kind": "word",
+            "text": "轻",
+            "py": [
+              "qīng"
+            ],
+            "gloss": "light, soft"
+          },
+          {
+            "kind": "word",
+            "text": "轻",
+            "py": [
+              "qīng"
+            ],
+            "gloss": "light, soft"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks an adverb"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "起来",
+            "py": [
+              "qǐ",
+              "lai"
+            ],
+            "gloss": "get up, begin"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "刚",
+            "py": [
+              "gāng"
+            ],
+            "gloss": "just, only just"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "停",
+            "py": [
+              "tíng"
+            ],
+            "gloss": "stop"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "下来",
+            "py": [
+              "xià",
+              "lái"
+            ],
+            "gloss": "down"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "只好",
+            "py": [
+              "zhǐ",
+              "hǎo"
+            ],
+            "gloss": "have no choice but to"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "新娘",
+            "py": [
+              "xīn",
+              "niáng"
+            ],
+            "gloss": "bride"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, will"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "当然",
+            "py": [
+              "dāng",
+              "rán"
+            ],
+            "gloss": "of course"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, will"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "听",
+            "py": [
+              "tīng"
+            ],
+            "gloss": "listen"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, will"
+          },
+          {
+            "kind": "word",
+            "text": "前",
+            "py": [
+              "qián"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "句",
+            "py": [
+              "jù"
+            ],
+            "gloss": "measure word for sentences"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "My brother asked me to sing at his wedding. I only knew one song. He’d taught it to me as a child.\nTwo lines in, I forgot the words. My brother began to sing softly from his seat.\nHe stopped at the third line too. “Do you know it too?” I asked the bride. “Of course! He sings it to me every night. He only knows the first two lines, too.”",
+      "focus": [
+        {
+          "term": "婚礼",
+          "pinyin": [
+            "hūn",
+            "lǐ"
+          ],
+          "meaning": "wedding",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "姐姐",
+              "py": [
+                "jiě",
+                "jie"
+              ],
+              "gloss": "older sister"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "婚礼",
+              "py": [
+                "hūn",
+                "lǐ"
+              ],
+              "gloss": "wedding"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, in"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "py": [
+                "míng",
+                "tiān"
+              ],
+              "gloss": "tomorrow"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "新娘",
+          "pinyin": [
+            "xīn",
+            "niáng"
+          ],
+          "meaning": "bride",
+          "example": [
+            {
+              "kind": "word",
+              "text": "新娘",
+              "py": [
+                "xīn",
+                "niáng"
+              ],
+              "gloss": "bride"
+            },
+            {
+              "kind": "word",
+              "text": "穿",
+              "py": [
+                "chuān"
+              ],
+              "gloss": "wear, put on"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "py": [
+                "zhe"
+              ],
+              "gloss": "marks an ongoing state"
+            },
+            {
+              "kind": "word",
+              "text": "白色",
+              "py": [
+                "bái",
+                "sè"
+              ],
+              "gloss": "white"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "衣服",
+              "py": [
+                "yī",
+                "fu"
+              ],
+              "gloss": "clothes"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
