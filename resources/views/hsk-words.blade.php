@@ -1,11 +1,12 @@
 {{--
-    HSK words: every word of one level at a time, as tiles. A click moves a
-    word on: unknown (gray) -> learning (orange) -> known (green) -> unknown.
-    The icon in a tile's top left corner opens the word in a popup, which on
-    a phone is a sheet from the bottom.
+    HSK words: every word of one level at a time, as tiles. A click on a tile
+    opens the word in a popup, which on a phone is a sheet from the bottom.
+    The circle in its corner is the status, and a click on it moves the word
+    on: unknown (gray, empty) -> learning (orange, dot) -> known (green,
+    check) -> unknown.
 
-    What each click does is set in one place: tileClick() and cornerClick()
-    in the script. Swap the two lines there to swap the clicks.
+    What each click does is set in one place: tileClick() and circleClick()
+    in the script.
 
     $levels  [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
 
@@ -52,29 +53,31 @@
         .hw-tile.hw-open { box-shadow: 0 0 0 2px #4f46e5; }
         .hw-main {
             flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center;
-            min-height: 102px; border-radius: 9px; padding: 14px 8px 10px;
+            min-height: 114px; border-radius: 9px; padding: 28px 8px 10px;
             text-align: center; touch-action: manipulation; user-select: none; -webkit-user-select: none;
         }
-        .hw-corner {
-            position: absolute; top: 0; left: 0; width: 36px; height: 36px; display: grid; place-items: center;
-            border-radius: 9px; opacity: .55; touch-action: manipulation;
-        }
-        .hw-corner:hover, .hw-open .hw-corner { opacity: 1; }
-        .hw-corner svg { width: 16px; height: 16px; }
+
+        {{-- The status circle. The button is much larger than the circle it shows. --}}
+        .hw-circle { position: absolute; top: 0; right: 0; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 9px; touch-action: manipulation; }
+        .hw-ring { width: 22px; height: 22px; display: grid; place-items: center; margin: -5px -5px 0 0; border: 2px solid #6b7280; border-radius: 50%; background: #fff; }
+        .hw-ring svg { display: none; width: 14px; height: 14px; }
+        .hw-learning .hw-ring { border-color: #c2410c; }
+        .hw-learning .hw-ring::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #c2410c; }
+        .hw-known .hw-ring { border-color: #15803d; background: #15803d; color: #fff; }
+        .hw-known .hw-ring svg { display: block; }
+        .hw-circle:hover .hw-ring { box-shadow: 0 0 0 4px rgba(17, 24, 39, .12); }
         .hw-tile:not(.hw-open):hover { box-shadow: 0 1px 4px rgba(0, 0, 0, .14); }
-        .hw-main:focus-visible, .hw-corner:focus-visible, .hw-btn:focus-visible, .hw-popup button:focus-visible { outline: 2px solid #4f46e5; outline-offset: 2px; }
+        .hw-main:focus-visible, .hw-circle:focus-visible, .hw-btn:focus-visible, .hw-popup button:focus-visible { outline: 2px solid #4f46e5; outline-offset: 2px; }
 
         .hw-han { font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", "Noto Serif SC", serif; font-size: 25px; font-weight: 600; line-height: 1.3; }
         .hw-py  { margin-top: 2px; font-size: 13px; line-height: 18px; }
         .hw-en  { margin-top: 4px; font-size: 12.5px; line-height: 17px; overflow-wrap: anywhere; }
         .hw-grid:not(.hw-with-pinyin) .hw-py, .hw-grid:not(.hw-with-english) .hw-en { display: none; }
-        {{-- Without English the tiles keep their width and get shorter. --}}
-        .hw-grid:not(.hw-with-english) .hw-main { min-height: 58px; justify-content: center; padding: 10px 8px; }
-
-        {{-- Not by color alone: a dot for learning, a check for known. --}}
-        .hw-mark { position: absolute; top: 4px; right: 8px; pointer-events: none; font-size: 13px; line-height: 18px; }
-        .hw-learning .hw-mark::before { content: ""; display: block; width: 7px; height: 7px; margin-top: 5px; border-radius: 50%; background: currentColor; }
-        .hw-known .hw-mark::before { content: "✓"; font-weight: 700; }
+        {{-- Without English the tiles keep their width and get shorter, with
+             the circle beside the word instead of above it. --}}
+        .hw-grid:not(.hw-with-english) .hw-main { min-height: 58px; justify-content: center; padding: 10px 36px 10px 8px; }
+        .hw-grid:not(.hw-with-english) .hw-circle { height: 100%; }
+        .hw-grid:not(.hw-with-english) .hw-ring { margin-top: 0; }
 
         .hw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
         {{-- The word popup. A native <dialog>: the browser keeps the keyboard
@@ -146,7 +149,7 @@
             </div>
 
             <p class="hw-note">
-                Click a word to change it: unknown, learning, known. Click the corner icon to open it.
+                Click a word to open it. Click its circle to change it: unknown, learning, known.
                 Preview: changes aren’t saved yet and reset when you reload the page.
             </p>
 
@@ -157,12 +160,12 @@
                             <span class="hw-han" lang="zh-Hans" x-text="w.word"></span>
                             <span class="hw-py" x-text="w.pinyin"></span>
                             <span class="hw-en" x-text="w.english"></span>
-                            <span class="hw-sr" x-text="w.status"></span>
                         </button>
-                        <button type="button" class="hw-corner" @click="cornerClick(w)" :aria-label="'Open ' + w.word">
-                            <svg fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.04-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" /></svg>
+                        <button type="button" class="hw-circle" @click="circleClick(w)"
+                                :title="label(w.status) + ' → ' + nextOf(w.status)"
+                                :aria-label="w.word + ': ' + w.status + '. Change to ' + nextOf(w.status)">
+                            <span class="hw-ring"><svg fill="none" viewBox="0 0 24 24" stroke-width="4" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg></span>
                         </button>
-                        <span class="hw-mark" aria-hidden="true"></span>
                     </div>
                 </template>
             </div>
@@ -192,7 +195,7 @@
                     <div class="hw-status" role="group" aria-label="Status">
                         <template x-for="s in ['unknown', 'learning', 'known']" :key="s">
                             <button type="button" :class="opened.status === s ? 'hw-' + s : ''" :aria-pressed="opened.status === s"
-                                    @click="setStatus(opened, s)" x-text="s[0].toUpperCase() + s.slice(1)"></button>
+                                    @click="setStatus(opened, s)" x-text="label(s)"></button>
                         </template>
                     </div>
 
@@ -289,9 +292,9 @@
                     root = this.$root;
                 },
 
-                // What a click on a tile and on its corner icon does.
-                tileClick(word)   { this.next(word); },
-                cornerClick(word) { this.trail = []; this.open(word); },
+                // What a click on a tile and on its circle does.
+                tileClick(word)   { this.trail = []; this.open(word); },
+                circleClick(word) { this.setStatus(word, NEXT[word.status]); },
 
                 get words() {
                     return this.levels.find(l => l.level === this.level).words;
@@ -311,8 +314,12 @@
                     try { localStorage.setItem('hsk-words.' + key, this[key] ? '1' : '0'); } catch {}
                 },
 
-                next(word) {
-                    this.setStatus(word, NEXT[word.status]);
+                nextOf(status) {
+                    return NEXT[status];
+                },
+
+                label(status) {
+                    return status[0].toUpperCase() + status.slice(1);
                 },
 
                 setStatus(word, status) {
@@ -344,7 +351,7 @@
                     const tile = this.tile(this.opened);
                     this.opened = null;
                     this.trail = [];
-                    tile?.querySelector('.hw-corner').focus({ preventScroll: true });
+                    tile?.querySelector('.hw-main').focus({ preventScroll: true });
                 },
 
                 follow(word) {
