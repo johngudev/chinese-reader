@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
+use App\Notifications\WelcomeEmail;
 use App\Providers\RouteServiceProvider;
 use Illuminate\Auth\Events\Registered;
 use Illuminate\Http\RedirectResponse;
@@ -12,6 +13,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Validation\Rules;
 use Illuminate\View\View;
+use Throwable;
 
 class RegisteredUserController extends Controller
 {
@@ -45,6 +47,14 @@ class RegisteredUserController extends Controller
         ]);
 
         event(new Registered($user));
+
+        // The account already exists at this point, so a mail failure is
+        // logged and must not break the sign-up.
+        try {
+            $user->notify(new WelcomeEmail);
+        } catch (Throwable $e) {
+            report($e);
+        }
 
         Auth::login($user);
 
