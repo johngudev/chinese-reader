@@ -1,0 +1,749 @@
+{
+  "english_title": "The Long Line",
+  "title": [
+    {
+      "kind": "word",
+      "text": "他们",
+      "py": [
+        "tā",
+        "men"
+      ],
+      "gloss": "they, them"
+    },
+    {
+      "kind": "word",
+      "text": "在",
+      "py": [
+        "zài"
+      ],
+      "gloss": "be at, be in"
+    },
+    {
+      "kind": "word",
+      "text": "等",
+      "py": [
+        "děng"
+      ],
+      "gloss": "wait"
+    },
+    {
+      "kind": "word",
+      "text": "什么",
+      "py": [
+        "shén",
+        "me"
+      ],
+      "gloss": "what"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-12-23",
+  "teaser": "A crowd has formed outside a shop. What’s everyone waiting for?",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "他们",
+          "py": [
+            "tā",
+            "men"
+          ],
+          "gloss": "they, them"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "py": [
+            "zài"
+          ],
+          "gloss": "be at, be in"
+        },
+        {
+          "kind": "word",
+          "text": "等",
+          "py": [
+            "děng"
+          ],
+          "gloss": "wait"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "py": [
+            "shén",
+            "me"
+          ],
+          "gloss": "what"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "The Long Line",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "商店",
+            "py": [
+              "shāng",
+              "diàn"
+            ],
+            "gloss": "shop"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway, entrance"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "排队",
+            "py": [
+              "pái",
+              "duì"
+            ],
+            "gloss": "stand in line"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "里面",
+            "py": [
+              "lǐ",
+              "miàn"
+            ],
+            "gloss": "inside"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "东西",
+            "py": [
+              "dōng",
+              "xi"
+            ],
+            "gloss": "thing, things"
+          },
+          {
+            "kind": "word",
+            "text": "可能",
+            "py": [
+              "kě",
+              "néng"
+            ],
+            "gloss": "maybe, possibly"
+          },
+          {
+            "kind": "word",
+            "text": "特别",
+            "py": [
+              "tè",
+              "bié"
+            ],
+            "gloss": "especially, very"
+          },
+          {
+            "kind": "word",
+            "text": "便宜",
+            "py": [
+              "pián",
+              "yi"
+            ],
+            "gloss": "cheap"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "后面",
+            "py": [
+              "hòu",
+              "miàn"
+            ],
+            "gloss": "behind, at the back"
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hour"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "前面",
+            "py": [
+              "qián",
+              "miàn"
+            ],
+            "gloss": "in front, ahead"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "排队",
+            "py": [
+              "pái",
+              "duì"
+            ],
+            "gloss": "stand in line"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Lots of people were lining up outside a shop.\nI thought, “Maybe things are really cheap in there!”\nI joined the back of the line.\nAfter an hour I asked the man ahead of me, “What are you waiting for?”\nHe said, “I don’t know. I saw everyone lining up, so I joined in.”",
+      "focus": [
+        {
+          "term": "排队",
+          "pinyin": [
+            "pái",
+            "duì"
+          ],
+          "meaning": "to stand in line",
+          "example": [
+            {
+              "kind": "word",
+              "text": "大家",
+              "py": [
+                "dà",
+                "jiā"
+              ],
+              "gloss": "everyone"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "门口",
+              "py": [
+                "mén",
+                "kǒu"
+              ],
+              "gloss": "doorway, entrance"
+            },
+            {
+              "kind": "word",
+              "text": "排队",
+              "py": [
+                "pái",
+                "duì"
+              ],
+              "gloss": "stand in line"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "py": [
+                "mǎi"
+              ],
+              "gloss": "buy"
+            },
+            {
+              "kind": "word",
+              "text": "票",
+              "py": [
+                "piào"
+              ],
+              "gloss": "ticket"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "特别",
+          "pinyin": [
+            "tè",
+            "bié"
+          ],
+          "meaning": "especially",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "苹果",
+              "py": [
+                "píng",
+                "guǒ"
+              ],
+              "gloss": "apple"
+            },
+            {
+              "kind": "word",
+              "text": "特别",
+              "py": [
+                "tè",
+                "bié"
+              ],
+              "gloss": "especially, very"
+            },
+            {
+              "kind": "word",
+              "text": "便宜",
+              "py": [
+                "pián",
+                "yi"
+              ],
+              "gloss": "cheap"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
