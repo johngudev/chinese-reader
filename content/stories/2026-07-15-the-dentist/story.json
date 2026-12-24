@@ -15,7 +15,7 @@
       "py": [
         "kàn"
       ],
-      "gloss": "have (a tooth, an illness) treated"
+      "gloss": "see the dentist"
     },
     {
       "kind": "word",
@@ -31,7 +31,7 @@
       "py": [
         "de"
       ],
-      "gloss": "turns a description into a noun"
+      "gloss": "links a modifier or owner to a noun"
     },
     {
       "kind": "word",
@@ -45,18 +45,11 @@
   ],
   "hsk_level": 3,
   "date": "2026-07-15",
-  "teaser": "A dentist has a toothache, and nothing scares him more than a dentist’s chair.",
+  "teaser": "A dentist takes a turn in the chair and finds an unexpected coach.",
   "chapters": [
     {
+      "english_title": "The Dentist",
       "title": [
-        {
-          "kind": "word",
-          "text": "别",
-          "py": [
-            "bié"
-          ],
-          "gloss": "don’t"
-        },
         {
           "kind": "word",
           "text": "怕",
@@ -64,9 +57,41 @@
             "pà"
           ],
           "gloss": "be afraid of"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "py": [
+            "kàn"
+          ],
+          "gloss": "see the dentist"
+        },
+        {
+          "kind": "word",
+          "text": "牙",
+          "py": [
+            "yá"
+          ],
+          "gloss": "tooth"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a modifier or owner to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "医生",
+          "py": [
+            "yī",
+            "shēng"
+          ],
+          "gloss": "doctor"
         }
       ],
-      "english_title": "Don’t Be Afraid",
       "image": "01.webp",
       "lines": [
         [
@@ -129,11 +154,11 @@
           },
           {
             "kind": "word",
-            "text": "最",
+            "text": "也",
             "py": [
-              "zuì"
+              "yě"
             ],
-            "gloss": "most"
+            "gloss": "also, too"
           },
           {
             "kind": "word",
@@ -149,7 +174,7 @@
             "py": [
               "kàn"
             ],
-            "gloss": "have (a tooth, an illness) treated"
+            "gloss": "see the dentist"
           },
           {
             "kind": "word",
@@ -186,14 +211,6 @@
           },
           {
             "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
             "text": "牙",
             "py": [
               "yá"
@@ -202,58 +219,17 @@
           },
           {
             "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
             "text": "疼",
             "py": [
               "téng"
             ],
-            "gloss": "hurt, ache"
+            "gloss": "hurt"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "没",
-            "py": [
-              "méi"
-            ],
-            "gloss": "did not, have not"
-          },
-          {
-            "kind": "word",
-            "text": "办法",
-            "py": [
-              "bàn",
-              "fǎ"
-            ],
-            "gloss": "way, idea"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
           },
           {
             "kind": "word",
@@ -262,7 +238,7 @@
               "zhǐ",
               "néng"
             ],
-            "gloss": "can only, have no choice but to"
+            "gloss": "can only"
           },
           {
             "kind": "word",
@@ -303,7 +279,7 @@
             "py": [
               "kàn"
             ],
-            "gloss": "look at"
+            "gloss": "examine"
           },
           {
             "kind": "punct",
@@ -315,12 +291,11 @@
         [
           {
             "kind": "word",
-            "text": "同事",
+            "text": "她",
             "py": [
-              "tóng",
-              "shì"
+              "tā"
             ],
-            "gloss": "colleague"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -328,7 +303,7 @@
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
+            "gloss": "say, tell"
           },
           {
             "kind": "punct",
@@ -396,7 +371,7 @@
             "py": [
               "téng"
             ],
-            "gloss": "hurt, ache"
+            "gloss": "hurt"
           },
           {
             "kind": "punct",
@@ -414,30 +389,6 @@
         [
           {
             "kind": "word",
-            "text": "这",
-            "py": [
-              "zhè"
-            ],
-            "gloss": "this"
-          },
-          {
-            "kind": "word",
-            "text": "句",
-            "py": [
-              "jù"
-            ],
-            "gloss": "measure word for sentences"
-          },
-          {
-            "kind": "word",
-            "text": "话",
-            "py": [
-              "huà"
-            ],
-            "gloss": "words, talk"
-          },
-          {
-            "kind": "word",
             "text": "我",
             "py": [
               "wǒ"
@@ -446,12 +397,19 @@
           },
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -459,7 +417,16 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "这样",
+            "py": [
+              "zhè",
+              "yàng"
+            ],
+            "gloss": "like this, this way"
           },
           {
             "kind": "word",
@@ -467,7 +434,7 @@
             "py": [
               "duì"
             ],
-            "gloss": "to, toward"
+            "gloss": "to"
           },
           {
             "kind": "word",
@@ -484,11 +451,11 @@
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
+            "gloss": "say, tell"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
@@ -496,20 +463,12 @@
         [
           {
             "kind": "word",
-            "text": "现在",
+            "text": "今天",
             "py": [
-              "xiàn",
-              "zài"
+              "jīn",
+              "tiān"
             ],
-            "gloss": "now"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
+            "gloss": "today"
           },
           {
             "kind": "word",
@@ -529,10 +488,30 @@
             "gloss": "know"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "一点儿",
+            "py": [
+              "yì",
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
+              "yòng"
+            ],
+            "gloss": "use, help"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
           },
           {
             "kind": "word",
@@ -544,153 +523,12 @@
             "gloss": "not have, there is no"
           },
           {
-            "kind": "word",
-            "text": "用",
-            "py": [
-              "yòng"
-            ],
-            "gloss": "use, effect (没有用: it doesn’t help)"
-          },
-          {
             "kind": "punct",
-            "text": "！",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "I’m a dentist, but nobody is more afraid of the dentist than I am.\nToday I have a bad toothache. I have no choice.\nI have to ask a colleague to look at it.\n“Don’t be afraid,” she says. “It won’t hurt a bit.”\nI say that to my patients every day.\nOnly now do I know that it doesn’t help!",
-      "focus": [
-        {
-          "term": "怕",
-          "pinyin": [
-            "pà"
-          ],
-          "meaning": "be afraid of",
-          "example": [
-            {
-              "kind": "word",
-              "text": "弟弟",
-              "py": [
-                "dì",
-                "di"
-              ],
-              "gloss": "younger brother"
-            },
-            {
-              "kind": "word",
-              "text": "怕",
-              "py": [
-                "pà"
-              ],
-              "gloss": "be afraid of"
-            },
-            {
-              "kind": "word",
-              "text": "大",
-              "py": [
-                "dà"
-              ],
-              "gloss": "big"
-            },
-            {
-              "kind": "word",
-              "text": "狗",
-              "py": [
-                "gǒu"
-              ],
-              "gloss": "dog"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "牙医",
-          "pinyin": [
-            "yá",
-            "yī"
-          ],
-          "meaning": "dentist",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "叔叔",
-              "py": [
-                "shū",
-                "shu"
-              ],
-              "gloss": "uncle; a polite name for a man"
-            },
-            {
-              "kind": "word",
-              "text": "是",
-              "py": [
-                "shì"
-              ],
-              "gloss": "be"
-            },
-            {
-              "kind": "word",
-              "text": "牙医",
-              "py": [
-                "yá",
-                "yī"
-              ],
-              "gloss": "dentist"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "数",
-          "py": [
-            "shǔ"
-          ],
-          "gloss": "count"
-        },
-        {
-          "kind": "word",
-          "text": "到",
-          "py": [
-            "dào"
-          ],
-          "gloss": "to, until"
-        },
-        {
-          "kind": "word",
-          "text": "十",
-          "py": [
-            "shí"
-          ],
-          "gloss": "ten"
-        }
-      ],
-      "english_title": "Count to Ten",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
@@ -703,35 +541,11 @@
           },
           {
             "kind": "word",
-            "text": "有",
+            "text": "的",
             "py": [
-              "yǒu"
+              "de"
             ],
-            "gloss": "have, there is"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "个",
-            "py": [
-              "ge"
-            ],
-            "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
-            "text": "小",
-            "py": [
-              "xiǎo"
-            ],
-            "gloss": "small"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -744,90 +558,12 @@
             "gloss": "boy"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "他",
-            "py": [
-              "tā"
-            ],
-            "gloss": "he, him"
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
-          },
-          {
-            "kind": "word",
-            "text": "来",
-            "py": [
-              "lái"
-            ],
-            "gloss": "come"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "have (a tooth, an illness) treated"
-          },
-          {
-            "kind": "word",
-            "text": "牙",
-            "py": [
-              "yá"
-            ],
-            "gloss": "tooth"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "他",
-            "py": [
-              "tā"
-            ],
-            "gloss": "he, him"
-          },
-          {
-            "kind": "word",
-            "text": "对",
-            "py": [
-              "duì"
-            ],
-            "gloss": "to, toward"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
             "kind": "word",
             "text": "说",
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
+            "gloss": "say, tell"
           },
           {
             "kind": "punct",
@@ -848,7 +584,7 @@
               "shū",
               "shu"
             ],
-            "gloss": "uncle; a polite name for a man"
+            "gloss": "uncle, or a friendly address for a man"
           },
           {
             "kind": "punct",
@@ -858,51 +594,11 @@
           },
           {
             "kind": "word",
-            "text": "别",
+            "text": "跟",
             "py": [
-              "bié"
+              "gēn"
             ],
-            "gloss": "don’t"
-          },
-          {
-            "kind": "word",
-            "text": "怕",
-            "py": [
-              "pà"
-            ],
-            "gloss": "be afraid of"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "你",
-            "py": [
-              "nǐ"
-            ],
-            "gloss": "you"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "着",
-            "py": [
-              "zhe"
-            ],
-            "gloss": "marks an ongoing state or action"
+            "gloss": "with"
           },
           {
             "kind": "word",
@@ -911,21 +607,6 @@
               "wǒ"
             ],
             "gloss": "I, me"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我们",
-            "py": [
-              "wǒ",
-              "men"
-            ],
-            "gloss": "we, us"
           },
           {
             "kind": "word",
@@ -950,7 +631,7 @@
             "py": [
               "dào"
             ],
-            "gloss": "to, until"
+            "gloss": "to, reach"
           },
           {
             "kind": "word",
@@ -959,6 +640,14 @@
               "shí"
             ],
             "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
           },
           {
             "kind": "punct",
@@ -975,60 +664,6 @@
         ],
         [
           {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yī"
-            ],
-            "gloss": "one"
-          },
-          {
-            "kind": "punct",
-            "text": "、",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "二",
-            "py": [
-              "èr"
-            ],
-            "gloss": "two"
-          },
-          {
-            "kind": "punct",
-            "text": "、",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "三",
-            "py": [
-              "sān"
-            ],
-            "gloss": "three"
-          },
-          {
-            "kind": "punct",
-            "text": "……",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "数",
             "py": [
@@ -1042,7 +677,7 @@
             "py": [
               "dào"
             ],
-            "gloss": "to, until"
+            "gloss": "to, reach"
           },
           {
             "kind": "word",
@@ -1060,6 +695,14 @@
           },
           {
             "kind": "word",
+            "text": "牙",
+            "py": [
+              "yá"
+            ],
+            "gloss": "tooth"
+          },
+          {
+            "kind": "word",
             "text": "已经",
             "py": [
               "yǐ",
@@ -1073,7 +716,7 @@
             "py": [
               "kàn"
             ],
-            "gloss": "have (a tooth, an illness) treated"
+            "gloss": "examine"
           },
           {
             "kind": "word",
@@ -1093,34 +736,12 @@
           },
           {
             "kind": "punct",
-            "text": "！",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "问",
-            "py": [
-              "wèn"
-            ],
-            "gloss": "ask"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
           {
             "kind": "punct",
             "text": "“",
@@ -1129,21 +750,11 @@
           },
           {
             "kind": "word",
-            "text": "这个",
+            "text": "这",
             "py": [
-              "zhè",
-              "ge"
+              "zhè"
             ],
             "gloss": "this"
-          },
-          {
-            "kind": "word",
-            "text": "办法",
-            "py": [
-              "bàn",
-              "fǎ"
-            ],
-            "gloss": "way, idea"
           },
           {
             "kind": "word",
@@ -1183,7 +794,7 @@
             "py": [
               "de"
             ],
-            "gloss": "stresses who, when, where or how"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -1196,9 +807,7 @@
             "text": "”",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "他",
@@ -1209,18 +818,28 @@
           },
           {
             "kind": "word",
-            "text": "说",
+            "text": "笑",
             "py": [
-              "shuō"
+              "xiào"
             ],
-            "gloss": "say, speak"
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "punct",
             "text": "“",
@@ -1229,12 +848,19 @@
           },
           {
             "kind": "word",
-            "text": "上次",
+            "text": "上",
             "py": [
-              "shàng",
+              "shàng"
+            ],
+            "gloss": "on, above"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
               "cì"
             ],
-            "gloss": "last time"
+            "gloss": "time, occasion"
           },
           {
             "kind": "word",
@@ -1253,23 +879,6 @@
             "gloss": "come"
           },
           {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "时候",
-            "py": [
-              "shí",
-              "hou"
-            ],
-            "gloss": "time, moment"
-          },
-          {
             "kind": "punct",
             "text": "，",
             "py": [],
@@ -1277,11 +886,11 @@
           },
           {
             "kind": "word",
-            "text": "你",
+            "text": "您",
             "py": [
-              "nǐ"
+              "nín"
             ],
-            "gloss": "you"
+            "gloss": "you (polite)"
           },
           {
             "kind": "word",
@@ -1293,27 +902,11 @@
           },
           {
             "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
             "text": "的",
             "py": [
               "de"
             ],
-            "gloss": "stresses who, when, where or how"
-          },
-          {
-            "kind": "word",
-            "text": "啊",
-            "py": [
-              "a"
-            ],
-            "gloss": "adds warmth or emphasis"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -1329,14 +922,80 @@
           }
         ]
       ],
-      "translation": "There was a little boy next to me. He had come to have his teeth looked at, too.\n“Don’t be afraid, mister,” he said to me.\n“Look at me, and we’ll count to ten together.”\n“One, two, three…” By the time we got to ten, it was over!\n“Who taught you that trick?” I asked.\n“You did,” he said, “the last time I came!”",
+      "translation": "I’m a dentist, but even I dread going to the dentist.\nToday I had a toothache and had to ask a colleague to take a look.\n“Don’t worry,” she said. “It won’t hurt a bit.”\nI say that to patients every day.\nToday I learned it doesn’t help.\nThe boy beside me said, “Mister, count to ten with me.”\nBy ten, the exam was over.\n“Who taught you that?” I asked. He grinned.\n“You did, the last time I was here!”",
       "focus": [
+        {
+          "term": "牙医",
+          "pinyin": [
+            "yá",
+            "yī"
+          ],
+          "meaning": "dentist",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "py": [
+                "míng",
+                "tiān"
+              ],
+              "gloss": "tomorrow"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "need to, have to"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "py": [
+                "kàn"
+              ],
+              "gloss": "see the dentist"
+            },
+            {
+              "kind": "word",
+              "text": "牙医",
+              "py": [
+                "yá",
+                "yī"
+              ],
+              "gloss": "dentist"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
         {
           "term": "数",
           "pinyin": [
             "shǔ"
           ],
-          "meaning": "count",
+          "meaning": "to count",
           "example": [
             {
               "kind": "word",
@@ -1356,6 +1015,22 @@
             },
             {
               "kind": "word",
+              "text": "从",
+              "py": [
+                "cóng"
+              ],
+              "gloss": "from"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yī"
+              ],
+              "gloss": "one, in counting or an ordinal"
+            },
+            {
+              "kind": "word",
               "text": "数",
               "py": [
                 "shǔ"
@@ -1368,16 +1043,15 @@
               "py": [
                 "dào"
               ],
-              "gloss": "to, until"
+              "gloss": "to, reach"
             },
             {
               "kind": "word",
-              "text": "一百",
+              "text": "十",
               "py": [
-                "yì",
-                "bǎi"
+                "shí"
               ],
-              "gloss": "one hundred"
+              "gloss": "ten"
             },
             {
               "kind": "word",
@@ -1390,71 +1064,6 @@
             {
               "kind": "punct",
               "text": "？",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "办法",
-          "pinyin": [
-            "bàn",
-            "fǎ"
-          ],
-          "meaning": "way, idea",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "有",
-              "py": [
-                "yǒu"
-              ],
-              "gloss": "have, there is"
-            },
-            {
-              "kind": "word",
-              "text": "一",
-              "py": [
-                "yí"
-              ],
-              "gloss": "one, a"
-            },
-            {
-              "kind": "word",
-              "text": "个",
-              "py": [
-                "ge"
-              ],
-              "gloss": "general measure word"
-            },
-            {
-              "kind": "word",
-              "text": "好",
-              "py": [
-                "hǎo"
-              ],
-              "gloss": "good, well"
-            },
-            {
-              "kind": "word",
-              "text": "办法",
-              "py": [
-                "bàn",
-                "fǎ"
-              ],
-              "gloss": "way, idea"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
               "py": [],
               "gloss": ""
             }
