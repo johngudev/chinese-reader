@@ -1,0 +1,720 @@
+{
+  "english_title": "Another Sunday",
+  "title": [
+    {
+      "kind": "word",
+      "text": "树",
+      "py": [
+        "shù"
+      ],
+      "gloss": "tree"
+    },
+    {
+      "kind": "word",
+      "text": "上",
+      "py": [
+        "shàng"
+      ],
+      "gloss": "on"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "particle marking possession or attributes"
+    },
+    {
+      "kind": "word",
+      "text": "风筝",
+      "py": [
+        "fēng",
+        "zheng"
+      ],
+      "gloss": "kite"
+    }
+  ],
+  "date": "2026-12-24",
+  "hsk_level": 2,
+  "teaser": "A kite gets stuck on a first outing, and May sees an advantage.",
+  "chapters": [
+    {
+      "english_title": "Another Sunday",
+      "title": [
+        {
+          "kind": "word",
+          "text": "树",
+          "py": [
+            "shù"
+          ],
+          "gloss": "tree"
+        },
+        {
+          "kind": "word",
+          "text": "上",
+          "py": [
+            "shàng"
+          ],
+          "gloss": "on"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "particle marking possession or attributes"
+        },
+        {
+          "kind": "word",
+          "text": "风筝",
+          "py": [
+            "fēng",
+            "zheng"
+          ],
+          "gloss": "kite"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "星期天",
+            "py": [
+              "xīng",
+              "qī",
+              "tiān"
+            ],
+            "gloss": "Sunday (colloquial)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "May",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "出去",
+            "py": [
+              "chū",
+              "qù"
+            ],
+            "gloss": "go out"
+          },
+          {
+            "kind": "word",
+            "text": "玩",
+            "py": [
+              "wán"
+            ],
+            "gloss": "play"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "风筝",
+            "py": [
+              "fēng",
+              "zheng"
+            ],
+            "gloss": "kite"
+          },
+          {
+            "kind": "word",
+            "text": "飞",
+            "py": [
+              "fēi"
+            ],
+            "gloss": "fly"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive"
+          },
+          {
+            "kind": "word",
+            "text": "树",
+            "py": [
+              "shù"
+            ],
+            "gloss": "tree"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "对不起",
+            "py": [
+              "duì",
+              "bu",
+              "qǐ"
+            ],
+            "gloss": "sorry"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not (negation)"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can"
+          },
+          {
+            "kind": "word",
+            "text": "玩",
+            "py": [
+              "wán"
+            ],
+            "gloss": "play"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没关系",
+            "py": [
+              "méi",
+              "guān",
+              "xi"
+            ],
+            "gloss": "it’s all right"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "觉得",
+            "py": [
+              "jué",
+              "de"
+            ],
+            "gloss": "think"
+          },
+          {
+            "kind": "word",
+            "text": "这样",
+            "py": [
+              "zhè",
+              "yàng"
+            ],
+            "gloss": "so"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "next"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "星期天",
+            "py": [
+              "xīng",
+              "qī",
+              "tiān"
+            ],
+            "gloss": "Sunday (colloquial)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "děi"
+            ],
+            "gloss": "have to"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "On Sunday May and I went out together. My kite flew into a tree. “Sorry, I’m no good at this,” I said. “That’s all right. I think it’s worked out nicely.” “Why?” I asked. She smiled. “Now we have to come back together next Sunday.”",
+      "focus": [
+        {
+          "term": "风筝",
+          "pinyin": [
+            "fēng",
+            "zheng"
+          ],
+          "meaning": "kite",
+          "example": [
+            {
+              "kind": "word",
+              "text": "风筝",
+              "py": [
+                "fēng",
+                "zheng"
+              ],
+              "gloss": "kite"
+            },
+            {
+              "kind": "word",
+              "text": "飞",
+              "py": [
+                "fēi"
+              ],
+              "gloss": "fly"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a verb with its complement"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "高",
+              "py": [
+                "gāo"
+              ],
+              "gloss": "tall"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "树",
+          "pinyin": [
+            "shù"
+          ],
+          "meaning": "tree",
+          "example": [
+            {
+              "kind": "word",
+              "text": "学校",
+              "py": [
+                "xué",
+                "xiào"
+              ],
+              "gloss": "school"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have"
+            },
+            {
+              "kind": "word",
+              "text": "树",
+              "py": [
+                "shù"
+              ],
+              "gloss": "tree"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
