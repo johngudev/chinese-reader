@@ -244,9 +244,9 @@
             "kind": "word",
             "text": "空",
             "py": [
-              "kōng"
+              "kòng"
             ],
-            "gloss": "empty"
+            "gloss": "leave vacant"
           },
           {
             "kind": "word",
@@ -266,12 +266,19 @@
         [
           {
             "kind": "word",
-            "text": "昨天",
+            "text": "那",
             "py": [
-              "zuó",
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "yesterday"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -407,19 +414,19 @@
         [
           {
             "kind": "word",
-            "text": "有",
+            "text": "第",
             "py": [
-              "yǒu"
+              "dì"
             ],
-            "gloss": "have, there is"
+            "gloss": "ordinal prefix"
           },
           {
             "kind": "word",
-            "text": "一",
+            "text": "二",
             "py": [
-              "yì"
+              "èr"
             ],
-            "gloss": "one, a"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -530,19 +537,34 @@
           },
           {
             "kind": "word",
-            "text": "那",
+            "text": "下午",
             "py": [
-              "nà"
+              "xià",
+              "wǔ"
             ],
-            "gloss": "that"
+            "gloss": "afternoon"
           },
           {
             "kind": "word",
-            "text": "天",
+            "text": "两",
             "py": [
-              "tiān"
+              "liǎng"
             ],
-            "gloss": "day"
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -550,37 +572,15 @@
             "py": [
               "wǒ"
             ],
-            "gloss": "I, me"
+            "gloss": "I"
           },
           {
             "kind": "word",
-            "text": "来",
+            "text": "才",
             "py": [
-              "lái"
+              "cái"
             ],
-            "gloss": "come"
-          },
-          {
-            "kind": "word",
-            "text": "晚",
-            "py": [
-              "wǎn"
-            ],
-            "gloss": "late"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or change"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "gloss": "",
-            "py": []
+            "gloss": "only then"
           },
           {
             "kind": "word",
@@ -819,7 +819,7 @@
           }
         ]
       ],
-      "translation": "Every lunchtime the restaurant filled up, except for one table by the window.\nI called to book it, but they said they didn’t take reservations for that table.\nI decided to find out who would come, so I went in late and saw the couple who ran the place having lunch there.\nThey saved twenty minutes for themselves each day, with no talk of business.",
+      "translation": "Every lunchtime the restaurant filled up, except for one table by the window.\nI called to book it, but they said they didn’t take reservations for that table.\nThe next day I waited to see who would come. It wasn’t until two in the afternoon that I saw the couple who ran the place having lunch there.\nThey saved twenty minutes for themselves each day, with no talk of business.",
       "focus": [
         {
           "term": "订座",
