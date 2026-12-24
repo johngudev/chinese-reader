@@ -1,0 +1,996 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Umbrella Test",
+  "title": [
+    {
+      "kind": "word",
+      "text": "买",
+      "py": [
+        "mǎi"
+      ],
+      "gloss": "buy"
+    },
+    {
+      "kind": "word",
+      "text": "伞",
+      "py": [
+        "sǎn"
+      ],
+      "gloss": "umbrella"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "办法",
+      "py": [
+        "bàn",
+        "fǎ"
+      ],
+      "gloss": "way, idea"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "A customer has an odd way of testing umbrellas.",
+  "chapters": [
+    {
+      "english_title": "The Umbrella Test",
+      "title": [
+        {
+          "kind": "word",
+          "text": "买",
+          "py": [
+            "mǎi"
+          ],
+          "gloss": "buy"
+        },
+        {
+          "kind": "word",
+          "text": "伞",
+          "py": [
+            "sǎn"
+          ],
+          "gloss": "umbrella"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "办法",
+          "py": [
+            "bàn",
+            "fǎ"
+          ],
+          "gloss": "way, idea"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "下雨",
+            "py": [
+              "xià",
+              "yǔ"
+            ],
+            "gloss": "rain (fall)"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "别人",
+            "py": [
+              "bié",
+              "ren"
+            ],
+            "gloss": "other people"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "雨伞",
+            "py": [
+              "yǔ",
+              "sǎn"
+            ],
+            "gloss": "umbrella"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "measure word for people (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "老",
+            "py": [
+              "lǎo"
+            ],
+            "gloss": "old"
+          },
+          {
+            "kind": "word",
+            "text": "先生",
+            "py": [
+              "xiān",
+              "sheng"
+            ],
+            "gloss": "gentleman, Mr."
+          },
+          {
+            "kind": "word",
+            "text": "带",
+            "py": [
+              "dài"
+            ],
+            "gloss": "take, lead (someone)"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "水桶",
+            "py": [
+              "shuǐ",
+              "tǒng"
+            ],
+            "gloss": "water bucket"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "伞",
+            "py": [
+              "sǎn"
+            ],
+            "gloss": "umbrella"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "认真",
+            "py": [
+              "rèn",
+              "zhēn"
+            ],
+            "gloss": "serious, earnest"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks an adverb"
+          },
+          {
+            "kind": "word",
+            "text": "打开",
+            "py": [
+              "dǎ",
+              "kāi"
+            ],
+            "gloss": "open, turn on"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "measure word for objects with handles"
+          },
+          {
+            "kind": "word",
+            "text": "伞",
+            "py": [
+              "sǎn"
+            ],
+            "gloss": "umbrella"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stop, stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "下面",
+            "py": [
+              "xià",
+              "miàn"
+            ],
+            "gloss": "below, under"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "桶",
+            "py": [
+              "tǒng"
+            ],
+            "gloss": "bucketful"
+          },
+          {
+            "kind": "word",
+            "text": "水",
+            "py": [
+              "shuǐ"
+            ],
+            "gloss": "water"
+          },
+          {
+            "kind": "word",
+            "text": "倒",
+            "py": [
+              "dào"
+            ],
+            "gloss": "pour"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "伞",
+            "py": [
+              "sǎn"
+            ],
+            "gloss": "umbrella"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "头发",
+            "py": [
+              "tóu",
+              "fa"
+            ],
+            "gloss": "hair"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "衣服",
+            "py": [
+              "yī",
+              "fu"
+            ],
+            "gloss": "clothes"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "一点儿",
+            "py": [
+              "yì",
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little"
+          },
+          {
+            "kind": "word",
+            "text": "水",
+            "py": [
+              "shuǐ"
+            ],
+            "gloss": "water"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "觉得",
+            "py": [
+              "jué",
+              "de"
+            ],
+            "gloss": "think, feel"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "measure word for umbrellas"
+          },
+          {
+            "kind": "word",
+            "text": "伞",
+            "py": [
+              "sǎn"
+            ],
+            "gloss": "umbrella"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "却",
+            "py": [
+              "què"
+            ],
+            "gloss": "but, yet"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "measure word for umbrellas"
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "小",
+            "py": [
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
+          },
+          {
+            "kind": "word",
+            "text": "外",
+            "py": [
+              "wài"
+            ],
+            "gloss": "outside"
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "děi"
+            ],
+            "gloss": "have to"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, ask someone to"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "俩",
+            "py": [
+              "liǎ"
+            ],
+            "gloss": "the two (of us)"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links an action with its result or manner"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "down, below"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "On rainy days people came to buy umbrellas. Only one man brought a bucket along.\nHe opened one, asked me to stand under it, and poured a bucket of water over it.\nMy hair and clothes were completely dry. I thought it was a great umbrella. “Too small,” he said.\nHe pointed to his wife waiting outside. “We both have to fit.”",
+      "focus": [
+        {
+          "term": "雨伞",
+          "pinyin": [
+            "yǔ",
+            "sǎn"
+          ],
+          "meaning": "umbrella",
+          "example": [
+            {
+              "kind": "word",
+              "text": "出门",
+              "py": [
+                "chū",
+                "mén"
+              ],
+              "gloss": "leave home"
+            },
+            {
+              "kind": "word",
+              "text": "别",
+              "py": [
+                "bié"
+              ],
+              "gloss": "don’t"
+            },
+            {
+              "kind": "word",
+              "text": "忘",
+              "py": [
+                "wàng"
+              ],
+              "gloss": "forget"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or change"
+            },
+            {
+              "kind": "word",
+              "text": "带",
+              "py": [
+                "dài"
+              ],
+              "gloss": "take, lead (someone)"
+            },
+            {
+              "kind": "word",
+              "text": "雨伞",
+              "py": [
+                "yǔ",
+                "sǎn"
+              ],
+              "gloss": "umbrella"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "水桶",
+          "pinyin": [
+            "shuǐ",
+            "tǒng"
+          ],
+          "meaning": "water bucket",
+          "example": [
+            {
+              "kind": "word",
+              "text": "水桶",
+              "py": [
+                "shuǐ",
+                "tǒng"
+              ],
+              "gloss": "water bucket"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "还",
+              "py": [
+                "hái"
+              ],
+              "gloss": "still, also"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "水",
+              "py": [
+                "shuǐ"
+              ],
+              "gloss": "water"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "py": [
+                "ma"
+              ],
+              "gloss": "makes a yes-or-no question"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
