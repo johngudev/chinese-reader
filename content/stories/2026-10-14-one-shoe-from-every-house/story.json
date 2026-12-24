@@ -15,7 +15,7 @@
       "py": [
         "jiā"
       ],
-      "gloss": "home, family"
+      "gloss": "household"
     },
     {
       "kind": "word",
@@ -39,7 +39,7 @@
       "py": [
         "yì"
       ],
-      "gloss": "one, a"
+      "gloss": "one"
     },
     {
       "kind": "word",
@@ -47,7 +47,7 @@
       "py": [
         "zhī"
       ],
-      "gloss": "one of a pair"
+      "gloss": "measure word for one shoe"
     },
     {
       "kind": "word",
@@ -60,25 +60,33 @@
   ],
   "hsk_level": 4,
   "date": "2026-10-14",
-  "teaser": "Something is stealing shoes in the village, one from every house.",
+  "teaser": "Shoes are disappearing all over the village, but nobody has lost a pair.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "谁",
+          "text": "每",
           "py": [
-            "shéi"
+            "měi"
           ],
-          "gloss": "who"
+          "gloss": "every, each"
         },
         {
           "kind": "word",
-          "text": "拿",
+          "text": "家",
           "py": [
-            "ná"
+            "jiā"
           ],
-          "gloss": "hold, take"
+          "gloss": "household"
+        },
+        {
+          "kind": "word",
+          "text": "丢",
+          "py": [
+            "diū"
+          ],
+          "gloss": "lose, be lost"
         },
         {
           "kind": "word",
@@ -90,20 +98,30 @@
         },
         {
           "kind": "word",
+          "text": "一",
+          "py": [
+            "yì"
+          ],
+          "gloss": "one"
+        },
+        {
+          "kind": "word",
+          "text": "只",
+          "py": [
+            "zhī"
+          ],
+          "gloss": "measure word for one shoe"
+        },
+        {
+          "kind": "word",
           "text": "鞋",
           "py": [
             "xié"
           ],
           "gloss": "shoe"
-        },
-        {
-          "kind": "punct",
-          "text": "？",
-          "py": [],
-          "gloss": ""
         }
       ],
-      "english_title": "The Shoe Thief",
+      "english_title": "One Shoe from Every House",
       "image": "01.webp",
       "lines": [
         [
@@ -195,7 +213,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "word",
@@ -225,7 +243,15 @@
             "py": [
               "jiā"
             ],
-            "gloss": "home, family"
+            "gloss": "household"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -249,7 +275,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -257,7 +283,7 @@
             "py": [
               "zhī"
             ],
-            "gloss": "one of a pair"
+            "gloss": "measure word for one shoe"
           },
           {
             "kind": "punct",
@@ -269,155 +295,11 @@
         [
           {
             "kind": "word",
-            "text": "大家",
+            "text": "我",
             "py": [
-              "dà",
-              "jiā"
+              "wǒ"
             ],
-            "gloss": "everyone"
-          },
-          {
-            "kind": "word",
-            "text": "开始",
-            "py": [
-              "kāi",
-              "shǐ"
-            ],
-            "gloss": "start, begin"
-          },
-          {
-            "kind": "word",
-            "text": "互相",
-            "py": [
-              "hù",
-              "xiāng"
-            ],
-            "gloss": "each other"
-          },
-          {
-            "kind": "word",
-            "text": "怀疑",
-            "py": [
-              "huái",
-              "yí"
-            ],
-            "gloss": "suspect, doubt"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "谁",
-            "py": [
-              "shéi"
-            ],
-            "gloss": "who"
-          },
-          {
-            "kind": "word",
-            "text": "会",
-            "py": [
-              "huì"
-            ],
-            "gloss": "will, be likely to"
-          },
-          {
-            "kind": "word",
-            "text": "只",
-            "py": [
-              "zhǐ"
-            ],
-            "gloss": "only"
-          },
-          {
-            "kind": "word",
-            "text": "拿",
-            "py": [
-              "ná"
-            ],
-            "gloss": "hold, take"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yì"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "只",
-            "py": [
-              "zhī"
-            ],
-            "gloss": "one of a pair"
-          },
-          {
-            "kind": "word",
-            "text": "鞋",
-            "py": [
-              "xié"
-            ],
-            "gloss": "shoe"
-          },
-          {
-            "kind": "word",
-            "text": "呢",
-            "py": [
-              "ne"
-            ],
-            "gloss": "adds a questioning tone"
-          },
-          {
-            "kind": "punct",
-            "text": "？",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "最后",
-            "py": [
-              "zuì",
-              "hòu"
-            ],
-            "gloss": "last, finally"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "大家",
-            "py": [
-              "dà",
-              "jiā"
-            ],
-            "gloss": "everyone"
+            "gloss": "I, me"
           },
           {
             "kind": "word",
@@ -436,14 +318,6 @@
               "shang"
             ],
             "gloss": "evening, night"
-          },
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "all"
           },
           {
             "kind": "word",
@@ -467,26 +341,22 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "看看",
-            "py": [
-              "kàn",
-              "kan"
-            ],
-            "gloss": "take a look"
           },
           {
             "kind": "word",
-            "text": "到底",
+            "text": "看",
             "py": [
-              "dào",
-              "dǐ"
+              "kàn"
             ],
-            "gloss": "after all; (in questions) on earth"
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kan"
+            ],
+            "gloss": "take a look"
           },
           {
             "kind": "word",
@@ -522,19 +392,11 @@
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "的",
             "py": [
-              "le"
+              "de"
             ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "鞋",
-            "py": [
-              "xié"
-            ],
-            "gloss": "shoe"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "punct",
@@ -542,153 +404,16 @@
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "Lately, shoes keep disappearing in our village.\nThe strange thing is that every house loses only one.\nPeople began to suspect each other.\n“Who would take only one shoe?”\nFinally, everyone decided to stay up all night\nto see who on earth was taking them.",
-      "focus": [
-        {
-          "term": "怀疑",
-          "pinyin": [
-            "huái",
-            "yí"
-          ],
-          "meaning": "suspect, doubt",
-          "example": [
-            {
-              "kind": "word",
-              "text": "大家",
-              "py": [
-                "dà",
-                "jiā"
-              ],
-              "gloss": "everyone"
-            },
-            {
-              "kind": "word",
-              "text": "都",
-              "py": [
-                "dōu"
-              ],
-              "gloss": "all"
-            },
-            {
-              "kind": "word",
-              "text": "怀疑",
-              "py": [
-                "huái",
-                "yí"
-              ],
-              "gloss": "suspect, doubt"
-            },
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "互相",
-          "pinyin": [
-            "hù",
-            "xiāng"
-          ],
-          "meaning": "each other",
-          "example": [
-            {
-              "kind": "word",
-              "text": "同学",
-              "py": [
-                "tóng",
-                "xué"
-              ],
-              "gloss": "classmate"
-            },
-            {
-              "kind": "word",
-              "text": "们",
-              "py": [
-                "men"
-              ],
-              "gloss": "makes a word for people plural"
-            },
-            {
-              "kind": "word",
-              "text": "互相",
-              "py": [
-                "hù",
-                "xiāng"
-              ],
-              "gloss": "each other"
-            },
-            {
-              "kind": "word",
-              "text": "帮助",
-              "py": [
-                "bāng",
-                "zhù"
-              ],
-              "gloss": "help"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "大树",
-          "py": [
-            "dà",
-            "shù"
-          ],
-          "gloss": "big tree"
-        },
-        {
-          "kind": "word",
-          "text": "底下",
-          "py": [
-            "dǐ",
-            "xia"
-          ],
-          "gloss": "under, underneath"
-        }
-      ],
-      "english_title": "Under the Tree",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
-            "text": "夜",
+            "text": "半夜",
             "py": [
+              "bàn",
               "yè"
             ],
-            "gloss": "night"
-          },
-          {
-            "kind": "word",
-            "text": "里",
-            "py": [
-              "lǐ"
-            ],
-            "gloss": "in, inside"
+            "gloss": "middle of the night"
           },
           {
             "kind": "word",
@@ -718,7 +443,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -730,12 +455,28 @@
           },
           {
             "kind": "word",
-            "text": "黑猫",
+            "text": "黑色",
             "py": [
               "hēi",
+              "sè"
+            ],
+            "gloss": "black"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
               "māo"
             ],
-            "gloss": "black cat"
+            "gloss": "cat"
           },
           {
             "kind": "word",
@@ -755,20 +496,12 @@
           },
           {
             "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
             "text": "院子",
             "py": [
               "yuàn",
               "zi"
             ],
-            "gloss": "yard, courtyard"
+            "gloss": "courtyard"
           },
           {
             "kind": "punct",
@@ -780,11 +513,11 @@
         [
           {
             "kind": "word",
-            "text": "拿",
+            "text": "叼",
             "py": [
-              "ná"
+              "diāo"
             ],
-            "gloss": "hold, take"
+            "gloss": "carry in the mouth"
           },
           {
             "kind": "word",
@@ -824,7 +557,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -832,7 +565,7 @@
             "py": [
               "zhī"
             ],
-            "gloss": "one of a pair"
+            "gloss": "measure word for one shoe"
           },
           {
             "kind": "word",
@@ -853,12 +586,11 @@
         [
           {
             "kind": "word",
-            "text": "我们",
+            "text": "我",
             "py": [
-              "wǒ",
-              "men"
+              "wǒ"
             ],
-            "gloss": "we, us"
+            "gloss": "I, me"
           },
           {
             "kind": "word",
@@ -866,7 +598,7 @@
             "py": [
               "gēn"
             ],
-            "gloss": "with"
+            "gloss": "follow"
           },
           {
             "kind": "word",
@@ -885,18 +617,12 @@
             "gloss": "it"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
-            "text": "走",
+            "text": "来",
             "py": [
-              "zǒu"
+              "lái"
             ],
-            "gloss": "walk, go"
+            "gloss": "come"
           },
           {
             "kind": "word",
@@ -912,7 +638,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -924,30 +650,45 @@
           },
           {
             "kind": "word",
-            "text": "大树",
+            "text": "大",
             "py": [
-              "dà",
-              "shù"
+              "dà"
             ],
-            "gloss": "big tree"
+            "gloss": "big"
           },
           {
             "kind": "word",
-            "text": "底下",
+            "text": "树",
             "py": [
-              "dǐ",
-              "xia"
+              "shù"
             ],
-            "gloss": "under, underneath"
+            "gloss": "tree"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "below, next"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
         ],
         [
+          {
+            "kind": "word",
+            "text": "发现",
+            "py": [
+              "fā",
+              "xiàn"
+            ],
+            "gloss": "discover, find"
+          },
           {
             "kind": "word",
             "text": "每",
@@ -962,7 +703,7 @@
             "py": [
               "zhī"
             ],
-            "gloss": "one of a pair"
+            "gloss": "measure word for one shoe"
           },
           {
             "kind": "word",
@@ -981,18 +722,12 @@
             "gloss": "in, inside"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "都",
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1016,7 +751,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1053,16 +788,23 @@
           },
           {
             "kind": "word",
-            "text": "小猫",
+            "text": "小",
             "py": [
-              "xiǎo",
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "猫",
+            "py": [
               "māo"
             ],
-            "gloss": "kitten"
+            "gloss": "cat"
           },
           {
             "kind": "punct",
-            "text": "！",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -1070,12 +812,19 @@
         [
           {
             "kind": "word",
-            "text": "第二",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
               "èr"
             ],
-            "gloss": "second"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -1105,7 +854,7 @@
             "py": [
               "jiā"
             ],
-            "gloss": "home, family"
+            "gloss": "household"
           },
           {
             "kind": "word",
@@ -1113,7 +862,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1121,7 +870,7 @@
             "py": [
               "sòng"
             ],
-            "gloss": "give (as a gift)"
+            "gloss": "deliver"
           },
           {
             "kind": "word",
@@ -1153,7 +902,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1161,7 +910,7 @@
             "py": [
               "zhī"
             ],
-            "gloss": "one of a pair"
+            "gloss": "measure word for one shoe"
           },
           {
             "kind": "word",
@@ -1179,65 +928,57 @@
           }
         ]
       ],
-      "translation": "At two in the morning, a black cat ran into the yard\nand took one of my leather shoes.\nWe followed it to the foot of a big tree.\nIn every shoe, a newborn kitten was sleeping!\nThe next day, every house brought the other shoe, too.",
+      "translation": "Lately shoes kept going missing in our village.\nThe strange thing was that each family lost just one.\nI decided to stay up to see who was taking them.\nAt two in the morning a black cat ran into my yard\nand carried off one of my leather shoes in its mouth.\nI followed it to a big tree.\nIn each shoe, a newborn kitten lay asleep.\nThe next day every family brought the other shoe.",
       "focus": [
         {
-          "term": "院子",
+          "term": "半夜",
           "pinyin": [
-            "yuàn",
-            "zi"
+            "bàn",
+            "yè"
           ],
-          "meaning": "yard, courtyard",
+          "meaning": "the middle of the night",
           "example": [
             {
               "kind": "word",
-              "text": "孩子",
+              "text": "他",
               "py": [
-                "hái",
-                "zi"
+                "tā"
               ],
-              "gloss": "child"
+              "gloss": "he, him"
             },
             {
               "kind": "word",
-              "text": "们",
+              "text": "半夜",
               "py": [
-                "men"
+                "bàn",
+                "yè"
               ],
-              "gloss": "makes a word for people plural"
+              "gloss": "middle of the night"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "起来",
               "py": [
-                "zài"
+                "qǐ",
+                "lai"
               ],
-              "gloss": "be at, be in"
+              "gloss": "get up, begin"
             },
             {
               "kind": "word",
-              "text": "院子",
+              "text": "喝",
               "py": [
-                "yuàn",
-                "zi"
+                "hē"
               ],
-              "gloss": "yard, courtyard"
+              "gloss": "drink"
             },
             {
               "kind": "word",
-              "text": "里",
+              "text": "水",
               "py": [
-                "lǐ"
+                "shuǐ"
               ],
-              "gloss": "in, inside"
-            },
-            {
-              "kind": "word",
-              "text": "玩",
-              "py": [
-                "wán"
-              ],
-              "gloss": "play, have fun"
+              "gloss": "water"
             },
             {
               "kind": "punct",
@@ -1248,46 +989,67 @@
           ]
         },
         {
-          "term": "底下",
+          "term": "叼",
           "pinyin": [
-            "dǐ",
-            "xia"
+            "diāo"
           ],
-          "meaning": "under, underneath",
+          "meaning": "to carry in the mouth",
           "example": [
             {
               "kind": "word",
-              "text": "猫",
+              "text": "小",
               "py": [
-                "māo"
+                "xiǎo"
               ],
-              "gloss": "cat"
+              "gloss": "small"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "狗",
               "py": [
-                "zài"
+                "gǒu"
               ],
-              "gloss": "be at, be in"
+              "gloss": "dog"
             },
             {
               "kind": "word",
-              "text": "桌子",
+              "text": "叼",
               "py": [
-                "zhuō",
-                "zi"
+                "diāo"
               ],
-              "gloss": "table, desk"
+              "gloss": "carry in the mouth"
             },
             {
               "kind": "word",
-              "text": "底下",
+              "text": "着",
               "py": [
-                "dǐ",
-                "xia"
+                "zhe"
               ],
-              "gloss": "under, underneath"
+              "gloss": "marks an ongoing state or action"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one"
+            },
+            {
+              "kind": "word",
+              "text": "只",
+              "py": [
+                "zhī"
+              ],
+              "gloss": "measure word for one shoe"
+            },
+            {
+              "kind": "word",
+              "text": "鞋",
+              "py": [
+                "xié"
+              ],
+              "gloss": "shoe"
             },
             {
               "kind": "punct",
