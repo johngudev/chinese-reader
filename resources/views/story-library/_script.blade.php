@@ -17,13 +17,14 @@ document.addEventListener('alpine:init', () => {
 
     const PINYIN_KEY = 'stories.pinyin';
 
-    // The pinyin choice the page opens with. Storage can be blocked
-    // (private windows), so the reader never depends on it.
+    // The pinyin the page opens with: this reader's last choice, if there is
+    // one. Storage can be blocked (private windows), so the reader never
+    // depends on it.
     const openingMode = (cfg) => {
         if (!cfg.remember) return cfg.mode;
         try {
             const kept = localStorage.getItem(PINYIN_KEY);
-            return cfg.modes.includes(kept) ? kept : cfg.mode;
+            return ['none', 'new', 'all'].includes(kept) ? kept : cfg.mode;
         } catch (e) { return cfg.mode; }
     };
 
@@ -143,8 +144,8 @@ document.addEventListener('alpine:init', () => {
 
             root.classList.add('is-measuring');
 
-            // A reader who hides pinyin on screen gets a plain Reading sheet.
-            if (cfg.modes.includes('new')) {
+            // A reader who turned pinyin off gets a plain Reading sheet.
+            if (cfg.remember) {
                 root.querySelectorAll('.sl-sheet-read').forEach((sheet) => {
                     sheet.dataset.pinyin = this.mode === 'none' ? 'none' : 'new';
                 });

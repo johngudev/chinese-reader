@@ -51,13 +51,13 @@
 
     /* The app's white card (rounded-2xl bg-white shadow-sm ring-1 ring-gray-100). */
     .sl .sl-frame { background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 0 0 1px #f3f4f6; padding: 6px 48px 48px; }
-    .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-tools, .sl .sl-crumbs {
+    .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-crumbs {
         display: flex; align-items: center; justify-content: space-between; gap: 9px;
     }
     .sl .sl-crumbs { padding: 0 8px 16px; font-size: 14px; }
     .sl .sl-crumbs a { color: #6b7280; }
     .sl .sl-crumbs a:hover { color: var(--sl-red); }
-    .sl .sl-crumbs button, .sl .sl-tools { font-size: 13px; }
+    .sl .sl-crumbs button { font-size: 13px; }
     .sl .sl-filters, .sl .sl-meta { display: flex; align-items: center; gap: 16px; }
     .sl .sl-meta { font-size: 13px; color: var(--sl-muted); }
 
@@ -103,9 +103,32 @@
 
     .sl .sl-controls { border-bottom: 1px solid var(--sl-line); padding-bottom: 13px; }
     .sl .sl-h2 { font-size: 29px; font-weight: 500; margin: 0; overflow-wrap: anywhere; }
-    .sl .sl-tools select { padding: 6px 8px; font-size: 13px; max-width: 120px; }
 
-    .sl .sl-story { font-size: clamp(20px, 2.15vw, 26px); display: flex; flex-direction: column; gap: 10px; padding: 16px 0 22px; }
+    /* Pinyin for a signed-in reader: Off, New or All. The thumb follows the
+       page's own data-pinyin, so it is right before Alpine starts. */
+    .sl .sl-pick { display: flex; flex-shrink: 0; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #6b7280; }
+    .sl .sl-pick-track { position: relative; display: grid; grid-template-columns: repeat(3, 46px); height: 30px; padding: 3px; border-radius: 15px; background: #e9eaec; }
+    .sl .sl-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #c0392b; transition: transform .2s, background-color .2s; }
+    .sl[data-pinyin="none"] .sl-pick-track::before { background: #6b7280; }
+    .sl[data-pinyin="new"] .sl-pick-track::before { transform: translateX(46px); }
+    .sl[data-pinyin="all"] .sl-pick-track::before { transform: translateX(92px); }
+    .sl .sl-pick-track label { position: relative; display: block; cursor: pointer; }
+    .sl .sl-pick-track input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .sl .sl-pick-track span { display: grid; place-items: center; height: 24px; border-radius: 12px; font-size: 12.5px; letter-spacing: 0; text-transform: none; color: #4b5563; transition: color .2s; }
+    .sl .sl-pick-track input:checked + span { color: #fff; }
+    .sl .sl-pick-track input:focus-visible + span { outline: 2px solid #29665c; outline-offset: 3px; }
+
+    /* Pinyin for a visitor: on or off, as on the generated texts. */
+    .sl .sl-switch { display: inline-flex; flex-shrink: 0; align-items: center; gap: 12px; cursor: pointer; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #6b7280; }
+    .sl .sl-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .sl .sl-switch span { position: relative; width: 44px; height: 24px; border-radius: 12px; background: #d1d5db; transition: background-color .2s; }
+    .sl .sl-switch span::before { content: ""; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .2); transition: transform .2s; }
+    .sl .sl-switch input:checked + span { background: #c0392b; }
+    .sl .sl-switch input:checked + span::before { transform: translateX(20px); }
+    .sl .sl-switch input:focus-visible + span { outline: 2px solid #29665c; outline-offset: 3px; }
+
+    .sl .sl-story { font-size: clamp(20px, 2.3vw, 28px); display: flex; flex-direction: column; gap: 10px; padding: 16px 0 22px; }
+    .sl.sl-page .sl-story .sl-word { padding: 0 .05em; }   /* a little air between words */
     .sl .sl-row { min-height: 1.95em; line-height: 1.32; display: flex; align-items: baseline; flex-wrap: wrap; align-content: center; }
     .sl .sl-row ruby { line-height: 1.15; }
     .sl .sl-row rt { margin: 0 .05em; }
@@ -182,12 +205,9 @@
         .sl .sl-vrow small { display: block; margin: 2px 0; font-size: 12px; }
         .sl .sl-hint { display: none; }
         .sl .sl-story { font-size: 30px; gap: 1px; }
-        .sl .sl-row { display: block; line-height: 2.12; min-height: 1.8em; }
+        .sl .sl-row { display: block; line-height: 2.1; min-height: 1.8em; }
         .sl .sl-row .sl-pun { display: inline; }
-        .sl[data-pinyin="all"] .sl-story .sl-row, .sl[data-pinyin="new"] .sl-story .sl-row { line-height: 2.45; }
         .sl .sl-h2 { font-size: 30px; }
-        .sl .sl-tools { font-size: 12px; }
-        .sl .sl-tools select { max-width: 109px; }
         .sl .sl-end button { padding: 9px 11px; }
         .sl .sl-controls { padding: 12px 0; }
         .sl .sl-crumbs button { padding: 8px; font-size: 12px; }
@@ -203,20 +223,17 @@
         .sl .sl-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 14px; }
         .sl .sl-filters input { grid-column: 1 / -1; width: 100%; }
         .sl .sl-filters select { min-width: 0; padding: 9px 7px; font-size: 13px; }
-        .sl .sl-controls { gap: 4px; flex-wrap: wrap; }
-        .sl .sl-tools { gap: 4px; }
-        .sl .sl-tools select { max-width: 108px; padding: 7px 5px; }
+        .sl .sl-controls { gap: 10px; }
+        .sl .sl-controls .sl-h2 { flex: 1; min-width: 0; }
+        .sl .sl-switch { gap: 9px; }
+        .sl .sl-pick { flex-direction: column; align-items: flex-end; gap: 5px; font-size: 10px; }
+        .sl .sl-pick-track { height: 34px; border-radius: 17px; }   /* taller to tap */
+        .sl .sl-pick-track::before, .sl .sl-pick-track span { height: 28px; border-radius: 14px; }
         .sl .sl-h1 { font-size: 27px; }
         .sl .sl-end { flex-wrap: wrap; }
         .sl .sl-end button { font-size: 13px; padding: 10px; }
         .sl .sl-def { max-height: 45vh; overflow: auto; }
         .sl rt { font-size: .48em; }
-        .sl[data-pinyin="all"] .sl-story .sl-row, .sl[data-pinyin="new"] .sl-story .sl-row { line-height: 2.55; }
-    }
-
-    @media screen and (max-width: 415px) {
-        .sl .sl-tools { font-size: 0; }
-        .sl .sl-controls .sl-h2 { max-width: 63%; }
     }
 
     /* ───────────── print sheets ─────────────

@@ -11,8 +11,8 @@
     $shelfUrl  the shelf, with the filters the reader came from
     $known     the reader's known words, word => true; null for a visitor.
                Read by _tokens, which marks every other word as new
-    $modes     pinyin choices for the selector, value => label
-    $mode      the choice the page opens with
+    $mode      the pinyin the page opens with: "new" = on the words the
+               reader does not know, "none" = nowhere (visitors)
 
     Every chapter is already in the page, so the chapter buttons,
     Back / Next and the arrow keys never ask the server for anything.
@@ -33,7 +33,7 @@
 </x-slot>
 
 <div class="sl sl-page"
-     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode, 'modes' => array_keys($modes), 'remember' => $known !== null]) }})"
+     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode, 'remember' => $known !== null]) }})"
      data-pinyin="{{ $mode }}" :data-pinyin="mode"
      @keydown.window="onKey($event)" @click.window="onClick($event)">
 
@@ -75,13 +75,25 @@
                     <h2 class="sl-h2 sl-cn" lang="zh-Hans" x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>@include('story-library._tokens', ['units' => $chapter['titleUnits'], 'live' => true])</h2>
                 @endforeach
 
-                <label class="sl-tools">Pinyin
-                    <select x-model="mode" aria-label="Pinyin">
-                        @foreach ($modes as $value => $label)
-                            <option value="{{ $value }}" @selected($value === $mode)>{{ $label }}</option>
-                        @endforeach
-                    </select>
-                </label>
+                @if ($known !== null)
+                    <div class="sl-pick" role="radiogroup" aria-labelledby="sl-pick-label">
+                        <span id="sl-pick-label">Pinyin</span>
+                        <div class="sl-pick-track">
+                            @foreach (['none' => 'Off', 'new' => 'New', 'all' => 'All'] as $value => $label)
+                                <label title="{{ ['none' => 'No pinyin', 'new' => 'Pinyin on words you don’t know yet', 'all' => 'Pinyin on every word'][$value] }}">
+                                    <input type="radio" name="pinyin" value="{{ $value }}" x-model="mode" @checked($value === $mode)><span>{{ $label }}</span>
+                                </label>
+                            @endforeach
+                        </div>
+                    </div>
+                @else
+                    {{-- A visitor has no known words, so only on or off: the
+                         same switch as on the generated texts. --}}
+                    <label class="sl-switch">Pinyin
+                        <input type="checkbox" role="switch" @change="mode = $event.target.checked ? 'all' : 'none'">
+                        <span aria-hidden="true"></span>
+                    </label>
+                @endif
             </div>
 
             @foreach ($chapters as $i => $chapter)

@@ -142,9 +142,7 @@ class StoryLibraryController extends Controller
                 'book'     => $this->presenter->book($slug, $story),
                 'shelfUrl' => route('story-library.index', $back),
                 'known'    => $known,
-                'modes'    => $known === null
-                    ? ['none' => 'Hidden', 'all' => 'All words']
-                    : ['new' => 'New words', 'all' => 'All words', 'none' => 'Hidden'],
+                // The pinyin a story opens with: on new words, or none for a visitor.
                 'mode'     => $known === null ? 'none' : 'new',
             ])
             ->withHeaders(self::NO_STORE);

@@ -8,8 +8,8 @@
     For a signed-in reader ($known is set) the words that are new to them are
     red on both, and have pinyin on the Reading sheet too. The second sheet
     ends with a list of those words; fitSheets() in _script leaves the list
-    out when there is no room for it. With pinyin set to Hidden, the Reading
-    sheet prints plain (also fitSheets()).
+    out when there is no room for it. With pinyin off, the Reading sheet
+    prints plain (also fitSheets()).
 
     Always in the page (hidden on screen), so the browser's own Print
     command works as well as the button. Printing never changes what the
