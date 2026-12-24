@@ -38,7 +38,7 @@
   ],
   "hsk_level": 4,
   "date": "2026-09-06",
-  "teaser": "Science lets a city choose its own weather. Now everyone has to agree.",
+  "teaser": "The city can finally choose its own weather. Everyone has a different request.",
   "chapters": [
     {
       "title": [
@@ -52,15 +52,6 @@
         },
         {
           "kind": "word",
-          "text": "什么",
-          "py": [
-            "shén",
-            "me"
-          ],
-          "gloss": "what"
-        },
-        {
-          "kind": "word",
           "text": "天气",
           "py": [
             "tiān",
@@ -69,80 +60,26 @@
           "gloss": "weather"
         },
         {
-          "kind": "punct",
-          "text": "？",
-          "py": [],
-          "gloss": ""
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "城市",
+          "py": [
+            "chéng",
+            "shì"
+          ],
+          "gloss": "city"
         }
       ],
-      "english_title": "What Shall We Have?",
+      "english_title": "The City That Chose Its Weather",
       "image": "01.webp",
       "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "科学",
-            "py": [
-              "kē",
-              "xué"
-            ],
-            "gloss": "science"
-          },
-          {
-            "kind": "word",
-            "text": "发展",
-            "py": [
-              "fā",
-              "zhǎn"
-            ],
-            "gloss": "develop"
-          },
-          {
-            "kind": "word",
-            "text": "得",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a verb to how it is done"
-          },
-          {
-            "kind": "word",
-            "text": "真",
-            "py": [
-              "zhēn"
-            ],
-            "gloss": "really"
-          },
-          {
-            "kind": "word",
-            "text": "快",
-            "py": [
-              "kuài"
-            ],
-            "gloss": "fast, quickly; hurry"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "现在",
-            "py": [
-              "xiàn",
-              "zài"
-            ],
-            "gloss": "now"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
         [
           {
             "kind": "word",
@@ -164,12 +101,20 @@
           },
           {
             "kind": "word",
-            "text": "可以",
+            "text": "现在",
             "py": [
-              "kě",
-              "yǐ"
+              "xiàn",
+              "zài"
             ],
-            "gloss": "can, may"
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
           },
           {
             "kind": "word",
@@ -215,23 +160,6 @@
         [
           {
             "kind": "word",
-            "text": "第一",
-            "py": [
-              "dì",
-              "yī"
-            ],
-            "gloss": "first"
-          },
-          {
-            "kind": "word",
-            "text": "次",
-            "py": [
-              "cì"
-            ],
-            "gloss": "time, occasion"
-          },
-          {
-            "kind": "word",
             "text": "开会",
             "py": [
               "kāi",
@@ -240,62 +168,19 @@
             "gloss": "have a meeting"
           },
           {
+            "kind": "word",
+            "text": "时",
+            "py": [
+              "shí"
+            ],
+            "gloss": "time"
+          },
+          {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
           },
-          {
-            "kind": "word",
-            "text": "大家",
-            "py": [
-              "dà",
-              "jiā"
-            ],
-            "gloss": "everyone"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "意见",
-            "py": [
-              "yì",
-              "jiàn"
-            ],
-            "gloss": "opinion"
-          },
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "all"
-          },
-          {
-            "kind": "word",
-            "text": "不同",
-            "py": [
-              "bù",
-              "tóng"
-            ],
-            "gloss": "different"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
           {
             "kind": "word",
             "text": "孩子",
@@ -336,7 +221,9 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "老人",
@@ -345,14 +232,6 @@
               "rén"
             ],
             "gloss": "old person"
-          },
-          {
-            "kind": "word",
-            "text": "们",
-            "py": [
-              "men"
-            ],
-            "gloss": "makes a word for people plural"
           },
           {
             "kind": "word",
@@ -369,7 +248,7 @@
             "py": [
               "chū"
             ],
-            "gloss": "out"
+            "gloss": "come out"
           },
           {
             "kind": "word",
@@ -410,7 +289,15 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
           },
           {
             "kind": "word",
@@ -423,12 +310,19 @@
           },
           {
             "kind": "word",
-            "text": "天天",
+            "text": "每",
             "py": [
-              "tiān",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -494,187 +388,8 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
-          },
-          {
-            "kind": "word",
-            "text": "没有",
-            "py": [
-              "méi",
-              "yǒu"
-            ],
-            "gloss": "not have, there is no"
-          },
-          {
-            "kind": "word",
-            "text": "结果",
-            "py": [
-              "jié",
-              "guǒ"
-            ],
-            "gloss": "result; as a result"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
           }
-        ]
-      ],
-      "translation": "Science is moving so fast! Now\nour city can choose its own weather.\nAt the first meeting, everyone had a different opinion.\nThe children wanted snow. The old people wanted sun.\nThe umbrella seller wanted rain every day.\nThey discussed it all day without reaching a decision.",
-      "focus": [
-        {
-          "term": "科学",
-          "pinyin": [
-            "kē",
-            "xué"
-          ],
-          "meaning": "science",
-          "example": [
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "word",
-              "text": "对",
-              "py": [
-                "duì"
-              ],
-              "gloss": "to, toward"
-            },
-            {
-              "kind": "word",
-              "text": "科学",
-              "py": [
-                "kē",
-                "xué"
-              ],
-              "gloss": "science"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "感兴趣",
-              "py": [
-                "gǎn",
-                "xìng",
-                "qù"
-              ],
-              "gloss": "be interested"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "不同",
-          "pinyin": [
-            "bù",
-            "tóng"
-          ],
-          "meaning": "different",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我们",
-              "py": [
-                "wǒ",
-                "men"
-              ],
-              "gloss": "we, us"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "爱好",
-              "py": [
-                "ài",
-                "hào"
-              ],
-              "gloss": "hobby, interest"
-            },
-            {
-              "kind": "word",
-              "text": "不同",
-              "py": [
-                "bù",
-                "tóng"
-              ],
-              "gloss": "different"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "都",
-          "py": [
-            "dōu"
-          ],
-          "gloss": "all"
-        },
-        {
-          "kind": "word",
-          "text": "来",
-          "py": [
-            "lái"
-          ],
-          "gloss": "(let me) do, take a turn"
-        },
-        {
-          "kind": "word",
-          "text": "一点儿",
-          "py": [
-            "yì",
-            "diǎn",
-            "r"
-          ],
-          "gloss": "a little"
-        }
-      ],
-      "english_title": "A Little of Everything",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
@@ -684,29 +399,6 @@
               "zhǎng"
             ],
             "gloss": "mayor"
-          },
-          {
-            "kind": "word",
-            "text": "没",
-            "py": [
-              "méi"
-            ],
-            "gloss": "did not, have not"
-          },
-          {
-            "kind": "word",
-            "text": "办法",
-            "py": [
-              "bàn",
-              "fǎ"
-            ],
-            "gloss": "way, idea"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
           },
           {
             "kind": "word",
@@ -730,36 +422,10 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "既然",
-            "py": [
-              "jì",
-              "rán"
-            ],
-            "gloss": "since, now that"
-          },
-          {
-            "kind": "word",
-            "text": "这样",
-            "py": [
-              "zhè",
-              "yàng"
-            ],
-            "gloss": "like this, this way"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -769,7 +435,7 @@
             "py": [
               "nà"
             ],
-            "gloss": "then, in that case"
+            "gloss": "that"
           },
           {
             "kind": "word",
@@ -793,16 +459,7 @@
             "py": [
               "zhǒng"
             ],
-            "gloss": "kind, type"
-          },
-          {
-            "kind": "word",
-            "text": "天气",
-            "py": [
-              "tiān",
-              "qì"
-            ],
-            "gloss": "weather"
+            "gloss": "kind or type"
           },
           {
             "kind": "word",
@@ -810,7 +467,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "all"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -818,7 +475,7 @@
             "py": [
               "lái"
             ],
-            "gloss": "(let me) do, take a turn"
+            "gloss": "come"
           },
           {
             "kind": "word",
@@ -854,12 +511,19 @@
         [
           {
             "kind": "word",
-            "text": "第二",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
               "èr"
             ],
-            "gloss": "second"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -868,12 +532,6 @@
               "tiān"
             ],
             "gloss": "day"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
           },
           {
             "kind": "word",
@@ -890,7 +548,7 @@
             "py": [
               "chū"
             ],
-            "gloss": "out"
+            "gloss": "come out"
           },
           {
             "kind": "word",
@@ -1053,53 +711,18 @@
           },
           {
             "kind": "word",
-            "text": "抬头",
+            "text": "说",
             "py": [
-              "tái",
-              "tóu"
+              "shuō"
             ],
-            "gloss": "look up, raise one’s head"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "天",
-            "py": [
-              "tiān"
-            ],
-            "gloss": "sky"
+            "gloss": "say, speak"
           },
           {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -1171,32 +794,33 @@
           }
         ]
       ],
-      "translation": "The mayor had no choice but to say,\n“In that case, let’s have a little of every kind of weather.”\nThe next day, it was sunny in the morning, rainy at noon and snowy at night.\n“Is everyone happy?” asked the mayor.\nAn old man looked up at the sky.\n“How is this different from before?”",
+      "translation": "Our city can now choose its own weather.\nAt the meeting, the children wanted snow,\nthe older people wanted sunshine,\nand the umbrella sellers wanted rain every day.\nAfter a whole day of discussion,\nthe mayor finally said, “Let’s have a little of each.”\nThe next day brought morning sun, rain at noon and snow that evening.\n“Is everyone happy?” asked the mayor.\nAn old man replied, “How’s this different from before?”",
       "focus": [
         {
-          "term": "既然",
+          "term": "市长",
           "pinyin": [
-            "jì",
-            "rán"
+            "shì",
+            "zhǎng"
           ],
-          "meaning": "since, now that",
+          "meaning": "mayor",
           "example": [
             {
               "kind": "word",
-              "text": "既然",
+              "text": "市长",
               "py": [
-                "jì",
-                "rán"
+                "shì",
+                "zhǎng"
               ],
-              "gloss": "since, now that"
+              "gloss": "mayor"
             },
             {
               "kind": "word",
-              "text": "你",
+              "text": "今天",
               "py": [
-                "nǐ"
+                "jīn",
+                "tiān"
               ],
-              "gloss": "you"
+              "gloss": "today"
             },
             {
               "kind": "word",
@@ -1208,65 +832,21 @@
             },
             {
               "kind": "word",
-              "text": "了",
+              "text": "我们",
               "py": [
-                "le"
+                "wǒ",
+                "men"
               ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
+              "gloss": "we, us"
             },
             {
               "kind": "word",
-              "text": "就",
+              "text": "学校",
               "py": [
-                "jiù"
+                "xué",
+                "xiào"
               ],
-              "gloss": "then, right away"
-            },
-            {
-              "kind": "word",
-              "text": "吃",
-              "py": [
-                "chī"
-              ],
-              "gloss": "eat"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "word",
-              "text": "饭",
-              "py": [
-                "fàn"
-              ],
-              "gloss": "meal, food"
-            },
-            {
-              "kind": "word",
-              "text": "再",
-              "py": [
-                "zài"
-              ],
-              "gloss": "and then"
-            },
-            {
-              "kind": "word",
-              "text": "走",
-              "py": [
-                "zǒu"
-              ],
-              "gloss": "leave"
+              "gloss": "school"
             },
             {
               "kind": "punct",
@@ -1277,74 +857,52 @@
           ]
         },
         {
-          "term": "区别",
+          "term": "下雪",
           "pinyin": [
-            "qū",
-            "bié"
+            "xià",
+            "xuě"
           ],
-          "meaning": "difference",
+          "meaning": "to snow",
           "example": [
             {
               "kind": "word",
-              "text": "这",
+              "text": "这里",
               "py": [
-                "zhè"
+                "zhè",
+                "lǐ"
               ],
-              "gloss": "this"
+              "gloss": "here"
             },
             {
               "kind": "word",
-              "text": "两",
+              "text": "冬天",
               "py": [
-                "liǎng"
+                "dōng",
+                "tiān"
               ],
-              "gloss": "two"
+              "gloss": "winter"
             },
             {
               "kind": "word",
-              "text": "个",
+              "text": "常常",
               "py": [
-                "ge"
+                "cháng",
+                "cháng"
               ],
-              "gloss": "general measure word"
+              "gloss": "often"
             },
             {
               "kind": "word",
-              "text": "字",
+              "text": "下雪",
               "py": [
-                "zì"
+                "xià",
+                "xuě"
               ],
-              "gloss": "character, written word"
-            },
-            {
-              "kind": "word",
-              "text": "有",
-              "py": [
-                "yǒu"
-              ],
-              "gloss": "have, there is"
-            },
-            {
-              "kind": "word",
-              "text": "什么",
-              "py": [
-                "shén",
-                "me"
-              ],
-              "gloss": "what"
-            },
-            {
-              "kind": "word",
-              "text": "区别",
-              "py": [
-                "qū",
-                "bié"
-              ],
-              "gloss": "difference"
+              "gloss": "snow (fall)"
             },
             {
               "kind": "punct",
-              "text": "？",
+              "text": "。",
               "py": [],
               "gloss": ""
             }
