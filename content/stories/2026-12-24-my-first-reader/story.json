@@ -1,0 +1,566 @@
+{
+  "english_title": "My First Reader",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "particle marking possession or attributes"
+    },
+    {
+      "kind": "word",
+      "text": "第一",
+      "py": [
+        "dì",
+        "yī"
+      ],
+      "gloss": "first"
+    },
+    {
+      "kind": "word",
+      "text": "本",
+      "py": [
+        "běn"
+      ],
+      "gloss": "measure word for books and notebooks"
+    },
+    {
+      "kind": "word",
+      "text": "书",
+      "py": [
+        "shū"
+      ],
+      "gloss": "book"
+    }
+  ],
+  "date": "2026-12-24",
+  "hsk_level": 1,
+  "teaser": "The first customer for a new writer’s book wants ten copies.",
+  "chapters": [
+    {
+      "english_title": "My First Reader",
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "particle marking possession or attributes"
+        },
+        {
+          "kind": "word",
+          "text": "第一",
+          "py": [
+            "dì",
+            "yī"
+          ],
+          "gloss": "first"
+        },
+        {
+          "kind": "word",
+          "text": "本",
+          "py": [
+            "běn"
+          ],
+          "gloss": "measure word for books and notebooks"
+        },
+        {
+          "kind": "word",
+          "text": "书",
+          "py": [
+            "shū"
+          ],
+          "gloss": "book"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "书店",
+            "py": [
+              "shū",
+              "diàn"
+            ],
+            "gloss": "bookstore"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "第一",
+            "py": [
+              "dì",
+              "yī"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books and notebooks"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books and notebooks"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books and notebooks"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have"
+          },
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "朋友",
+            "py": [
+              "péng",
+              "you"
+            ],
+            "gloss": "friend"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books and notebooks"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "My first book went on sale at the bookstore today. Mom bought ten copies. “What do you need ten books for?” I asked. “I have nine friends,” she said. “I want one too!”",
+      "focus": [
+        {
+          "term": "第一",
+          "pinyin": [
+            "dì",
+            "yī"
+          ],
+          "meaning": "first",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "第一",
+              "py": [
+                "dì",
+                "yī"
+              ],
+              "gloss": "first"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "py": [
+                "ge"
+              ],
+              "gloss": "general measure word"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "啊",
+          "pinyin": [
+            "a"
+          ],
+          "meaning": "adds emphasis",
+          "example": [
+            {
+              "kind": "word",
+              "text": "真",
+              "py": [
+                "zhēn"
+              ],
+              "gloss": "really"
+            },
+            {
+              "kind": "word",
+              "text": "好",
+              "py": [
+                "hǎo"
+              ],
+              "gloss": "good"
+            },
+            {
+              "kind": "word",
+              "text": "啊",
+              "py": [
+                "a"
+              ],
+              "gloss": "adds emphasis"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
