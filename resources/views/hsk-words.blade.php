@@ -10,8 +10,8 @@
 
     $levels  [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
 
-    Every change shows at once and is then saved in the background by save()
-    in the script. A save that fails goes unnoticed for now.
+    Changes show immediately. queueSave() groups the next 300 ms of edits
+    into one background request. A save that fails goes unnoticed for now.
 
     Styles are kept in the page (all under .hw), so it works without
     running `npm run build`.
@@ -122,7 +122,8 @@
         .hw-credit a { text-decoration: underline; }
     </style>
 
-    <div class="hw" x-data="hskWords({ levels: @js($levels) })">
+    <div class="hw" x-data="hskWords({ levels: @js($levels) })"
+         @pagehide.window="flushChanges()">
         <div class="hw-card">
 
             <div class="hw-row" role="group" aria-label="HSK level">
@@ -272,6 +273,11 @@
             }));
 
             const loaded = {};   // word => details, so a word loads once
+
+            // One batch per page, shared by the tiles, popup, Mark all and
+            // Undo. These bookkeeping values never need to trigger a redraw.
+            let pendingChanges = {};
+            let saveTimer = null;
             let root;            // the page's element, set in init()
 
             return {
@@ -325,13 +331,35 @@
                     this.undo = null;
                     if (word.status === status) return;
                     word.status = status;
-                    this.save({ [word.word]: status });
+                    this.queueSave({ [word.word]: status });
                 },
 
-                // Send changed words to the server: { word: status, ... }.
-                save(changes) {
+                queueSave(changes) {
+                    // The latest selection wins for each word in this batch.
+                    Object.assign(pendingChanges, changes);
+
+                    // Only the first click starts the clock. Further clicks
+                    // never postpone the save, even during continuous editing.
+                    if (saveTimer === null) {
+                        saveTimer = setTimeout(() => this.flushChanges(), 300);
+                    }
+                },
+
+                flushChanges() {
+                    // Leaving the page can end the window early. Cancel the
+                    // timer so the same batch cannot be sent a second time.
+                    if (saveTimer === null) return;
+                    clearTimeout(saveTimer);
+                    saveTimer = null;
+
+                    // Hand off this batch. The next click opens a new window.
+                    const changes = pendingChanges;
+                    pendingChanges = {};
+                    if (!Object.keys(changes).length) return;
+
                     fetch('/hsk-words', {
                         method: 'POST',
+                        keepalive: true, // Allow a batch to finish during navigation.
                         headers: {
                             'Content-Type': 'application/json',
                             'Accept': 'application/json',
@@ -424,7 +452,7 @@
                     });
 
                     this.undo = this.undo ? null : before;
-                    this.save(changes);
+                    this.queueSave(changes);
                 },
             };
             });

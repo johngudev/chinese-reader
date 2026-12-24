@@ -6,6 +6,7 @@ use App\Services\HskVocabularyService;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\QueryException;
+use Illuminate\Support\Facades\DB;
 
 /**
  * One user's Chinese words: one row per user, with a plain list of words in
@@ -87,20 +88,49 @@ class UserChineseWordsList extends Model
      */
     public static function saveStatuses(User $user, array $statuses): void
     {
-        $list = self::fillFromCharacters($user) ?? $user->wordsList()->make();
+        $list = DB::transaction(function () use ($user, $statuses) {
+            // Both JSON arrays belong to one row. Read it under lock so a
+            // second request for this user merges into the first one's edits.
+            // $user->wordsList (the cached relation) could already be stale.
+            $list = $user->wordsList()->lockForUpdate()->first();
 
-        $changed = array_map('strval', array_keys($statuses));
+            if (! $list) {
+                // A first edit is allowed even without any saved characters.
+                // Seed once, then apply the reader's explicit choices below.
+                try {
+                    $list = $user->wordsList()->create([
+                        'known_words' => self::wordsFromCharacters($user),
+                        'learning_words' => [],
+                    ]);
+                } catch (QueryException $e) {
+                    // Another request may have created the unique user_id
+                    // while we were starting. Lock its row and keep its edits.
+                    if ($e->getCode() !== '23000') {
+                        throw $e;
+                    }
+                    $list = $user->wordsList()->lockForUpdate()->first() ?? throw $e;
+                }
+            }
 
-        foreach (['known', 'learning'] as $status) {
-            $column = $status.'_words';
+            // Remove each changed word from both lists before adding it to
+            // its destination. An unknown word stays out of both lists.
+            $changed = array_map('strval', array_keys($statuses));
 
-            $list->$column = array_merge(
-                array_values(array_diff($list->$column ?? [], $changed)),
-                array_map('strval', array_keys($statuses, $status, true)),
-            );
-        }
+            foreach (['known', 'learning'] as $status) {
+                $column = $status.'_words';
 
-        $list->save();
+                $list->$column = array_merge(
+                    array_values(array_diff($list->$column ?? [], $changed)),
+                    array_map('strval', array_keys($statuses, $status, true)),
+                );
+            }
+
+            $list->save();
+
+            return $list;
+        }, 3); // Retry a deadlock, e.g. two simultaneous first saves.
+
+        // Only cache the result once the transaction has succeeded.
         $user->setRelation('wordsList', $list);
     }
 }
