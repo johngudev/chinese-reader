@@ -18,6 +18,9 @@ use InvalidArgumentException;
  */
 final class HskVocabularyService
 {
+    /** @var array<string, list<string>> word => its characters, filled as words are looked up. */
+    private static array $charactersOf = [];
+
     /** Words introduced at a single level, not cumulative. */
     public function wordsForLevel(int|string $level): array
     {
@@ -52,7 +55,8 @@ final class HskVocabularyService
 
         foreach (self::WORDS_BY_LEVEL as $level => $words) {
             foreach ($words as $word) {
-                foreach (preg_split('//u', $word, -1, PREG_SPLIT_NO_EMPTY) as $character) {
+                // Split each word once, however many users are looked up.
+                foreach (self::$charactersOf[$word] ??= mb_str_split($word) as $character) {
                     if (!isset($known[$character])) {
                         continue 2;
                     }

@@ -5,6 +5,7 @@ namespace App\Models;
 use App\Services\HskVocabularyService;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\QueryException;
 
 /**
  * One user's Chinese words: one row per user, with a plain list of words in
@@ -44,7 +45,7 @@ class UserChineseWordsList extends Model
      */
     public static function fillFromCharacters(User $user, bool $refresh = false): ?self
     {
-        $list = $user->wordsList()->first();
+        $list = $user->wordsList;
 
         if ($list && ! $refresh) {
             return $list;
@@ -58,9 +59,20 @@ class UserChineseWordsList extends Model
             return null;
         }
 
-        return $user->wordsList()->updateOrCreate([], [
-            'known_words'    => $words,
-            'learning_words' => [],
-        ]);
+        $list ??= $user->wordsList()->make();
+
+        try {
+            $list->fill(['known_words' => $words, 'learning_words' => []])->save();
+        } catch (QueryException $e) {
+            // Another page view made this user's row a moment ago: use that.
+            if ($e->getCode() !== '23000') {
+                throw $e;
+            }
+            $list = $user->wordsList()->firstOrFail();
+        }
+
+        $user->setRelation('wordsList', $list);
+
+        return $list;
     }
 }

@@ -5,10 +5,12 @@ namespace App\Console\Commands;
 use App\Models\User;
 use App\Models\UserChineseWordsList;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\DB;
 
 /**
  * Starts every user's Chinese words list from their saved characters.
- * Safe to run again: users who already have a list are left alone.
+ * Safe to stop and to run again: users who already have a list are left
+ * alone, and each group of 100 users is saved as it is finished.
  */
 class FillWordsLists extends Command
 {
@@ -42,8 +44,15 @@ class FillWordsLists extends Command
 
         $filled = $kept = $empty = 0;
 
-        $users->with(['charactersList', 'wordsList'])->chunkById(200, function ($chunk) use ($dryRun, $refresh, &$filled, &$kept, &$empty) {
-            foreach ($chunk as $user) {
+        // One line per user when looking closely (--user or -v), else a bar.
+        $lines = $this->option('user') !== null || $this->output->isVerbose();
+        $bar   = $lines ? null : $this->output->createProgressBar($users->count());
+
+        // One save to disk per group instead of one per user: much faster.
+        $fillGroup = function ($group) use ($dryRun, $refresh, $lines, $bar, &$filled, &$kept, &$empty) {
+            foreach ($group as $user) {
+                $bar?->advance();
+
                 if ($user->wordsList && ! $refresh) {
                     $kept++;
                     continue;
@@ -60,15 +69,18 @@ class FillWordsLists extends Command
 
                 $filled++;
 
-                // One line per user, only when looking closely.
-                if ($dryRun || $this->option('user') !== null || $this->output->isVerbose()) {
+                if ($lines) {
                     $characters = count($user->charactersList?->characters_list ?? []);
                     $this->line("User {$user->id}: {$characters} characters -> ".count($words).' known words');
                 }
             }
-        });
+        };
 
-        $this->newLine();
+        $users->with(['charactersList', 'wordsList'])
+            ->chunkById(100, fn ($group) => DB::transaction(fn () => $fillGroup($group)));
+
+        $bar?->finish();
+        $this->newLine(2);
         $this->info($dryRun ? 'Dry run: nothing was saved.' : 'Done.');
         $this->table(['Users', ''], [
             [$dryRun ? 'Would be filled' : 'Filled', $filled],

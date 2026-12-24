@@ -9,7 +9,6 @@ use Illuminate\Notifications\Notifiable;
 use Laravel\Sanctum\HasApiTokens;
 use App\Models\UserCharactersList;
 use App\Models\UserChineseWordsList;
-use App\Services\HskVocabularyService;
 use Laravel\Cashier\Billable;
 
 class User extends Authenticatable
@@ -92,18 +91,17 @@ class User extends Authenticatable
      * This user's HSK words, as word => 'known' or 'learning'. A word that
      * is not in the array is unknown.
      *
-     * For now this is worked out from the saved characters: an HSK word is
-     * known when every character in it is on the user's list. Later it will
-     * read the user's own HSK words from the database instead.
+     * Read from the user's Chinese words list. A user without one (a new
+     * sign-up) gets it here, started from their saved characters.
      *
      * @return array<string, string>
      */
     public function hskWordStatuses(): array
     {
-        $characters = $this->charactersList?->characters_list ?? [];
-        $known      = app(HskVocabularyService::class)->eligibleWords($characters);
+        $list = UserChineseWordsList::fillFromCharacters($this);
 
-        return array_fill_keys($known, 'known');
+        return array_fill_keys($list?->known_words ?? [], 'known')
+             + array_fill_keys($list?->learning_words ?? [], 'learning');
     }
 
     /**
