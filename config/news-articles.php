@@ -27,7 +27,9 @@ return [
     */
 
     // Master switch. Off = the routes answer 404 and the nav links are hidden.
-    'enabled' => (bool) env('NEWS_ARTICLES_ENABLED', true),
+    // Off for now (December 2026); the articles stay in the folder below. To
+    // bring News back, change false to true.
+    'enabled' => (bool) env('NEWS_ARTICLES_ENABLED', false),
 
     // The folder that holds one sub-folder per article. Outside the public
     // web root; pictures are served through News's own route.

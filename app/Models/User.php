@@ -8,6 +8,7 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Laravel\Sanctum\HasApiTokens;
 use App\Models\UserCharactersList;
+use App\Models\UserChineseWordsList;
 use App\Services\HskVocabularyService;
 use Laravel\Cashier\Billable;
 
@@ -58,6 +59,16 @@ class User extends Authenticatable
     public function charactersList()
     {
         return $this->hasOne(UserCharactersList::class);
+    }
+
+    /**
+     * Get the Chinese words list (known and learning words) of the user.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasOne
+     */
+    public function wordsList()
+    {
+        return $this->hasOne(UserChineseWordsList::class);
     }
 
     /**
