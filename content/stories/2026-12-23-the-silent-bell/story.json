@@ -1,0 +1,954 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Silent Bell",
+  "title": [
+    {
+      "kind": "word",
+      "text": "不",
+      "py": [
+        "bù"
+      ],
+      "gloss": "not"
+    },
+    {
+      "kind": "word",
+      "text": "响",
+      "py": [
+        "xiǎng"
+      ],
+      "gloss": "ring, sound"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "铃",
+      "py": [
+        "líng"
+      ],
+      "gloss": "bell"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "A newly married couple hear nothing at the door.",
+  "chapters": [
+    {
+      "english_title": "The Silent Bell",
+      "title": [
+        {
+          "kind": "word",
+          "text": "不",
+          "py": [
+            "bù"
+          ],
+          "gloss": "not"
+        },
+        {
+          "kind": "word",
+          "text": "响",
+          "py": [
+            "xiǎng"
+          ],
+          "gloss": "ring, sound"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "铃",
+          "py": [
+            "líng"
+          ],
+          "gloss": "bell"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "结婚",
+            "py": [
+              "jié",
+              "hūn"
+            ],
+            "gloss": "get married"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小",
+            "py": [
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "铃",
+            "py": [
+              "líng"
+            ],
+            "gloss": "bell"
+          },
+          {
+            "kind": "word",
+            "text": "挂",
+            "py": [
+              "guà"
+            ],
+            "gloss": "hang"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway, entrance"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "铃",
+            "py": [
+              "líng"
+            ],
+            "gloss": "bell"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "响",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "ring, sound"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "最近",
+            "py": [
+              "zuì",
+              "jìn"
+            ],
+            "gloss": "recently"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "常常",
+            "py": [
+              "cháng",
+              "cháng"
+            ],
+            "gloss": "often"
+          },
+          {
+            "kind": "word",
+            "text": "听",
+            "py": [
+              "tīng"
+            ],
+            "gloss": "listen"
+          },
+          {
+            "kind": "word",
+            "text": "不见",
+            "py": [
+              "bú",
+              "jiàn"
+            ],
+            "gloss": "disappear, be gone"
+          },
+          {
+            "kind": "word",
+            "text": "铃",
+            "py": [
+              "líng"
+            ],
+            "gloss": "bell"
+          },
+          {
+            "kind": "word",
+            "text": "声",
+            "py": [
+              "shēng"
+            ],
+            "gloss": "measure word for a spoken sound"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "以为",
+            "py": [
+              "yǐ",
+              "wéi"
+            ],
+            "gloss": "think (wrongly)"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "耳朵",
+            "py": [
+              "ěr",
+              "duo"
+            ],
+            "gloss": "ear"
+          },
+          {
+            "kind": "word",
+            "text": "出",
+            "py": [
+              "chū"
+            ],
+            "gloss": "out"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "问题",
+            "py": [
+              "wèn",
+              "tí"
+            ],
+            "gloss": "question"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "专门",
+            "py": [
+              "zhuān",
+              "mén"
+            ],
+            "gloss": "specially"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "医院",
+            "py": [
+              "yī",
+              "yuàn"
+            ],
+            "gloss": "hospital"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do, make"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "检查",
+            "py": [
+              "jiǎn",
+              "chá"
+            ],
+            "gloss": "to examine"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "医生",
+            "py": [
+              "yī",
+              "shēng"
+            ],
+            "gloss": "doctor"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "word",
+            "text": "一切",
+            "py": [
+              "yí",
+              "qiè"
+            ],
+            "gloss": "everything"
+          },
+          {
+            "kind": "word",
+            "text": "正常",
+            "py": [
+              "zhèng",
+              "cháng"
+            ],
+            "gloss": "normal"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "提前",
+            "py": [
+              "tí",
+              "qián"
+            ],
+            "gloss": "ahead of time"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "发现",
+            "py": [
+              "fā",
+              "xiàn"
+            ],
+            "gloss": "discover, find"
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter, into"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "先",
+            "py": [
+              "xiān"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
+              "yòng"
+            ],
+            "gloss": "use, with"
+          },
+          {
+            "kind": "word",
+            "text": "手",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "hand"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "铃",
+            "py": [
+              "líng"
+            ],
+            "gloss": "bell"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "夜班",
+            "py": [
+              "yè",
+              "bān"
+            ],
+            "gloss": "night shift"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "醒",
+            "py": [
+              "xǐng"
+            ],
+            "gloss": "wake up, be awake"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "On our wedding day I hung a small bell by the door. Every day it told me when my wife came home.\nLately I often couldn’t hear it. I thought something was wrong with my ears. I even got them checked. The doctor said everything was normal.\nToday I got home early and saw my wife hold the bell still before she came in.\n“You’re working nights,” she said. “I didn’t want to wake you.”",
+      "focus": [
+        {
+          "term": "铃",
+          "pinyin": [
+            "líng"
+          ],
+          "meaning": "bell",
+          "example": [
+            {
+              "kind": "word",
+              "text": "门口",
+              "py": [
+                "mén",
+                "kǒu"
+              ],
+              "gloss": "doorway, entrance"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yí"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "py": [
+                "ge"
+              ],
+              "gloss": "general measure word"
+            },
+            {
+              "kind": "word",
+              "text": "小",
+              "py": [
+                "xiǎo"
+              ],
+              "gloss": "small"
+            },
+            {
+              "kind": "word",
+              "text": "铃",
+              "py": [
+                "líng"
+              ],
+              "gloss": "bell"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "夜班",
+          "pinyin": [
+            "yè",
+            "bān"
+          ],
+          "meaning": "night shift",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on, up"
+            },
+            {
+              "kind": "word",
+              "text": "夜班",
+              "py": [
+                "yè",
+                "bān"
+              ],
+              "gloss": "night shift"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
