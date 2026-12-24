@@ -16,7 +16,7 @@
       "py": [
         "de"
       ],
-      "gloss": "links a description to a noun"
+      "gloss": "links a modifier or owner to a noun"
     },
     {
       "kind": "word",
@@ -46,50 +46,54 @@
   ],
   "hsk_level": 3,
   "date": "2026-08-06",
-  "teaser": "Every watermelon seller says his melons are the sweetest. One old man says the opposite.",
+  "teaser": "A melon seller puts up a sign that seems certain to drive customers away.",
   "chapters": [
     {
+      "english_title": "Not Sweet Today",
       "title": [
         {
           "kind": "word",
-          "text": "谁",
+          "text": "今天",
           "py": [
-            "shéi"
+            "jīn",
+            "tiān"
           ],
-          "gloss": "who"
+          "gloss": "today"
         },
         {
           "kind": "word",
-          "text": "会",
+          "text": "的",
           "py": [
-            "huì"
+            "de"
           ],
-          "gloss": "will, be likely to"
+          "gloss": "links a modifier or owner to a noun"
         },
         {
           "kind": "word",
-          "text": "买",
+          "text": "西瓜",
           "py": [
-            "mǎi"
+            "xī",
+            "guā"
           ],
-          "gloss": "buy"
+          "gloss": "watermelon"
         },
         {
           "kind": "word",
-          "text": "呢",
+          "text": "不",
           "py": [
-            "ne"
+            "bù"
           ],
-          "gloss": "adds a questioning tone"
+          "gloss": "not"
         },
         {
-          "kind": "punct",
-          "text": "？",
-          "py": [],
-          "gloss": ""
+          "kind": "word",
+          "text": "甜",
+          "py": [
+            "tián"
+          ],
+          "gloss": "sweet"
         }
       ],
-      "english_title": "Who Will Buy Them?",
       "image": "01.webp",
       "lines": [
         [
@@ -105,26 +109,9 @@
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
-          },
-          {
-            "kind": "word",
-            "text": "有",
-            "py": [
-              "yǒu"
-            ],
-            "gloss": "have, there is"
-          },
-          {
-            "kind": "word",
-            "text": "很多",
-            "py": [
-              "hěn",
-              "duō"
-            ],
-            "gloss": "many, a lot of"
+            "gloss": "on, above"
           },
           {
             "kind": "word",
@@ -149,7 +136,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -160,29 +147,12 @@
             "gloss": "person, people"
           },
           {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "他们",
-            "py": [
-              "tā",
-              "men"
-            ],
-            "gloss": "they, them"
-          },
-          {
             "kind": "word",
             "text": "都",
             "py": [
               "dōu"
             ],
-            "gloss": "all"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -190,27 +160,16 @@
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
+            "gloss": "say, tell"
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "自己",
             "py": [
-              "wǒ"
+              "zì",
+              "jǐ"
             ],
-            "gloss": "I, me"
+            "gloss": "oneself, by oneself"
           },
           {
             "kind": "word",
@@ -218,7 +177,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -247,13 +206,7 @@
           },
           {
             "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -274,7 +227,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -295,27 +248,28 @@
           },
           {
             "kind": "word",
-            "text": "在",
+            "text": "的",
             "py": [
-              "zài"
+              "de"
             ],
-            "gloss": "be at, be in"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
-            "text": "纸",
+            "text": "牌子",
             "py": [
-              "zhǐ"
+              "pái",
+              "zi"
             ],
-            "gloss": "paper"
+            "gloss": "sign, board"
           },
           {
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
+            "gloss": "on, above"
           },
           {
             "kind": "word",
@@ -362,7 +316,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -421,46 +375,6 @@
           },
           {
             "kind": "word",
-            "text": "觉得",
-            "py": [
-              "jué",
-              "de"
-            ],
-            "gloss": "think, feel"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "奇怪",
-            "py": [
-              "qí",
-              "guài"
-            ],
-            "gloss": "strange"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "就",
-            "py": [
-              "jiù"
-            ],
-            "gloss": "then, right away"
-          },
-          {
-            "kind": "word",
             "text": "问",
             "py": [
               "wèn"
@@ -480,9 +394,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -499,12 +411,12 @@
           },
           {
             "kind": "word",
-            "text": "这么",
+            "text": "这样",
             "py": [
               "zhè",
-              "me"
+              "yàng"
             ],
-            "gloss": "so, like this"
+            "gloss": "like this, this way"
           },
           {
             "kind": "word",
@@ -530,11 +442,19 @@
           },
           {
             "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still"
+          },
+          {
+            "kind": "word",
             "text": "会",
             "py": [
               "huì"
             ],
-            "gloss": "will, be likely to"
+            "gloss": "will"
           },
           {
             "kind": "word",
@@ -550,7 +470,7 @@
             "py": [
               "ne"
             ],
-            "gloss": "adds a questioning tone"
+            "gloss": "softens a question"
           },
           {
             "kind": "punct",
@@ -564,160 +484,15 @@
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "There are many people selling watermelons on the street.\nThey all say, “My watermelons are the sweetest!”\nOnly one old man has written on a piece of paper,\n“Today’s watermelons aren’t very sweet.”\nI found that strange, so I asked him,\n“If you write that, who will buy them?”",
-      "focus": [
-        {
-          "term": "西瓜",
-          "pinyin": [
-            "xī",
-            "guā"
-          ],
-          "meaning": "watermelon",
-          "example": [
-            {
-              "kind": "word",
-              "text": "夏天",
-              "py": [
-                "xià",
-                "tiān"
-              ],
-              "gloss": "summer"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "喜欢",
-              "py": [
-                "xǐ",
-                "huan"
-              ],
-              "gloss": "like"
-            },
-            {
-              "kind": "word",
-              "text": "吃",
-              "py": [
-                "chī"
-              ],
-              "gloss": "eat"
-            },
-            {
-              "kind": "word",
-              "text": "西瓜",
-              "py": [
-                "xī",
-                "guā"
-              ],
-              "gloss": "watermelon"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "甜",
-          "pinyin": [
-            "tián"
-          ],
-          "meaning": "sweet",
-          "example": [
-            {
-              "kind": "word",
-              "text": "这个",
-              "py": [
-                "zhè",
-                "ge"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "苹果",
-              "py": [
-                "píng",
-                "guǒ"
-              ],
-              "gloss": "apple"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "甜",
-              "py": [
-                "tián"
-              ],
-              "gloss": "sweet"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "今天",
-          "py": [
-            "jīn",
-            "tiān"
-          ],
-          "gloss": "today"
-        },
-        {
-          "kind": "word",
-          "text": "很",
-          "py": [
-            "hěn"
-          ],
-          "gloss": "very"
-        },
-        {
-          "kind": "word",
-          "text": "甜",
-          "py": [
-            "tián"
-          ],
-          "gloss": "sweet"
-        }
-      ],
-      "english_title": "Sweet Today",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
-            "text": "老人",
+            "text": "他",
             "py": [
-              "lǎo",
-              "rén"
+              "tā"
             ],
-            "gloss": "old person"
+            "gloss": "he, him"
           },
           {
             "kind": "word",
@@ -725,7 +500,7 @@
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
+            "gloss": "say, tell"
           },
           {
             "kind": "punct",
@@ -761,7 +536,7 @@
             "py": [
               "jiù"
             ],
-            "gloss": "just, exactly"
+            "gloss": "then, right away"
           },
           {
             "kind": "word",
@@ -803,12 +578,19 @@
         [
           {
             "kind": "word",
-            "text": "第二",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
               "èr"
             ],
-            "gloss": "second"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -826,78 +608,19 @@
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "很",
             "py": [
-              "wǒ"
+              "hěn"
             ],
-            "gloss": "I, me"
+            "gloss": "very"
           },
           {
             "kind": "word",
-            "text": "又",
+            "text": "多",
             "py": [
-              "yòu"
-            ],
-            "gloss": "again"
-          },
-          {
-            "kind": "word",
-            "text": "看见",
-            "py": [
-              "kàn",
-              "jiàn"
-            ],
-            "gloss": "see"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "那",
-            "py": [
-              "nà"
-            ],
-            "gloss": "that"
-          },
-          {
-            "kind": "word",
-            "text": "位",
-            "py": [
-              "wèi"
-            ],
-            "gloss": "measure word for people (polite)"
-          },
-          {
-            "kind": "word",
-            "text": "老人",
-            "py": [
-              "lǎo",
-              "rén"
-            ],
-            "gloss": "old person"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "很多",
-            "py": [
-              "hěn",
               "duō"
             ],
-            "gloss": "many, a lot of"
+            "gloss": "many, much"
           },
           {
             "kind": "word",
@@ -909,19 +632,11 @@
           },
           {
             "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "all"
-          },
-          {
-            "kind": "word",
             "text": "在",
             "py": [
               "zài"
             ],
-            "gloss": "be at, be in"
+            "gloss": "at, in"
           },
           {
             "kind": "word",
@@ -942,20 +657,12 @@
           },
           {
             "kind": "word",
-            "text": "买",
+            "text": "排队",
             "py": [
-              "mǎi"
+              "pái",
+              "duì"
             ],
-            "gloss": "buy"
-          },
-          {
-            "kind": "word",
-            "text": "西瓜",
-            "py": [
-              "xī",
-              "guā"
-            ],
-            "gloss": "watermelon"
+            "gloss": "stand in line"
           },
           {
             "kind": "punct",
@@ -967,73 +674,53 @@
         [
           {
             "kind": "word",
-            "text": "我",
+            "text": "牌子",
             "py": [
-              "wǒ"
+              "pái",
+              "zi"
             ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "纸",
-            "py": [
-              "zhǐ"
-            ],
-            "gloss": "paper"
+            "gloss": "sign, board"
           },
           {
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
+            "gloss": "on, above"
           },
           {
             "kind": "word",
-            "text": "写",
+            "text": "只有",
             "py": [
-              "xiě"
+              "zhǐ",
+              "yǒu"
             ],
-            "gloss": "write"
+            "gloss": "only, there is only"
           },
           {
             "kind": "word",
-            "text": "着",
+            "text": "四",
             "py": [
-              "zhe"
+              "sì"
             ],
-            "gloss": "marks an ongoing state or action"
+            "gloss": "four"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "字",
+            "py": [
+              "zì"
+            ],
+            "gloss": "written character"
           },
           {
             "kind": "punct",
@@ -1088,19 +775,60 @@
         [
           {
             "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at, in"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "前面",
+            "py": [
+              "qián",
+              "miàn"
+            ],
+            "gloss": "in front, ahead"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a modifier or owner to a noun"
+          },
+          {
+            "kind": "word",
             "text": "一",
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
-            "text": "个",
+            "text": "位",
             "py": [
-              "ge"
+              "wèi"
             ],
-            "gloss": "general measure word"
+            "gloss": "measure word for people (polite)"
           },
           {
             "kind": "word",
@@ -1113,20 +841,27 @@
           },
           {
             "kind": "word",
-            "text": "告诉",
+            "text": "笑",
             "py": [
-              "gào",
-              "su"
+              "xiào"
             ],
-            "gloss": "tell"
+            "gloss": "smile, laugh at"
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "着",
             "py": [
-              "wǒ"
+              "zhe"
             ],
-            "gloss": "I, me"
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
           },
           {
             "kind": "punct",
@@ -1156,7 +891,7 @@
             "py": [
               "shuō"
             ],
-            "gloss": "say, speak"
+            "gloss": "say, tell"
           },
           {
             "kind": "word",
@@ -1187,7 +922,7 @@
               "yí",
               "dìng"
             ],
-            "gloss": "certainly, must"
+            "gloss": "certainly"
           },
           {
             "kind": "word",
@@ -1211,49 +946,49 @@
           }
         ]
       ],
-      "translation": "“If they’re not sweet, they’re not sweet,” said the old man.\nThe next day, I saw the old man again.\nLots of people were buying watermelons from him.\nI took a look. The paper said, “Very sweet today.”\nA woman told me,\n“If he says they’re sweet, they must be sweet!”",
+      "translation": "Everyone on the street claimed to sell the sweetest watermelons.\nOnly one old man had a sign that read,\n“Today’s melons aren’t very sweet.”\n“Who’ll buy one if you write that?” I asked.\n“If they’re not sweet, they’re not sweet.”\nThe next day a crowd was lining up at his stall.\nThere were just four characters on the sign. “Very sweet today.”\nThe woman ahead of me in line smiled and said,\n“If he says they’re sweet, you can count on it!”",
       "focus": [
         {
-          "term": "一定",
+          "term": "牌子",
           "pinyin": [
-            "yí",
-            "dìng"
+            "pái",
+            "zi"
           ],
-          "meaning": "certainly, must",
+          "meaning": "sign",
           "example": [
             {
               "kind": "word",
-              "text": "明天",
+              "text": "门口",
               "py": [
-                "míng",
-                "tiān"
+                "mén",
+                "kǒu"
               ],
-              "gloss": "tomorrow"
+              "gloss": "doorway"
             },
             {
               "kind": "word",
-              "text": "我",
+              "text": "有",
               "py": [
-                "wǒ"
+                "yǒu"
               ],
-              "gloss": "I, me"
+              "gloss": "have, there is"
             },
             {
               "kind": "word",
-              "text": "一定",
+              "text": "个",
               "py": [
-                "yí",
-                "dìng"
+                "ge"
               ],
-              "gloss": "certainly, must"
+              "gloss": "general measure word"
             },
             {
               "kind": "word",
-              "text": "来",
+              "text": "牌子",
               "py": [
-                "lái"
+                "pái",
+                "zi"
               ],
-              "gloss": "come"
+              "gloss": "sign, board"
             },
             {
               "kind": "punct",
@@ -1264,64 +999,66 @@
           ]
         },
         {
-          "term": "阿姨",
+          "term": "排队",
           "pinyin": [
-            "ā",
-            "yí"
+            "pái",
+            "duì"
           ],
-          "meaning": "aunt; a polite name for a woman",
+          "meaning": "to wait in line",
           "example": [
             {
               "kind": "word",
-              "text": "阿姨",
+              "text": "大家",
               "py": [
-                "ā",
-                "yí"
+                "dà",
+                "jiā"
               ],
-              "gloss": "aunt; a polite name for a woman"
+              "gloss": "everyone"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "py": [
+                "dōu"
+              ],
+              "gloss": "all, in every case"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "marks an action in progress"
+            },
+            {
+              "kind": "word",
+              "text": "排队",
+              "py": [
+                "pái",
+                "duì"
+              ],
+              "gloss": "stand in line"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "py": [
+                "mǎi"
+              ],
+              "gloss": "buy"
+            },
+            {
+              "kind": "word",
+              "text": "票",
+              "py": [
+                "piào"
+              ],
+              "gloss": "ticket"
             },
             {
               "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
-            {
-              "kind": "word",
-              "text": "请问",
-              "py": [
-                "qǐng",
-                "wèn"
-              ],
-              "gloss": "excuse me, may I ask"
-            },
-            {
-              "kind": "word",
-              "text": "几",
-              "py": [
-                "jǐ"
-              ],
-              "gloss": "how many"
-            },
-            {
-              "kind": "word",
-              "text": "点",
-              "py": [
-                "diǎn"
-              ],
-              "gloss": "o’clock"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "？",
+              "text": "。",
               "py": [],
               "gloss": ""
             }
