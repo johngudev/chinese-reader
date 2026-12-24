@@ -1,0 +1,710 @@
+{
+  "english_title": "What Ball?",
+  "title": [
+    {
+      "kind": "word",
+      "text": "什么",
+      "py": [
+        "shén",
+        "me"
+      ],
+      "gloss": "what"
+    },
+    {
+      "kind": "word",
+      "text": "球",
+      "py": [
+        "qiú"
+      ],
+      "gloss": "ball"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-12-23",
+  "teaser": "My brother is in goal, but the flowers are more interesting.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "什么",
+          "py": [
+            "shén",
+            "me"
+          ],
+          "gloss": "what"
+        },
+        {
+          "kind": "word",
+          "text": "球",
+          "py": [
+            "qiú"
+          ],
+          "gloss": "ball"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "What Ball?",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "踢",
+            "py": [
+              "tī"
+            ],
+            "gloss": "kick"
+          },
+          {
+            "kind": "word",
+            "text": "足球",
+            "py": [
+              "zú",
+              "qiú"
+            ],
+            "gloss": "soccer"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "球门",
+            "py": [
+              "qiú",
+              "mén"
+            ],
+            "gloss": "goal in a ball game"
+          },
+          {
+            "kind": "word",
+            "text": "前面",
+            "py": [
+              "qián",
+              "miàn"
+            ],
+            "gloss": "in front, ahead"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "球",
+            "py": [
+              "qiú"
+            ],
+            "gloss": "ball"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not"
+          },
+          {
+            "kind": "word",
+            "text": "过来",
+            "py": [
+              "guò",
+              "lái"
+            ],
+            "gloss": "come over"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "花",
+            "py": [
+              "huā"
+            ],
+            "gloss": "flower"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "忽然",
+            "py": [
+              "hū",
+              "rán"
+            ],
+            "gloss": "suddenly"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "shout"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "快",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "fast, quickly; hurry"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "球",
+            "py": [
+              "qiú"
+            ],
+            "gloss": "ball"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "球",
+            "py": [
+              "qiú"
+            ],
+            "gloss": "ball"
+          },
+          {
+            "kind": "word",
+            "text": "打",
+            "py": [
+              "dǎ"
+            ],
+            "gloss": "strike"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "头",
+            "py": [
+              "tóu"
+            ],
+            "gloss": "head"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter, into"
+          },
+          {
+            "kind": "word",
+            "text": "球门",
+            "py": [
+              "qiú",
+              "mén"
+            ],
+            "gloss": "goal in a ball game"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "过来",
+            "py": [
+              "guò",
+              "lái"
+            ],
+            "gloss": "come over"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "太",
+            "py": [
+              "tài"
+            ],
+            "gloss": "too, so"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "花",
+            "py": [
+              "huā"
+            ],
+            "gloss": "flower"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "球",
+            "py": [
+              "qiú"
+            ],
+            "gloss": "ball"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "My little brother was playing soccer.\nHe was standing in front of the goal.\nThe ball hadn’t come his way, so he looked at the flowers nearby.\nSuddenly everyone shouted, “Watch the ball!”\nThe ball hit his head and stayed out of the goal.\nEveryone ran over and said, “Great save!”\nHolding the flowers, he asked, “What ball?”",
+      "focus": [
+        {
+          "term": "球门",
+          "pinyin": [
+            "qiú",
+            "mén"
+          ],
+          "meaning": "goal in a ball game",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "站",
+              "py": [
+                "zhàn"
+              ],
+              "gloss": "stand"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "球门",
+              "py": [
+                "qiú",
+                "mén"
+              ],
+              "gloss": "goal in a ball game"
+            },
+            {
+              "kind": "word",
+              "text": "前面",
+              "py": [
+                "qián",
+                "miàn"
+              ],
+              "gloss": "in front, ahead"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "忽然",
+          "pinyin": [
+            "hū",
+            "rán"
+          ],
+          "meaning": "suddenly",
+          "example": [
+            {
+              "kind": "word",
+              "text": "天",
+              "py": [
+                "tiān"
+              ],
+              "gloss": "day"
+            },
+            {
+              "kind": "word",
+              "text": "忽然",
+              "py": [
+                "hū",
+                "rán"
+              ],
+              "gloss": "suddenly"
+            },
+            {
+              "kind": "word",
+              "text": "冷",
+              "py": [
+                "lěng"
+              ],
+              "gloss": "cold"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
