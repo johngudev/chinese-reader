@@ -1,0 +1,685 @@
+{
+  "english_title": "What Time Is It in America?",
+  "title": [
+    {
+      "kind": "word",
+      "text": "美国",
+      "py": [
+        "měi",
+        "guó"
+      ],
+      "gloss": "the United States"
+    },
+    {
+      "kind": "word",
+      "text": "现在",
+      "py": [
+        "xiàn",
+        "zài"
+      ],
+      "gloss": "now"
+    },
+    {
+      "kind": "word",
+      "text": "几",
+      "py": [
+        "jǐ"
+      ],
+      "gloss": "how many, what (time)"
+    },
+    {
+      "kind": "word",
+      "text": "点",
+      "py": [
+        "diǎn"
+      ],
+      "gloss": "o’clock"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 1,
+  "date": "2026-12-23",
+  "teaser": "It’s bedtime for Jack. What time is it for his mother?",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "美国",
+          "py": [
+            "měi",
+            "guó"
+          ],
+          "gloss": "the United States"
+        },
+        {
+          "kind": "word",
+          "text": "现在",
+          "py": [
+            "xiàn",
+            "zài"
+          ],
+          "gloss": "now"
+        },
+        {
+          "kind": "word",
+          "text": "几",
+          "py": [
+            "jǐ"
+          ],
+          "gloss": "how many, what (time)"
+        },
+        {
+          "kind": "word",
+          "text": "点",
+          "py": [
+            "diǎn"
+          ],
+          "gloss": "o’clock"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "What Time Is It in America?",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "zhōng",
+              "guó"
+            ],
+            "gloss": "China"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "the United States"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "八",
+            "py": [
+              "bā"
+            ],
+            "gloss": "eight"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "for, to"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "打电话",
+            "py": [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            "gloss": "make a phone call"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "美国",
+            "py": [
+              "měi",
+              "guó"
+            ],
+            "gloss": "the United States"
+          },
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "how many, what (time)"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "早上",
+            "py": [
+              "zǎo",
+              "shang"
+            ],
+            "gloss": "morning"
+          },
+          {
+            "kind": "word",
+            "text": "七",
+            "py": [
+              "qī"
+            ],
+            "gloss": "seven"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "早饭",
+            "py": [
+              "zǎo",
+              "fàn"
+            ],
+            "gloss": "breakfast"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "早上",
+            "py": [
+              "zǎo",
+              "shang"
+            ],
+            "gloss": "morning"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I’m in China.\nMom is in the US.\nIt’s eight in the evening.\nI called Mom.\nI asked, “Mom, what time is it in the US?”\nShe said, “It’s seven in the morning. I’m eating breakfast.”\nI said, “Good morning!”\nMom said, “Good night!”",
+      "focus": [
+        {
+          "term": "美国",
+          "pinyin": [
+            "měi",
+            "guó"
+          ],
+          "meaning": "the United States",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "py": [
+                "mā",
+                "ma"
+              ],
+              "gloss": "mom"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "美国",
+              "py": [
+                "měi",
+                "guó"
+              ],
+              "gloss": "the United States"
+            },
+            {
+              "kind": "word",
+              "text": "工作",
+              "py": [
+                "gōng",
+                "zuò"
+              ],
+              "gloss": "work, job"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "晚安",
+          "pinyin": [
+            "wǎn",
+            "ān"
+          ],
+          "meaning": "good night",
+          "example": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "py": [
+                "mā",
+                "ma"
+              ],
+              "gloss": "mom"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "晚安",
+              "py": [
+                "wǎn",
+                "ān"
+              ],
+              "gloss": "good night"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
