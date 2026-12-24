@@ -637,9 +637,9 @@
             "kind": "word",
             "text": "种",
             "py": [
-              "zhǒng"
+              "zhòng"
             ],
-            "gloss": "kind, type"
+            "gloss": "plant"
           },
           {
             "kind": "word",
@@ -648,7 +648,7 @@
               "xià",
               "qu"
             ],
-            "gloss": "continue, go down"
+            "gloss": "down into the ground"
           },
           {
             "kind": "punct",
@@ -710,7 +710,7 @@
             "py": [
               "bǐ"
             ],
-            "gloss": "pen"
+            "gloss": "paintbrush"
           },
           {
             "kind": "punct",
