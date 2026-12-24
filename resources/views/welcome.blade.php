@@ -117,7 +117,7 @@
         .sp-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 20px; padding-bottom: 20px; }
         .sp-brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
         .sp-logo { display: block; height: 40px; width: auto; }
-        .sp-brand-name { font-size: 20px; font-weight: 600; }
+        .sp-brand-name { display: block; height: 17px; width: auto; }
         .sp-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500; }
         .sp-nav-link { padding: 12px 0; color: var(--ink); text-decoration: none; }
         .sp-nav-link:hover { color: var(--seal-deep); }
@@ -266,7 +266,7 @@
         <header class="sp-wrap sp-top">
             <a href="{{ url('/') }}" class="sp-brand">
                 <x-application-logo class="sp-logo" />
-                <span class="sp-serif sp-brand-name">Let's Read Chinese</span>
+                <x-application-wordmark class="sp-brand-name" />
             </a>
             <nav class="sp-nav" aria-label="Main">
                 @if (config('story-library.enabled'))

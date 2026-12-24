@@ -88,7 +88,7 @@
                     <div class="flex h-16 items-center justify-between">
                         <a href="{{ url('/') }}" class="flex items-center gap-2">
                             <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
-                            <span class="hidden font-serifsc text-lg text-gray-800 sm:flex">Let's Read Chinese</span>
+                            <span class="hidden sm:flex"><x-application-wordmark style="height: 15px; width: auto" /></span>
                         </a>
 
                         <div class="guest-bar-links flex items-center gap-2 sm:gap-3">

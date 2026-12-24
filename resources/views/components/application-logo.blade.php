@@ -1,37 +1,16 @@
-@if(auth()->check() && auth()->user()->isPremium())
-<svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg" {{ $attributes }}>
-    <defs>
-        <linearGradient id="logoSeal" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#e8b923"/>
-            <stop offset="1" stop-color="#b8860b"/>
-        </linearGradient>
-    </defs>
-
-    <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#logoSeal)"/>
-    <rect x="13" y="13" width="74" height="74" rx="15" fill="none"
-          stroke="#ffffff" stroke-opacity="0.35" stroke-width="2.5"/>
-    <text x="50" y="52" text-anchor="middle" dominant-baseline="central"
-          font-family="'Noto Serif SC','Songti SC','SimSun',serif"
-          font-weight="700" font-size="58" fill="#ffffff">读</text>
-
+{{-- The logo: 读 (read) on a page with a turned corner. The character is drawn
+     as a shape, so it looks the same on every device. Premium readers get
+     "PRO" under it. The name beside it is <x-application-wordmark>. --}}
+@php($pro = (bool) auth()->user()?->isPremium())
+<svg viewBox="0 0 100 {{ $pro ? 120 : 100 }}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Let's Read Chinese" {{ $attributes }}>
+    <g transform="translate(-2.27 -2.27) scale(1.0455)">
+        <path fill="#FFC53D" d="M20 6H70L94 30V80A14 14 0 0 1 80 94H20A14 14 0 0 1 6 80V20A14 14 0 0 1 20 6Z"/>
+        <path fill="#D99A0B" d="M70 6 94 30H78A8 8 0 0 1 70 22Z"/>
+        <path fill="#1B1B1F" d="M40.98 53.46 40.55 53.96C42.84 55.51 45.38 58.48 46.19 61.15C52.02 64.12 55.42 53.03 40.98 53.46ZM43.77 45.34 43.27 45.83C45.63 47.32 48.17 50.17 49.1 52.66C54.87 55.51 58.09 44.35 43.77 45.34ZM60.69 66.6 60.14 67.1C64.42 70.51 69.93 76.09 72.23 80.68C79.42 84.27 82.52 70.33 60.69 66.6ZM25.36 23.89 24.8 24.26C27.09 26.92 29.82 31.02 30.75 34.61C37.26 38.83 42.47 26.43 25.36 23.89ZM34.78 42.98C36.27 42.8 37.01 42.3 37.32 41.87L31.37 36.91L28.14 40.13H20.39L20.95 41.93L28.02 41.87V68.71C28.02 70.02 27.59 70.57 24.86 72.19L29.88 79.87C30.62 79.38 31.43 78.45 31.87 77.14C36.33 72.68 39.99 68.47 41.72 66.3L41.41 65.67L34.78 68.65ZM68.94 27.54 65.28 32.26H60.14V25.68C61.62 25.5 62.06 24.94 62.18 24.13L53.32 23.33V32.26H40.86L41.35 34.05H53.32V41.56H38.25L38.75 43.35H70.18C69.81 46.14 69.13 49.74 68.51 52.16L69.13 52.59C71.86 50.55 75.27 47.14 77.19 44.66C78.43 44.59 79.11 44.47 79.61 43.91L73.28 37.96L69.75 41.56H60.14V34.05H73.9C74.77 34.05 75.45 33.74 75.64 33.06C73.09 30.77 68.94 27.54 68.94 27.54ZM72.04 57.74 68.32 62.64H60.82C62.62 58.23 63.67 53.03 64.29 46.95C66.03 46.89 66.46 46.52 66.65 45.83L56.67 44.35C56.73 51.48 55.98 57.55 54.19 62.64H37.32L37.82 64.37H53.5C50.28 72.12 44.33 77.52 34.53 80.99L34.84 81.67C48.3 78.57 55.86 73.18 60.01 64.37H77.25C78.18 64.37 78.8 64.06 78.92 63.38C76.38 61.09 72.04 57.74 72.04 57.74Z"/>
+    </g>
+    @if ($pro)
     <text x="50" y="112" text-anchor="middle" dominant-baseline="central"
           font-family="'Inter',-apple-system,sans-serif"
           font-weight="700" font-size="24" letter-spacing="2.5" fill="#b8860b">PRO</text>
+    @endif
 </svg>
-@else
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" {{ $attributes }}>
-    <defs>
-        <linearGradient id="logoSeal" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#c0392b"/>
-            <stop offset="1" stop-color="#9c2b20"/>
-        </linearGradient>
-    </defs>
-
-    <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#logoSeal)"/>
-    <rect x="13" y="13" width="74" height="74" rx="15" fill="none"
-          stroke="#ffffff" stroke-opacity="0.35" stroke-width="2.5"/>
-    <text x="50" y="52" text-anchor="middle" dominant-baseline="central"
-          font-family="'Noto Serif SC','Songti SC','SimSun',serif"
-          font-weight="700" font-size="58" fill="#ffffff">读</text>
-</svg>
-@endif
