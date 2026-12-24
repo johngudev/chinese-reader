@@ -1,11 +1,12 @@
 {{--
     The shelf. The stories of one HSK level, newest first.
 
-    $state    ok | empty | no-matches | unavailable
-    $cards    from StoryPresenter::card()
+    $state    ok | empty | no-matches | all-read | unavailable
+    $cards    from StoryPresenter::card(), plus 'read' (marked as read by this reader)
     $totals   ['stories' => n, 'chapters' => n]   the whole library, not the filtered view
     $levels   the HSK links: ['level', 'label', 'url' (null = coming soon), 'active']
-    $filters  ['hsk' => int, 'q' => string]
+    $read     the "Show read stories" button: ['count' (in this level), 'url'], or null = no button
+    $filters  ['hsk' => int, 'q' => string, 'read' => bool (read stories are shown)]
     $pager    ['page', 'pages', 'previous', 'next']
 
     Public, and open to search engines. Sits inside the app's own layout:
@@ -36,9 +37,10 @@
 
     <div class="sl sl-page">
         <div class="sl-frame">
-            @if ($state === 'ok' || $state === 'no-matches')
+            @if (in_array($state, ['ok', 'no-matches', 'all-read'], true))
                 <div class="sl-navhead">
-                    <nav class="sl-levels" aria-label="HSK level">
+                    <div class="sl-levels">
+                    <nav aria-label="HSK level">
                         @foreach ($levels as $level)
                             @if ($level['url'] !== null)
                                 {{-- A click also saves the level as this reader's own (savePreference: public-layout). --}}
@@ -49,8 +51,13 @@
                             @endif
                         @endforeach
                     </nav>
+                    @if ($read !== null)
+                        <a href="{{ $read['url'] }}" class="sl-readtoggle" @if ($filters['read']) data-on @endif>{{ $filters['read'] ? '✓ Showing read stories' : 'Show read stories' }}</a>
+                    @endif
+                    </div>
                     <form class="sl-filters" method="GET" action="{{ route('story-library.index') }}" role="search">
                         <input type="hidden" name="hsk" value="{{ $filters['hsk'] }}">
+                        @if ($filters['read'])<input type="hidden" name="read" value="1">@endif
                         <input type="search" name="q" value="{{ $filters['q'] }}" maxlength="100" aria-label="Search stories" placeholder="Search titles or Chinese text">
                         <noscript><button type="submit">Search</button></noscript>
                     </form>
@@ -60,9 +67,9 @@
             @if ($state === 'ok')
                 <div class="sl-grid">
                     @foreach ($cards as $card)
-                        <a class="sl-card" href="{{ $card['href'] }}">
+                        <a class="sl-card @if ($card['read']) is-read @endif" href="{{ $card['href'] }}">
                             @include('story-library._art', ['picture' => $card['cover'], 'eager' => $loop->index < 3])
-                            <div class="sl-meta">{{ $card['date'] }}<span>@if ($card['hsk_level'] !== null)HSK {{ $card['hsk_level'] }} · @endif{{ $card['count'] }} {{ $card['count'] === 1 ? 'chapter' : 'chapters' }}</span></div>
+                            <div class="sl-meta">{{ $card['date'] }}<span>@if ($card['read'])<b>✓ Read</b> · @endif @if ($card['hsk_level'] !== null)HSK {{ $card['hsk_level'] }} · @endif{{ $card['count'] }} {{ $card['count'] === 1 ? 'chapter' : 'chapters' }}</span></div>
                             <h2>{{ $card['english_title'] }}</h2>
                             <span class="sl-cn" lang="zh-Hans">@include('story-library._tokens', ['units' => $card['titleUnits'], 'live' => false])</span>
                             <p>{{ $card['teaser'] }}</p>
@@ -83,6 +90,10 @@
                 @else
                     <p class="sl-note">No matches in HSK {{ $filters['hsk'] }}. Try another level above, or <a href="{{ route('story-library.index', ['hsk' => $filters['hsk']]) }}">see all HSK {{ $filters['hsk'] }} stories</a>.</p>
                 @endif
+            @elseif ($state === 'all-read')
+                {{-- The first open level after this one, if there is one. --}}
+                @php($next = collect($levels)->first(fn ($level) => $level['url'] !== null && $level['level'] > $filters['hsk']))
+                <p class="sl-note">You’ve read {{ $read['count'] === 1 ? 'the only' : 'all '.$read['count'] }} HSK {{ $filters['hsk'] }} {{ $read['count'] === 1 ? 'story' : 'stories' }}. @if ($next)Try <a href="{{ $next['url'] }}">{{ $next['label'] }}</a>, or <a href="{{ $read['url'] }}">show read stories</a>.@else<a href="{{ $read['url'] }}">Show read stories</a>@endif</p>
             @elseif ($state === 'empty')
                 <p class="sl-note sl-note-alone">No stories yet. New stories appear here as soon as they are added.</p>
             @else

@@ -50,6 +50,9 @@ class StoryLibraryController extends Controller
 
     /**
      * The shelf: the stories of one HSK level, newest first, with search.
+     *
+     * Stories a signed-in reader has marked as read are left out, unless
+     * they ask for them (?read=1) or are searching.
      */
     public function index(Request $request)
     {
@@ -59,15 +62,20 @@ class StoryLibraryController extends Controller
             return $this->unavailable($e);
         }
 
-        $filters = ['hsk' => $this->hskLevel($request), 'q' => $this->searchText($request)];
+        $filters = [
+            'hsk'  => $this->hskLevel($request),
+            'q'    => $this->searchText($request),
+            'read' => $this->showsRead($request),
+        ];
 
-        $matches = array_filter($entries, function (array $entry) use ($filters) {
-            if ($entry['hsk_level'] !== $filters['hsk']) {
-                return false;
-            }
+        $level = array_filter($entries, fn (array $entry) => $entry['hsk_level'] === $filters['hsk']);
 
+        // slug => true, only stories that are still in the library
+        $read = array_intersect_key($this->readSlugs($request), $entries);
+
+        $matches = array_filter($level, function (array $entry, string $slug) use ($filters, $read) {
             if ($filters['q'] === '') {
-                return true;
+                return $filters['read'] || ! isset($read[$slug]);
             }
 
             $text = $entry['english_title'].' '
@@ -76,7 +84,7 @@ class StoryLibraryController extends Controller
                 .$entry['search'];
 
             return mb_stripos($text, $filters['q'], 0, 'UTF-8') !== false;
-        });
+        }, ARRAY_FILTER_USE_BOTH);
 
         // Newest first. The sort is stable, so stories of one date keep slug order.
         uasort($matches, fn (array $a, array $b) => strcmp($b['date'], $a['date']));
@@ -88,15 +96,28 @@ class StoryLibraryController extends Controller
 
         $cards = [];
         foreach (array_slice($matches, ($page - 1) * $perPage, $perPage, true) as $slug => $entry) {
-            $cards[] = $this->presenter->card((string) $slug, $entry, $query);
+            $cards[] = $this->presenter->card((string) $slug, $entry, $query) + ['read' => isset($read[$slug])];
+        }
+
+        if ($entries === []) {
+            $state = 'empty';
+        } elseif ($matches !== []) {
+            $state = 'ok';
+        } else {
+            $state = $level !== [] && $filters['q'] === '' ? 'all-read' : 'no-matches';
         }
 
         return response()
             ->view('story-library.index', [
-                'state'   => $entries === [] ? 'empty' : ($matches === [] ? 'no-matches' : 'ok'),
+                'state'   => $state,
                 'cards'   => $cards,
                 'totals'  => ['stories' => count($entries), 'chapters' => array_sum(array_column($entries, 'count'))],
                 'levels'  => $this->levels($filters),
+                // The "Show read stories" button: once a reader has read any, and not while searching.
+                'read'    => $read === [] || $filters['q'] !== '' ? null : [
+                    'count' => count(array_intersect_key($read, $level)),
+                    'url'   => route('story-library.index', $this->query(['read' => ! $filters['read']] + $filters, 1)),
+                ],
                 'filters' => $filters,
                 'pager'   => [
                     'page'     => $page,
@@ -125,6 +146,7 @@ class StoryLibraryController extends Controller
         $back = array_filter([
             'hsk'  => $this->hskLevel($request),
             'q'    => $this->searchText($request),
+            'read' => $this->showsRead($request) ? 1 : null,
             'page' => ctype_digit((string) $request->query('page')) && (int) $request->query('page') > 1 ? (int) $request->query('page') : null,
         ], fn ($value) => $value !== null && $value !== '');
 
@@ -135,6 +157,7 @@ class StoryLibraryController extends Controller
                 'book'     => $this->presenter->book($slug, $story),
                 'shelfUrl' => route('story-library.index', $back),
                 'known'    => $known,
+                'read'     => $request->user()?->readStories()->where('story_slug', $slug)->exists(),   // null for a visitor
                 // The pinyin a story opens with: the reader's last choice, or on
                 // new words. None for a visitor.
                 'mode'     => $known === null ? 'none' : ($request->user()->pinyin_mode ?? 'new'),
@@ -194,6 +217,25 @@ class StoryLibraryController extends Controller
     }
 
     /**
+     * The stories the reader has marked as read, as slug => true. Empty for
+     * a visitor.
+     *
+     * @return array<string, true>
+     */
+    private function readSlugs(Request $request): array
+    {
+        $slugs = $request->user()?->readStories()->pluck('story_slug')->all() ?? [];
+
+        return array_fill_keys($slugs, true);
+    }
+
+    /** Are read stories shown? Only when asked for, on this visit. */
+    private function showsRead(Request $request): bool
+    {
+        return $request->user() !== null && $request->query('read') === '1';
+    }
+
+    /**
      * The level in the address, else the one the reader last chose. Neither,
      * or a level that is not open, gives the default.
      */
@@ -206,10 +248,10 @@ class StoryLibraryController extends Controller
     }
 
     /**
-     * The row of level links. Each keeps the current search and starts
-     * again at page 1. A level without a url is coming soon.
+     * The row of level links. Each keeps the current search and the
+     * read stories setting, and starts again at page 1. A level without a url is coming soon.
      *
-     * @param  array{hsk: int, q: string}  $filters
+     * @param  array{hsk: int, q: string, read: bool}  $filters
      * @return list<array{level: int, label: string, url: string|null, active: bool}>
      */
     private function levels(array $filters): array
@@ -249,7 +291,7 @@ class StoryLibraryController extends Controller
     /**
      * The shelf's state as query parameters, leaving out the defaults.
      *
-     * @param  array{hsk: int, q: string}  $filters
+     * @param  array{hsk: int, q: string, read: bool}  $filters
      * @return array<string, scalar>
      */
     private function query(array $filters, int $page): array
@@ -257,6 +299,7 @@ class StoryLibraryController extends Controller
         return array_filter([
             'hsk'  => $filters['hsk'],
             'q'    => $filters['q'] !== '' ? $filters['q'] : null,
+            'read' => $filters['read'] ? 1 : null,
             'page' => $page > 1 ? $page : null,
         ], fn ($value) => $value !== null);
     }
@@ -277,7 +320,8 @@ class StoryLibraryController extends Controller
                 'cards'   => [],
                 'totals'  => ['stories' => 0, 'chapters' => 0],
                 'levels'  => [],
-                'filters' => ['hsk' => self::DEFAULT_LEVEL, 'q' => ''],
+                'read'    => null,
+                'filters' => ['hsk' => self::DEFAULT_LEVEL, 'q' => '', 'read' => false],
                 'pager'   => ['page' => 1, 'pages' => 1, 'previous' => null, 'next' => null],
             ], 503)
             ->withHeaders(self::NO_STORE);

@@ -33,7 +33,7 @@
 </x-slot>
 
 <div class="sl sl-page"
-     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode, 'remember' => $known !== null]) }})"
+     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode, 'remember' => $known !== null, 'read' => (bool) $read, 'readUrl' => $read === null ? null : route('story-library.read', ['slug' => $book['slug']])]) }})"
      data-pinyin="{{ $mode }}" :data-pinyin="mode"
      @keydown.window="onKey($event)" @click.window="onClick($event)">
 
@@ -99,22 +99,35 @@
             <div class="sl-end">
                 <button type="button" @click="toggleTranslation()" :aria-expanded="showTranslation" aria-expanded="false" aria-controls="sl-translation">Translation</button>
 
-                {{-- A story with one chapter has nowhere else to go. --}}
-                @if ($count > 1)
+                {{-- A story with one chapter has no chapter buttons. On the last
+                     chapter a signed-in reader gets "Mark as read" in place of
+                     Next; a visitor gets Restart. --}}
+                @if ($count > 1 || $read !== null)
                     <div class="sl-turn">
-                        <nav class="sl-chapters" aria-label="Chapters">
-                            <span class="sl-k" aria-hidden="true">Chapter</span>
-                            @foreach ($chapters as $i => $chapter)
-                                <button type="button" @click="go({{ $i }})"
-                                        :aria-current="chapter === {{ $i }} ? 'step' : false" @if ($i === 0) aria-current="step" @endif
-                                        aria-label="Chapter {{ $chapter['number'] }}: {{ $chapter['english_title'] }}"
-                                        title="{{ $chapter['english_title'] }}">{{ $chapter['number'] }}</button>
-                            @endforeach
-                        </nav>
-                        <button type="button" class="sl-primary" @click="next()" x-text="chapter === count - 1 ? 'Restart ↺' : 'Next →'">Next →</button>
+                        @if ($count > 1)
+                            <nav class="sl-chapters" aria-label="Chapters">
+                                <span class="sl-k" aria-hidden="true">Chapter</span>
+                                @foreach ($chapters as $i => $chapter)
+                                    <button type="button" @click="go({{ $i }})"
+                                            :aria-current="chapter === {{ $i }} ? 'step' : false" @if ($i === 0) aria-current="step" @endif
+                                            aria-label="Chapter {{ $chapter['number'] }}: {{ $chapter['english_title'] }}"
+                                            title="{{ $chapter['english_title'] }}">{{ $chapter['number'] }}</button>
+                                @endforeach
+                            </nav>
+                            <button type="button" class="sl-primary" @click="next()" @if ($read !== null) x-show="chapter < count - 1" @endif x-text="chapter === count - 1 ? 'Restart ↺' : 'Next →'">Next →</button>
+                        @endif
+
+                        @if ($read !== null)
+                            <span class="sl-readbox" x-show="chapter === count - 1" @if ($count > 1) style="display: none" @endif>
+                                <button type="button" class="sl-primary" x-show="!read" @click="setRead(true)" @if ($read) style="display: none" @endif>Mark as read</button>
+                                <span x-show="read" @if (! $read) style="display: none" @endif><b>✓ Read</b> <button type="button" class="sl-undo" @click="setRead(false)">Undo</button></span>
+                            </span>
+                        @endif
                     </div>
                 @endif
             </div>
+
+            <p class="sl-failed" x-show="readFailed" style="display: none" role="alert">That wasn’t saved. Please try again.</p>
 
             <div id="sl-translation">
                 @foreach ($chapters as $i => $chapter)

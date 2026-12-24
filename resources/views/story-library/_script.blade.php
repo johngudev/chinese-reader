@@ -5,8 +5,9 @@
     resources/js/app.js starts Alpine as soon as it loads.
 
     The component holds only small view state. Looking a word up changes
-    nothing about the reader's account. The one thing it saves is a
-    signed-in reader's pinyin choice, so every story opens with it.
+    nothing about the reader's account. It saves two things for a
+    signed-in reader: their pinyin choice, so every story opens with it,
+    and whether this story is marked as read.
 --}}
 <script>
 document.addEventListener('alpine:init', () => {
@@ -21,6 +22,8 @@ document.addEventListener('alpine:init', () => {
         showTranslation: false,
         def: null,                  // the word in the definition panel: { text, py, gloss }
         announcement: '',
+        read: cfg.read,             // marked as read by this reader
+        readFailed: false,
         printing: false,
 
         init() {
@@ -48,6 +51,33 @@ document.addEventListener('alpine:init', () => {
         next() {
             // On the last chapter the button reads "Restart".
             this.go(this.chapter === this.count - 1 ? 0 : this.chapter + 1);
+        },
+
+        // ───────────── read ─────────────
+        // Changes at once and is then saved; goes back if saving fails.
+        async setRead(read) {
+            this.read = read;
+            this.readFailed = false;
+
+            let saved = false;
+            try {
+                const response = await fetch(cfg.readUrl, {
+                    method: read ? 'POST' : 'DELETE',
+                    keepalive: true,
+                    headers: {
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
+                    },
+                });
+                saved = response.ok;
+            } catch (e) { /* offline */ }
+
+            if (saved) {
+                this.announcement = read ? 'Marked as read' : 'Marked as not read';
+            } else {
+                this.read = !read;
+                this.readFailed = true;
+            }
         },
 
         toggleTranslation() {

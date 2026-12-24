@@ -91,6 +91,16 @@ class User extends Authenticatable
     public function savedWords() { return $this->hasMany(SavedWord::class); }
 
     /**
+     * The stories this user has marked as read.
+     *
+     * @return \Illuminate\Database\Eloquent\Relations\HasMany
+     */
+    public function readStories()
+    {
+        return $this->hasMany(ReadStory::class);
+    }
+
+    /**
      * This user's HSK words, as word => 'known' or 'learning'. A word that
      * is not in the array is unknown.
      *
