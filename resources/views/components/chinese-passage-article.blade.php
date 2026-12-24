@@ -31,7 +31,7 @@
                 <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-500">Pinyin</span>
                 <span class="relative inline-block h-6 w-11">
                     <input type="checkbox" id="pinyin-toggle" class="peer sr-only">
-                    <span class="absolute inset-0 rounded-full bg-gray-300 transition-colors duration-200 peer-checked:bg-seal"></span>
+                    <span class="absolute inset-0 rounded-full bg-gray-300 transition-colors duration-200 peer-checked:bg-indigo-600"></span>
                     <span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 peer-checked:translate-x-5"></span>
                 </span>
             </label>
@@ -156,7 +156,7 @@
     /* Off / New / All, the same switch as in the stories (story-library/_styles) */
     .pinyin-pick { display: flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #6b7280; }
     .pinyin-pick-track { position: relative; display: grid; grid-template-columns: repeat(3, 46px); height: 30px; padding: 3px; border-radius: 15px; background: #e9eaec; }
-    .pinyin-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #c0392b; transition: transform .2s, background-color .2s; }
+    .pinyin-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #4f46e5; transition: transform .2s, background-color .2s; }
     article[data-pinyin="none"] .pinyin-pick-track::before { background: #6b7280; }
     article[data-pinyin="new"] .pinyin-pick-track::before { transform: translateX(46px); }
     article[data-pinyin="all"] .pinyin-pick-track::before { transform: translateX(92px); }

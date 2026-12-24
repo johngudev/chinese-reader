@@ -108,7 +108,7 @@
        page's own data-pinyin, so it is right before Alpine starts. */
     .sl .sl-pick { display: flex; flex-shrink: 0; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #6b7280; }
     .sl .sl-pick-track { position: relative; display: grid; grid-template-columns: repeat(3, 46px); height: 30px; padding: 3px; border-radius: 15px; background: #e9eaec; }
-    .sl .sl-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #c0392b; transition: transform .2s, background-color .2s; }
+    .sl .sl-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #4f46e5; transition: transform .2s, background-color .2s; }
     .sl[data-pinyin="none"] .sl-pick-track::before { background: #6b7280; }
     .sl[data-pinyin="new"] .sl-pick-track::before { transform: translateX(46px); }
     .sl[data-pinyin="all"] .sl-pick-track::before { transform: translateX(92px); }
@@ -123,7 +123,7 @@
     .sl .sl-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
     .sl .sl-switch span { position: relative; width: 44px; height: 24px; border-radius: 12px; background: #d1d5db; transition: background-color .2s; }
     .sl .sl-switch span::before { content: ""; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .2); transition: transform .2s; }
-    .sl .sl-switch input:checked + span { background: #c0392b; }
+    .sl .sl-switch input:checked + span { background: #4f46e5; }
     .sl .sl-switch input:checked + span::before { transform: translateX(20px); }
     .sl .sl-switch input:focus-visible + span { outline: 2px solid #29665c; outline-offset: 3px; }
 

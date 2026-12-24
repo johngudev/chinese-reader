@@ -66,8 +66,8 @@
             --paper: #f7f3ec;
             --ink: #22201c;
             --soft: #5c554b;
-            --seal: #c0392b;
-            --seal-deep: #9c2b20;
+            --seal: #1f6b5c;        /* the main color: pine green */
+            --seal-deep: #16423c;
             --line: #e3dccd;
             --edge: #d6cdb9;
             --han: #151a19;
@@ -219,7 +219,7 @@
             transition: border-color .15s ease, background-color .15s ease;
         }
         .sp-level:hover span { border-color: var(--soft); }
-        .sp-level input:checked + span { background: #fbeeeb; border-color: var(--seal); box-shadow: inset 0 0 0 1px var(--seal); color: var(--seal-deep); font-weight: 600; }
+        .sp-level input:checked + span { background: #e9f3f0; border-color: var(--seal); box-shadow: inset 0 0 0 1px var(--seal); color: var(--seal-deep); font-weight: 600; }
         .sp-level input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
         .sp-gen-go { width: 100%; min-height: 60px; margin-top: 24px; font-size: 18px; }
         .sp-gen .sp-gen-go:focus-visible { outline-color: var(--ink); }

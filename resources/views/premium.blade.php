@@ -7,7 +7,18 @@
         </h2>
     </x-slot>
 
-    <div class="relative overflow-hidden py-10">
+    {{-- This page is green, like the home page. The "seal" classes are red
+         everywhere else, so they are recolored here only. --}}
+    <style>
+        .pm .text-seal { color: #1f6b5c; }
+        .pm .text-seal\/\[0\.04\] { color: rgb(31 107 92 / .04); }
+        .pm .bg-seal { background-color: #1f6b5c; }
+        .pm .bg-seal\/10 { background-color: rgb(31 107 92 / .1); }
+        .pm .ring-seal\/20 { --tw-ring-color: rgb(31 107 92 / .2); }
+        .pm .hover\:bg-seal-deep:hover { background-color: #16423c; }
+    </style>
+
+    <div class="pm relative overflow-hidden py-10">
 
         {{-- ── Soft background wash ─────────────────────── --}}
         <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
