@@ -1,0 +1,1003 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Family Restaurant",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I, me"
+    },
+    {
+      "kind": "word",
+      "text": "家",
+      "py": [
+        "jiā"
+      ],
+      "gloss": "home, family"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "饭店",
+      "py": [
+        "fàn",
+        "diàn"
+      ],
+      "gloss": "restaurant"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "A boy’s new restaurant is fully booked on opening night.",
+  "chapters": [
+    {
+      "english_title": "The Family Restaurant",
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "家",
+          "py": [
+            "jiā"
+          ],
+          "gloss": "home, family"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "饭店",
+          "py": [
+            "fàn",
+            "diàn"
+          ],
+          "gloss": "restaurant"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think, want to"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "run, open"
+          },
+          {
+            "kind": "word",
+            "text": "饭店",
+            "py": [
+              "fàn",
+              "diàn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "试",
+            "py": [
+              "shì"
+            ],
+            "gloss": "try"
+          },
+          {
+            "kind": "word",
+            "text": "菜",
+            "py": [
+              "cài"
+            ],
+            "gloss": "dish, vegetables"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear, put on"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "围裙",
+            "py": [
+              "wéi",
+              "qún"
+            ],
+            "gloss": "apron"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "菜单",
+            "py": [
+              "cài",
+              "dān"
+            ],
+            "gloss": "menu"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, ask someone to"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "随便",
+            "py": [
+              "suí",
+              "biàn"
+            ],
+            "gloss": "as one likes"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "order"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "word",
+            "text": "饭",
+            "py": [
+              "fàn"
+            ],
+            "gloss": "meal, food"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "道",
+            "py": [
+              "dào"
+            ],
+            "gloss": "measure word for dishes"
+          },
+          {
+            "kind": "word",
+            "text": "菜",
+            "py": [
+              "cài"
+            ],
+            "gloss": "dish, vegetables"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want to, need to"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "块",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "yuan (Chinese dollar)"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, watch"
+          },
+          {
+            "kind": "word",
+            "text": "最后",
+            "py": [
+              "zuì",
+              "hòu"
+            ],
+            "gloss": "last, finally"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "页",
+            "py": [
+              "yè"
+            ],
+            "gloss": "page"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "厨房",
+            "py": [
+              "chú",
+              "fáng"
+            ],
+            "gloss": "kitchen"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "桌子",
+            "py": [
+              "zhuō",
+              "zi"
+            ],
+            "gloss": "table"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, more"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "碗",
+            "py": [
+              "wǎn"
+            ],
+            "gloss": "bowl"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "洗",
+            "py": [
+              "xǐ"
+            ],
+            "gloss": "wash"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "打开",
+            "py": [
+              "dǎ",
+              "kāi"
+            ],
+            "gloss": "open, turn on"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "upon, as soon as"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "上面",
+            "py": [
+              "shàng",
+              "miàn"
+            ],
+            "gloss": "on top, above"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "洗碗",
+            "py": [
+              "xǐ",
+              "wǎn"
+            ],
+            "gloss": "wash the dishes"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "百",
+            "py": [
+              "bǎi"
+            ],
+            "gloss": "hundred"
+          },
+          {
+            "kind": "word",
+            "text": "块",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "yuan (Chinese dollar)"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "洗碗",
+            "py": [
+              "xǐ",
+              "wǎn"
+            ],
+            "gloss": "wash the dishes"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "免费",
+            "py": [
+              "miǎn",
+              "fèi"
+            ],
+            "gloss": "free of charge"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "Our son wanted to open a restaurant and invited us to try his cooking at home. He put on an apron, brought menus and told us to order anything.\nAfter dinner I asked why every dish cost only one yuan.\n“Please see the last page.”\nHe pointed to the kitchen with a smile. More than twenty bowls were waiting for us. I turned the page. “Dishwashing costs a hundred yuan. Wash them yourself for free.”",
+      "focus": [
+        {
+          "term": "围裙",
+          "pinyin": [
+            "wéi",
+            "qún"
+          ],
+          "meaning": "apron",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "穿",
+              "py": [
+                "chuān"
+              ],
+              "gloss": "wear, put on"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "py": [
+                "zhe"
+              ],
+              "gloss": "marks an ongoing state"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "条",
+              "py": [
+                "tiáo"
+              ],
+              "gloss": "measure for long objects, fish or boats"
+            },
+            {
+              "kind": "word",
+              "text": "围裙",
+              "py": [
+                "wéi",
+                "qún"
+              ],
+              "gloss": "apron"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "洗碗",
+          "pinyin": [
+            "xǐ",
+            "wǎn"
+          ],
+          "meaning": "wash the dishes",
+          "example": [
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "来",
+              "py": [
+                "lái"
+              ],
+              "gloss": "come"
+            },
+            {
+              "kind": "word",
+              "text": "洗碗",
+              "py": [
+                "xǐ",
+                "wǎn"
+              ],
+              "gloss": "wash the dishes"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
