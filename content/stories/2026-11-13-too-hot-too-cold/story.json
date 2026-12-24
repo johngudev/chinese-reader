@@ -42,55 +42,50 @@
   ],
   "hsk_level": 3,
   "date": "2026-11-13",
-  "teaser": "Husband and wife fight a silent battle over the air conditioner.",
+  "teaser": "A couple finally sleeps well despite disagreeing over the air conditioning.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "十八",
+          "text": "太",
           "py": [
-            "shí",
-            "bā"
+            "tài"
           ],
-          "gloss": "eighteen"
+          "gloss": "too, so"
         },
         {
           "kind": "word",
-          "text": "度",
+          "text": "热",
           "py": [
-            "dù"
+            "rè"
           ],
-          "gloss": "degree (temperature)"
+          "gloss": "hot"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
         },
         {
           "kind": "word",
-          "text": "和",
+          "text": "太",
           "py": [
-            "hé"
+            "tài"
           ],
-          "gloss": "and"
+          "gloss": "too, so"
         },
         {
           "kind": "word",
-          "text": "二十六",
+          "text": "冷",
           "py": [
-            "èr",
-            "shí",
-            "liù"
+            "lěng"
           ],
-          "gloss": "twenty-six"
-        },
-        {
-          "kind": "word",
-          "text": "度",
-          "py": [
-            "dù"
-          ],
-          "gloss": "degree (temperature)"
+          "gloss": "cold"
         }
       ],
-      "english_title": "Eighteen or Twenty-Six",
+      "english_title": "Too Hot, Too Cold",
       "image": "01.webp",
       "lines": [
         [
@@ -160,12 +155,19 @@
         [
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -197,7 +199,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -219,11 +221,12 @@
           },
           {
             "kind": "word",
-            "text": "把",
+            "text": "打开",
             "py": [
-              "bǎ"
+              "dǎ",
+              "kāi"
             ],
-            "gloss": "shows what the action is done to"
+            "gloss": "open, turn on"
           },
           {
             "kind": "word",
@@ -235,55 +238,13 @@
             "gloss": "air conditioner"
           },
           {
-            "kind": "word",
-            "text": "开",
-            "py": [
-              "kāi"
-            ],
-            "gloss": "turn on"
-          },
-          {
-            "kind": "word",
-            "text": "到",
-            "py": [
-              "dào"
-            ],
-            "gloss": "to, until"
-          },
-          {
-            "kind": "word",
-            "text": "十八",
-            "py": [
-              "shí",
-              "bā"
-            ],
-            "gloss": "eighteen"
-          },
-          {
-            "kind": "word",
-            "text": "度",
-            "py": [
-              "dù"
-            ],
-            "gloss": "degree (temperature)"
-          },
-          {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "妻子",
-            "py": [
-              "qī",
-              "zi"
-            ],
-            "gloss": "wife"
-          },
           {
             "kind": "word",
             "text": "等",
@@ -310,6 +271,14 @@
           },
           {
             "kind": "word",
+            "text": "着",
+            "py": [
+              "zháo"
+            ],
+            "gloss": "fall asleep, after 睡"
+          },
+          {
+            "kind": "word",
             "text": "了",
             "py": [
               "le"
@@ -321,6 +290,15 @@
             "text": "，",
             "py": [],
             "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "妻子",
+            "py": [
+              "qī",
+              "zi"
+            ],
+            "gloss": "wife"
           },
           {
             "kind": "word",
@@ -336,7 +314,7 @@
             "py": [
               "bǎ"
             ],
-            "gloss": "shows what the action is done to"
+            "gloss": "marks an affected object"
           },
           {
             "kind": "word",
@@ -349,37 +327,19 @@
           },
           {
             "kind": "word",
-            "text": "开",
+            "text": "关",
             "py": [
-              "kāi"
+              "guān"
             ],
-            "gloss": "turn on"
+            "gloss": "turn off"
           },
           {
             "kind": "word",
-            "text": "到",
+            "text": "了",
             "py": [
-              "dào"
+              "le"
             ],
-            "gloss": "to, until"
-          },
-          {
-            "kind": "word",
-            "text": "二十六",
-            "py": [
-              "èr",
-              "shí",
-              "liù"
-            ],
-            "gloss": "twenty-six"
-          },
-          {
-            "kind": "word",
-            "text": "度",
-            "py": [
-              "dù"
-            ],
-            "gloss": "degree (temperature)"
+            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "punct",
@@ -391,12 +351,19 @@
         [
           {
             "kind": "word",
-            "text": "第二",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
               "èr"
             ],
-            "gloss": "second"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -423,12 +390,35 @@
           },
           {
             "kind": "word",
-            "text": "丈夫",
+            "text": "两",
             "py": [
-              "zhàng",
-              "fu"
+              "liǎng"
             ],
-            "gloss": "husband"
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -439,115 +429,13 @@
             "gloss": "say, speak"
           },
           {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
-            "text": "我",
+            "text": "自己",
             "py": [
-              "wǒ"
+              "zì",
+              "jǐ"
             ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "睡",
-            "py": [
-              "shuì"
-            ],
-            "gloss": "sleep"
-          },
-          {
-            "kind": "word",
-            "text": "得",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a verb to how it is done"
-          },
-          {
-            "kind": "word",
-            "text": "真",
-            "py": [
-              "zhēn"
-            ],
-            "gloss": "really"
-          },
-          {
-            "kind": "word",
-            "text": "好",
-            "py": [
-              "hǎo"
-            ],
-            "gloss": "good, well"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "妻子",
-            "py": [
-              "qī",
-              "zi"
-            ],
-            "gloss": "wife"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
+            "gloss": "oneself, by oneself"
           },
           {
             "kind": "word",
@@ -583,155 +471,27 @@
           },
           {
             "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "The husband hates the heat, and the wife hates the cold.\nEvery night, he uses the remote to set the air conditioner to eighteen degrees.\nHis wife waits until he’s asleep and sets it to twenty-six.\nThe next morning, he says, “I slept so well!”\n“So did I!” says his wife.",
-      "focus": [
-        {
-          "term": "度",
-          "pinyin": [
-            "dù"
-          ],
-          "meaning": "degree (temperature)",
-          "example": [
-            {
-              "kind": "word",
-              "text": "今天",
-              "py": [
-                "jīn",
-                "tiān"
-              ],
-              "gloss": "today"
-            },
-            {
-              "kind": "word",
-              "text": "有",
-              "py": [
-                "yǒu"
-              ],
-              "gloss": "have, there is"
-            },
-            {
-              "kind": "word",
-              "text": "三十",
-              "py": [
-                "sān",
-                "shí"
-              ],
-              "gloss": "thirty"
-            },
-            {
-              "kind": "word",
-              "text": "度",
-              "py": [
-                "dù"
-              ],
-              "gloss": "degree (temperature)"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "遥控器",
-          "pinyin": [
-            "yáo",
-            "kòng",
-            "qì"
-          ],
-          "meaning": "remote control",
-          "example": [
-            {
-              "kind": "word",
-              "text": "遥控器",
-              "py": [
-                "yáo",
-                "kòng",
-                "qì"
-              ],
-              "gloss": "remote control"
-            },
-            {
-              "kind": "word",
-              "text": "在",
-              "py": [
-                "zài"
-              ],
-              "gloss": "be at, be in"
-            },
-            {
-              "kind": "word",
-              "text": "沙发",
-              "py": [
-                "shā",
-                "fā"
-              ],
-              "gloss": "sofa"
-            },
-            {
-              "kind": "word",
-              "text": "上",
-              "py": [
-                "shang"
-              ],
-              "gloss": "on, in"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "没有",
-          "py": [
-            "méi",
-            "yǒu"
-          ],
-          "gloss": "not have, there is no"
-        },
-        {
-          "kind": "word",
-          "text": "电池",
-          "py": [
-            "diàn",
-            "chí"
-          ],
-          "gloss": "battery"
-        }
-      ],
-      "english_title": "No Batteries",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
           {
             "kind": "word",
             "text": "一",
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -740,12 +500,6 @@
               "tiān"
             ],
             "gloss": "day"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
           },
           {
             "kind": "word",
@@ -758,59 +512,25 @@
           },
           {
             "kind": "word",
-            "text": "回家",
+            "text": "回",
             "py": [
-              "huí",
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
               "jiā"
             ],
-            "gloss": "go home"
+            "gloss": "home, family"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "想",
-            "py": [
-              "xiǎng"
-            ],
-            "gloss": "want to"
-          },
-          {
-            "kind": "word",
-            "text": "开",
-            "py": [
-              "kāi"
-            ],
-            "gloss": "turn on"
-          },
-          {
-            "kind": "word",
-            "text": "空调",
-            "py": [
-              "kōng",
-              "tiáo"
-            ],
-            "gloss": "air conditioner"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "她",
-            "py": [
-              "tā"
-            ],
-            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -840,36 +560,6 @@
           },
           {
             "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "问",
             "py": [
               "wèn"
@@ -887,34 +577,6 @@
           {
             "kind": "punct",
             "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "爸",
-            "py": [
-              "bà"
-            ],
-            "gloss": "Dad"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "妈",
-            "py": [
-              "mā"
-            ],
-            "gloss": "Mom"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -942,7 +604,7 @@
               "zěn",
               "me"
             ],
-            "gloss": "why, how come"
+            "gloss": "how, how come"
           },
           {
             "kind": "word",
@@ -1007,11 +669,12 @@
           },
           {
             "kind": "word",
-            "text": "不",
+            "text": "怎么",
             "py": [
-              "bú"
+              "zěn",
+              "me"
             ],
-            "gloss": "not"
+            "gloss": "how, how come"
           },
           {
             "kind": "word",
@@ -1019,15 +682,15 @@
             "py": [
               "huì"
             ],
-            "gloss": "will, be likely to"
+            "gloss": "can, know how to"
           },
           {
             "kind": "word",
-            "text": "吧",
+            "text": "呢",
             "py": [
-              "ba"
+              "ne"
             ],
-            "gloss": "softens a suggestion"
+            "gloss": "softens a question"
           },
           {
             "kind": "punct",
@@ -1045,21 +708,19 @@
           },
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
-              "tiān"
+              "měi"
             ],
-            "gloss": "every day"
+            "gloss": "every, each"
           },
           {
             "kind": "word",
-            "text": "晚上",
+            "text": "天",
             "py": [
-              "wǎn",
-              "shang"
+              "tiān"
             ],
-            "gloss": "evening, night"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -1067,7 +728,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1156,86 +817,36 @@
           },
           {
             "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
             "text": "没有",
             "py": [
               "méi",
               "yǒu"
             ],
-            "gloss": "did not, have not"
+            "gloss": "not have, there is no"
           },
           {
             "kind": "word",
-            "text": "变",
+            "text": "开",
             "py": [
-              "biàn"
+              "kāi"
             ],
-            "gloss": "change, become"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "你们",
-            "py": [
-              "nǐ",
-              "men"
-            ],
-            "gloss": "you (plural)"
+            "gloss": "be on, run"
           },
           {
             "kind": "word",
-            "text": "每天",
+            "text": "啊",
             "py": [
-              "měi",
-              "tiān"
+              "a"
             ],
-            "gloss": "every day"
-          },
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "every time, always"
-          },
-          {
-            "kind": "word",
-            "text": "睡",
-            "py": [
-              "shuì"
-            ],
-            "gloss": "sleep"
-          },
-          {
-            "kind": "word",
-            "text": "得",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a verb to how it is done"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "好",
-            "py": [
-              "hǎo"
-            ],
-            "gloss": "good, well"
+            "gloss": "exclamation particle"
           },
           {
             "kind": "punct",
@@ -1251,8 +862,69 @@
           }
         ]
       ],
-      "translation": "One day, their daughter came home and wanted to turn on the air conditioner.\nShe picked up the remote, looked at it and asked,\n“Dad, Mom, why are there no batteries in here?”\n“That can’t be!” said Mom. “I use it every night!”\nTheir daughter laughed. “The air conditioner never changed,\nand you both slept well every night!”",
+      "translation": "He couldn’t stand the heat. His wife couldn’t stand the cold.\nEvery night he used the remote to switch on the air conditioner.\nOnce he was asleep, she turned it off again.\nIn the morning they both said they’d slept very well.\nOne day their daughter came home, picked up the remote and asked,\n“Why aren’t there any batteries in here?”\n“How can that be?” said Mom. “I use it every day!”\nHer daughter laughed. “The air conditioner’s been off the whole time!”",
       "focus": [
+        {
+          "term": "遥控器",
+          "pinyin": [
+            "yáo",
+            "kòng",
+            "qì"
+          ],
+          "meaning": "remote control",
+          "example": [
+            {
+              "kind": "word",
+              "text": "电视",
+              "py": [
+                "diàn",
+                "shì"
+              ],
+              "gloss": "television"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "遥控器",
+              "py": [
+                "yáo",
+                "kòng",
+                "qì"
+              ],
+              "gloss": "remote control"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "py": [
+                "nǎ",
+                "r"
+              ],
+              "gloss": "where"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
         {
           "term": "电池",
           "pinyin": [
@@ -1263,21 +935,35 @@
           "example": [
             {
               "kind": "word",
-              "text": "手表",
+              "text": "请",
               "py": [
-                "shǒu",
-                "biǎo"
+                "qǐng"
               ],
-              "gloss": "wristwatch"
+              "gloss": "please; invite"
             },
             {
               "kind": "word",
-              "text": "没有",
+              "text": "帮",
               "py": [
-                "méi",
-                "yǒu"
+                "bāng"
               ],
-              "gloss": "not have, there is no"
+              "gloss": "help"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "py": [
+                "mǎi"
+              ],
+              "gloss": "buy"
             },
             {
               "kind": "word",
@@ -1287,62 +973,6 @@
                 "chí"
               ],
               "gloss": "battery"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "变",
-          "pinyin": [
-            "biàn"
-          ],
-          "meaning": "change, become",
-          "example": [
-            {
-              "kind": "word",
-              "text": "天气",
-              "py": [
-                "tiān",
-                "qì"
-              ],
-              "gloss": "weather"
-            },
-            {
-              "kind": "word",
-              "text": "变",
-              "py": [
-                "biàn"
-              ],
-              "gloss": "change, become"
-            },
-            {
-              "kind": "word",
-              "text": "冷",
-              "py": [
-                "lěng"
-              ],
-              "gloss": "cold"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
             },
             {
               "kind": "punct",
