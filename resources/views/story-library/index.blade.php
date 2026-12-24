@@ -4,9 +4,8 @@
     $state    ok | empty | no-matches | unavailable
     $cards    from StoryPresenter::card()
     $totals   ['stories' => n, 'chapters' => n]   the whole library, not the filtered view
-    $lengths  chapter counts that actually occur
     $levels   the HSK links: ['label', 'url' (null = coming soon), 'active']
-    $filters  ['hsk' => int, 'q' => string, 'length' => int|null]
+    $filters  ['hsk' => int, 'q' => string]
     $pager    ['page', 'pages', 'previous', 'next']
 
     Public, and open to search engines. Sits inside the app's own layout:
@@ -17,7 +16,7 @@
 <x-public-layout title="Storybook">
     <x-slot name="meta">
         <meta name="description" content="Short illustrated stories in Chinese for learners, with pinyin, word meanings and English translation. Free to read.">
-        @if ($filters['q'] !== '' || $filters['length'] !== null)
+        @if ($filters['q'] !== '')
             {{-- A search or filter result is a view of the shelf, not a page of its own. --}}
             <meta name="robots" content="noindex, follow">
         @else
@@ -52,12 +51,6 @@
                     <form class="sl-filters" method="GET" action="{{ route('story-library.index') }}" role="search">
                         <input type="hidden" name="hsk" value="{{ $filters['hsk'] }}">
                         <input type="search" name="q" value="{{ $filters['q'] }}" maxlength="100" aria-label="Search stories" placeholder="Search titles or Chinese text">
-                        <select name="length" aria-label="Chapter count" onchange="this.form.submit()">
-                            <option value="">All lengths</option>
-                            @foreach ($lengths as $length)
-                                <option value="{{ $length }}" @selected($filters['length'] === $length)>{{ $length }} {{ $length === 1 ? 'chapter' : 'chapters' }}</option>
-                            @endforeach
-                        </select>
                         <noscript><button type="submit">Search</button></noscript>
                     </form>
                 </div>
@@ -84,7 +77,7 @@
                     </nav>
                 @endif
             @elseif ($state === 'no-matches')
-                @if ($filters['q'] === '' && $filters['length'] === null)
+                @if ($filters['q'] === '')
                     <p class="sl-note">No HSK {{ $filters['hsk'] }} stories yet. Try another level.</p>
                 @else
                     <p class="sl-note">No matches in HSK {{ $filters['hsk'] }}. Try another level above, or <a href="{{ route('story-library.index', ['hsk' => $filters['hsk']]) }}">see all HSK {{ $filters['hsk'] }} stories</a>.</p>

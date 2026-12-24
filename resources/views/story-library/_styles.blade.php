@@ -236,7 +236,6 @@
         .sl .sl-levels button::after { padding: 5px 8px; font-size: 11px; }
         .sl .sl-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 14px; }
         .sl .sl-filters input { grid-column: 1 / -1; width: 100%; }
-        .sl .sl-filters select { min-width: 0; padding: 9px 7px; font-size: 13px; }
         .sl .sl-controls { gap: 10px; }
         .sl .sl-controls .sl-h2 { flex: 1; min-width: 0; }
         .sl .sl-switch { gap: 9px; }

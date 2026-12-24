@@ -49,8 +49,7 @@ class StoryLibraryController extends Controller
     }
 
     /**
-     * The shelf: the stories of one HSK level, newest first, with search
-     * and a chapter-count filter.
+     * The shelf: the stories of one HSK level, newest first, with search.
      */
     public function index(Request $request)
     {
@@ -60,14 +59,10 @@ class StoryLibraryController extends Controller
             return $this->unavailable($e);
         }
 
-        $filters = $this->filters($request, $entries);
+        $filters = ['hsk' => $this->hskLevel($request), 'q' => $this->searchText($request)];
 
         $matches = array_filter($entries, function (array $entry) use ($filters) {
             if ($entry['hsk_level'] !== $filters['hsk']) {
-                return false;
-            }
-
-            if ($filters['length'] !== null && $entry['count'] !== $filters['length']) {
                 return false;
             }
 
@@ -96,16 +91,12 @@ class StoryLibraryController extends Controller
             $cards[] = $this->presenter->card((string) $slug, $entry, $query);
         }
 
-        $lengths = array_values(array_unique(array_column($entries, 'count')));
-        sort($lengths, SORT_NUMERIC);
-
         return response()
             ->view('story-library.index', [
                 'state'   => $entries === [] ? 'empty' : ($matches === [] ? 'no-matches' : 'ok'),
                 'cards'   => $cards,
                 'totals'  => ['stories' => count($entries), 'chapters' => array_sum(array_column($entries, 'count'))],
                 'levels'  => $this->levels($filters),
-                'lengths' => $lengths,
                 'filters' => $filters,
                 'pager'   => [
                     'page'     => $page,
@@ -132,10 +123,9 @@ class StoryLibraryController extends Controller
 
         // Whatever filters the reader came from, so "Stories" returns to them.
         $back = array_filter([
-            'hsk'    => $this->hskLevel($request),
-            'q'      => $this->searchText($request),
-            'length' => ctype_digit((string) $request->query('length')) ? (int) $request->query('length') : null,
-            'page'   => ctype_digit((string) $request->query('page')) && (int) $request->query('page') > 1 ? (int) $request->query('page') : null,
+            'hsk'  => $this->hskLevel($request),
+            'q'    => $this->searchText($request),
+            'page' => ctype_digit((string) $request->query('page')) && (int) $request->query('page') > 1 ? (int) $request->query('page') : null,
         ], fn ($value) => $value !== null && $value !== '');
 
         $known = $this->knownWords($request);
@@ -202,22 +192,6 @@ class StoryLibraryController extends Controller
             : array_fill_keys(array_keys($user->hskWordStatuses(), 'known', true), true);
     }
 
-    /**
-     * @param  array<string, array<string, mixed>>  $entries
-     * @return array{hsk: int, q: string, length: int|null}
-     */
-    private function filters(Request $request, array $entries): array
-    {
-        $length = $request->query('length');
-        $length = ctype_digit((string) $length) ? (int) $length : null;
-
-        if ($length !== null && ! in_array($length, array_column($entries, 'count'), true)) {
-            $length = null;   // not a chapter count any story has
-        }
-
-        return ['hsk' => $this->hskLevel($request), 'q' => $this->searchText($request), 'length' => $length];
-    }
-
     /** The level asked for. None, or one that is not open, gives the default. */
     private function hskLevel(Request $request): int
     {
@@ -228,10 +202,10 @@ class StoryLibraryController extends Controller
     }
 
     /**
-     * The row of level links. Each keeps the current search and length and
-     * starts again at page 1. A level without a url is coming soon.
+     * The row of level links. Each keeps the current search and starts
+     * again at page 1. A level without a url is coming soon.
      *
-     * @param  array{hsk: int, q: string, length: int|null}  $filters
+     * @param  array{hsk: int, q: string}  $filters
      * @return list<array{label: string, url: string|null, active: bool}>
      */
     private function levels(array $filters): array
@@ -270,16 +244,15 @@ class StoryLibraryController extends Controller
     /**
      * The shelf's state as query parameters, leaving out the defaults.
      *
-     * @param  array{hsk: int, q: string, length: int|null}  $filters
+     * @param  array{hsk: int, q: string}  $filters
      * @return array<string, scalar>
      */
     private function query(array $filters, int $page): array
     {
         return array_filter([
-            'hsk'    => $filters['hsk'],
-            'q'      => $filters['q'] !== '' ? $filters['q'] : null,
-            'length' => $filters['length'],
-            'page'   => $page > 1 ? $page : null,
+            'hsk'  => $filters['hsk'],
+            'q'    => $filters['q'] !== '' ? $filters['q'] : null,
+            'page' => $page > 1 ? $page : null,
         ], fn ($value) => $value !== null);
     }
 
@@ -299,8 +272,7 @@ class StoryLibraryController extends Controller
                 'cards'   => [],
                 'totals'  => ['stories' => 0, 'chapters' => 0],
                 'levels'  => [],
-                'lengths' => [],
-                'filters' => ['hsk' => self::DEFAULT_LEVEL, 'q' => '', 'length' => null],
+                'filters' => ['hsk' => self::DEFAULT_LEVEL, 'q' => ''],
                 'pager'   => ['page' => 1, 'pages' => 1, 'previous' => null, 'next' => null],
             ], 503)
             ->withHeaders(self::NO_STORE);
