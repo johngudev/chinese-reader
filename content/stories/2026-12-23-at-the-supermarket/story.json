@@ -1,0 +1,501 @@
+{
+  "english_title": "At the Supermarket",
+  "title": [
+    {
+      "kind": "word",
+      "text": "去",
+      "py": [
+        "qù"
+      ],
+      "gloss": "go"
+    },
+    {
+      "kind": "word",
+      "text": "超市",
+      "py": [
+        "chāo",
+        "shì"
+      ],
+      "gloss": "supermarket"
+    }
+  ],
+  "hsk_level": 1,
+  "date": "2026-12-23",
+  "teaser": "Mei and her mother shop for breakfast.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "去",
+          "py": [
+            "qù"
+          ],
+          "gloss": "go"
+        },
+        {
+          "kind": "word",
+          "text": "超市",
+          "py": [
+            "chāo",
+            "shì"
+          ],
+          "gloss": "supermarket"
+        }
+      ],
+      "english_title": "At the Supermarket",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "下午",
+            "py": [
+              "xià",
+              "wǔ"
+            ],
+            "gloss": "afternoon"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "with"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "超市",
+            "py": [
+              "chāo",
+              "shì"
+            ],
+            "gloss": "supermarket"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "牛奶",
+            "py": [
+              "niú",
+              "nǎi"
+            ],
+            "gloss": "milk"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "鸡蛋",
+            "py": [
+              "jī",
+              "dàn"
+            ],
+            "gloss": "egg"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "袋",
+            "py": [
+              "dài"
+            ],
+            "gloss": "bag"
+          },
+          {
+            "kind": "word",
+            "text": "苹果",
+            "py": [
+              "píng",
+              "guǒ"
+            ],
+            "gloss": "apple"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "超市",
+            "py": [
+              "chāo",
+              "shì"
+            ],
+            "gloss": "supermarket"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "marks an action in progress"
+          },
+          {
+            "kind": "word",
+            "text": "排队",
+            "py": [
+              "pái",
+              "duì"
+            ],
+            "gloss": "stand in line"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "五",
+            "py": [
+              "wǔ"
+            ],
+            "gloss": "five"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "This afternoon Mom and I went to the supermarket.\nWe bought milk and eggs.\nWe also bought a bag of apples.\nLots of people were waiting in line at the supermarket.\nWe went home at five.",
+      "focus": [
+        {
+          "term": "袋",
+          "pinyin": [
+            "dài"
+          ],
+          "meaning": "bag",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "袋",
+              "py": [
+                "dài"
+              ],
+              "gloss": "bag"
+            },
+            {
+              "kind": "word",
+              "text": "苹果",
+              "py": [
+                "píng",
+                "guǒ"
+              ],
+              "gloss": "apple"
+            },
+            {
+              "kind": "word",
+              "text": "多少",
+              "py": [
+                "duō",
+                "shao"
+              ],
+              "gloss": "how much, how many"
+            },
+            {
+              "kind": "word",
+              "text": "钱",
+              "py": [
+                "qián"
+              ],
+              "gloss": "money"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "排队",
+          "pinyin": [
+            "pái",
+            "duì"
+          ],
+          "meaning": "to stand in line",
+          "example": [
+            {
+              "kind": "word",
+              "text": "大家",
+              "py": [
+                "dà",
+                "jiā"
+              ],
+              "gloss": "everyone"
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "py": [
+                "dōu"
+              ],
+              "gloss": "all, in every case"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "marks an action in progress"
+            },
+            {
+              "kind": "word",
+              "text": "排队",
+              "py": [
+                "pái",
+                "duì"
+              ],
+              "gloss": "stand in line"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "py": [
+                "mǎi"
+              ],
+              "gloss": "buy"
+            },
+            {
+              "kind": "word",
+              "text": "包子",
+              "py": [
+                "bāo",
+                "zi"
+              ],
+              "gloss": "steamed bun with filling"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
