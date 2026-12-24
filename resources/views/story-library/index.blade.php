@@ -1,12 +1,12 @@
 {{--
-    The shelf. Every valid story in the story folder, newest first.
+    The shelf. The stories of one HSK level, newest first.
 
     $state    ok | empty | no-matches | unavailable
     $cards    from StoryPresenter::card()
     $totals   ['stories' => n, 'chapters' => n]   the whole library, not the filtered view
     $lengths  chapter counts that actually occur
     $levels   the HSK links: ['label', 'url' (null = coming soon), 'active']
-    $filters  ['hsk' => int|null, 'q' => string, 'length' => int|null]
+    $filters  ['hsk' => int, 'q' => string, 'length' => int|null]
     $pager    ['page', 'pages', 'previous', 'next']
 
     Public, and open to search engines. Sits inside the app's own layout:
@@ -17,11 +17,11 @@
 <x-public-layout title="Storybook">
     <x-slot name="meta">
         <meta name="description" content="Short illustrated stories in Chinese for learners, with pinyin, word meanings and English translation. Free to read.">
-        @if ($filters['hsk'] !== null || $filters['q'] !== '' || $filters['length'] !== null)
+        @if ($filters['q'] !== '' || $filters['length'] !== null)
             {{-- A search or filter result is a view of the shelf, not a page of its own. --}}
             <meta name="robots" content="noindex, follow">
         @else
-            <link rel="canonical" href="{{ route('story-library.index', $pager['page'] > 1 ? ['page' => $pager['page']] : []) }}">
+            <link rel="canonical" href="{{ route('story-library.index', ['hsk' => $filters['hsk']] + ($pager['page'] > 1 ? ['page' => $pager['page']] : [])) }}">
         @endif
         @include('story-library._styles')
     </x-slot>
@@ -50,7 +50,7 @@
                         @endforeach
                     </nav>
                     <form class="sl-filters" method="GET" action="{{ route('story-library.index') }}" role="search">
-                        @if ($filters['hsk'] !== null)<input type="hidden" name="hsk" value="{{ $filters['hsk'] }}">@endif
+                        <input type="hidden" name="hsk" value="{{ $filters['hsk'] }}">
                         <input type="search" name="q" value="{{ $filters['q'] }}" maxlength="100" aria-label="Search stories" placeholder="Search titles or Chinese text">
                         <select name="length" aria-label="Chapter count" onchange="this.form.submit()">
                             <option value="">All lengths</option>
@@ -84,10 +84,10 @@
                     </nav>
                 @endif
             @elseif ($state === 'no-matches')
-                @if ($filters['hsk'] !== null && $filters['q'] === '' && $filters['length'] === null)
-                    <p class="sl-note">No HSK {{ $filters['hsk'] }} stories yet. Try another level, or <a href="{{ route('story-library.index') }}">see all stories</a>.</p>
+                @if ($filters['q'] === '' && $filters['length'] === null)
+                    <p class="sl-note">No HSK {{ $filters['hsk'] }} stories yet. Try another level.</p>
                 @else
-                    <p class="sl-note">No matches. Try another word, length or level, or <a href="{{ route('story-library.index') }}">see all stories</a>.</p>
+                    <p class="sl-note">No matches in HSK {{ $filters['hsk'] }}. Try another level above, or <a href="{{ route('story-library.index', ['hsk' => $filters['hsk']]) }}">see all HSK {{ $filters['hsk'] }} stories</a>.</p>
                 @endif
             @elseif ($state === 'empty')
                 <p class="sl-note sl-note-alone">No stories yet. New stories appear here as soon as they are added.</p>

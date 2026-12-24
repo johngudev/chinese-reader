@@ -39,7 +39,7 @@
 
     {{-- Same place and wording pattern as "← All articles" on an article page. --}}
     <div class="sl-crumbs">
-        <a href="{{ $shelfUrl }}">← All stories</a>
+        <a href="{{ $shelfUrl }}">← Stories</a>
         <button type="button" @click="print()">Print / Save PDF</button>
     </div>
 
