@@ -44,18 +44,8 @@
     </div>
 
     <div class="sl-frame">
-    <div class="sl-navhead">
+    <div class="sl-navhead sl-booktop">
         <h1 class="sl-h1">{{ $book['english_title'] }}<span class="sl-h1-zh sl-cn" lang="zh-Hans">@include('story-library._tokens', ['units' => $book['titleUnits'], 'live' => true])</span></h1>
-
-        <nav class="sl-chapters" aria-label="Chapters">
-            <span class="sl-k" aria-hidden="true">Chapter</span>
-            @foreach ($chapters as $i => $chapter)
-                <button type="button" @click="go({{ $i }})"
-                        :aria-current="chapter === {{ $i }} ? 'step' : false" @if ($i === 0) aria-current="step" @endif
-                        aria-label="Chapter {{ $chapter['number'] }}: {{ $chapter['english_title'] }}"
-                        title="{{ $chapter['english_title'] }}">{{ $chapter['number'] }}</button>
-            @endforeach
-        </nav>
     </div>
 
     <div class="sl-spread">
@@ -75,6 +65,8 @@
                     <h2 class="sl-h2 sl-cn" lang="zh-Hans" x-show="chapter === {{ $i }}" @if ($i > 0) style="display: none" @endif>@include('story-library._tokens', ['units' => $chapter['titleUnits'], 'live' => true])</h2>
                 @endforeach
 
+                {{-- Pinyin. On a wide screen it sits in the top right corner of the
+                     card (see _styles); on a phone it stays here, above the text. --}}
                 @if ($known !== null)
                     <div class="sl-pick" role="radiogroup" aria-labelledby="sl-pick-label">
                         <span id="sl-pick-label">Pinyin</span>
@@ -105,9 +97,23 @@
             @endforeach
 
             <div class="sl-end">
-                <button type="button" @click="go(chapter - 1)" :disabled="chapter === 0" disabled>← Back</button>
                 <button type="button" @click="toggleTranslation()" :aria-expanded="showTranslation" aria-expanded="false" aria-controls="sl-translation">Translation</button>
-                <button type="button" class="sl-primary" @click="next()" x-text="chapter === count - 1 ? 'Restart ↺' : 'Next →'">{{ $count === 1 ? 'Restart ↺' : 'Next →' }}</button>
+
+                {{-- A story with one chapter has nowhere else to go. --}}
+                @if ($count > 1)
+                    <div class="sl-turn">
+                        <nav class="sl-chapters" aria-label="Chapters">
+                            <span class="sl-k" aria-hidden="true">Chapter</span>
+                            @foreach ($chapters as $i => $chapter)
+                                <button type="button" @click="go({{ $i }})"
+                                        :aria-current="chapter === {{ $i }} ? 'step' : false" @if ($i === 0) aria-current="step" @endif
+                                        aria-label="Chapter {{ $chapter['number'] }}: {{ $chapter['english_title'] }}"
+                                        title="{{ $chapter['english_title'] }}">{{ $chapter['number'] }}</button>
+                            @endforeach
+                        </nav>
+                        <button type="button" class="sl-primary" @click="next()" x-text="chapter === count - 1 ? 'Restart ↺' : 'Next →'">Next →</button>
+                    </div>
+                @endif
             </div>
 
             <div id="sl-translation">

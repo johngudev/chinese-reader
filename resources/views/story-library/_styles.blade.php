@@ -51,7 +51,7 @@
 
     /* The app's white card (rounded-2xl bg-white shadow-sm ring-1 ring-gray-100). */
     .sl .sl-frame { background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 0 0 1px #f3f4f6; padding: 6px 48px 48px; }
-    .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-crumbs {
+    .sl .sl-navhead, .sl .sl-chapters, .sl .sl-controls, .sl .sl-end, .sl .sl-turn, .sl .sl-crumbs {
         display: flex; align-items: center; justify-content: space-between; gap: 9px;
     }
     .sl .sl-crumbs { padding: 0 8px 16px; font-size: 14px; }
@@ -134,7 +134,18 @@
     .sl .sl-row rt { margin: 0 .05em; }
     .sl .sl-row .sl-pun { display: inline-block; }
 
-    .sl .sl-end { padding-top: 18px; border-top: 1px solid var(--sl-line); font-size: 14px; }
+    /* Pinyin in the top right corner of the card. Below 841px the picture is
+       between the title and the text, so there it stays above the text. */
+    @media screen and (min-width: 841px) {
+        .sl .sl-frame { position: relative; }
+        .sl .sl-booktop { padding-right: 260px; }
+        .sl .sl-pick, .sl .sl-switch { position: absolute; top: 43px; right: 48px; }
+        .sl .sl-switch { top: 46px; }
+    }
+
+    .sl .sl-end { flex-wrap: wrap; padding-top: 18px; border-top: 1px solid var(--sl-line); font-size: 14px; }
+    .sl .sl-end button { white-space: nowrap; }
+    .sl .sl-turn { margin-left: auto; }   /* stays right when it wraps */
     .sl .sl-trans { font: 18px/1.55 Georgia, serif; padding: 18px 0 55px; white-space: pre-line; }
 
     .sl .sl-def {
@@ -180,6 +191,11 @@
     .sl.sl-print { display: none; }
 
     /* ───────────── smaller screens ───────────── */
+    @media screen and (max-width: 1100px) {
+        .sl .sl-chapters { gap: 6px; }
+        .sl .sl-chapters .sl-k { display: none; }
+    }
+
     @media screen and (max-width: 980px) {
         .sl .sl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .sl .sl-navhead { flex-wrap: wrap; row-gap: 14px; }
@@ -196,8 +212,6 @@
         .sl .sl-h1-zh, .sl .sl-h1-zh.sl-cn { display: none; }
         .sl .sl-navhead { padding: 16px 0; }
         .sl .sl-navhead .sl-k { display: none; }
-        .sl .sl-chapters { gap: 5px; }
-        .sl .sl-chapters button { width: 29px; height: 29px; }
         .sl .sl-voc { margin: 14px 0; }
         .sl .sl-vocbody { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 6px; }
         .sl .sl-vrow { display: block; border: none; padding-bottom: 0; }
@@ -230,8 +244,8 @@
         .sl .sl-pick-track { height: 34px; border-radius: 17px; }   /* taller to tap */
         .sl .sl-pick-track::before, .sl .sl-pick-track span { height: 28px; border-radius: 14px; }
         .sl .sl-h1 { font-size: 27px; }
-        .sl .sl-end { flex-wrap: wrap; }
         .sl .sl-end button { font-size: 13px; padding: 10px; }
+        .sl .sl-end .sl-chapters button { padding: 0; }
         .sl .sl-def { max-height: 45vh; overflow: auto; }
         .sl rt { font-size: .48em; }
     }

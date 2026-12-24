@@ -54,7 +54,7 @@
             /* hide chrome + interactive bits */
             nav, header, .no-print,
             .pinyin-control,
-            #word-tooltip { display: none !important; }
+            #word-panel { display: none !important; }
 
             /* the passage itself */
             article { box-shadow: none !important; }
@@ -128,38 +128,19 @@
         cursor: pointer;
     }
 
-    /* tooltip */
-    #word-tooltip {
-        position: absolute;
-        z-index: 60;
-        max-width: 280px;
-        display: none;
-        background: #1f2430;
-        color: #fff;
-        padding: 10px 13px;
-        border-radius: 12px;
-        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
-        font-family: 'Inter', -apple-system, sans-serif;
-        font-size: 14px;
-        line-height: 1.45;
+    /* the white word panel, as in the stories (story-library/_definition) */
+    #word-panel {
+        position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 60;
+        width: min(430px, 95%); max-height: 45vh; overflow: auto; padding: 15px 20px; overflow-wrap: anywhere;
+        background: #fff; color: #192d2a; border: 1px solid #bcbdb4; border-radius: 10px; box-shadow: 0 8px 35px #15221826;
+        font: 16px/1.5 'Inter', -apple-system, sans-serif;
     }
-    #word-tooltip .tip-word {
-        font-family: 'Noto Serif SC', serif;
-        font-size: 20px;
-        font-weight: 600;
-        margin-bottom: 2px;
-    }
-    #word-tooltip .tip-pinyin  { color: #f3a39b; }
-    #word-tooltip .tip-english { color: #e5e7eb; margin-bottom: 8px; }
-    #word-tooltip .tip-english:last-child { margin-bottom: 0; }
-    #word-tooltip .tip-note {
-        margin-top: 0;                            /* .tip-english above already gives 8px */
-        padding-top: 8px;
-        border-top: 1px solid rgba(255, 255, 255, 0.14);
-        color: #e8c46a;                           /* same honey accent as the hover bubble */
-        font-size: 12px;
-        line-height: 1.4;
-    }
+    #word-panel[hidden] { display: none; }
+    #word-panel b { font: 25px 'Songti SC', 'Noto Serif SC', serif; margin-right: 12px; }
+    #word-panel button { float: right; padding: 2px 8px; border: 1px solid #deddd5; border-radius: 6px; background: #fff; }
+    #word-panel button:hover { border-color: #8a978f; }
+    #word-panel div { margin-top: 6px; }
+    @media print { #word-panel { display: none; } }
 
     /* word-level pinyin, shown by data-pinyin on <article>: none, new or all */
     #generated-chinese-passage .word::before {
@@ -245,44 +226,49 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // 2) One shared tooltip element
-    const tip = document.createElement('div');
-    tip.id = 'word-tooltip';
-    document.body.appendChild(tip);
+    // 2) The word panel: the word, its pinyin and its meaning
+    const panel = document.createElement('div');
+    panel.id = 'word-panel';
+    panel.hidden = true;
+    panel.setAttribute('role', 'status');
+    document.body.appendChild(panel);
+
+    const add = (tag, text, parent = panel) => {
+        const el = document.createElement(tag);
+        el.textContent = text;
+        parent.appendChild(el);
+        return el;
+    };
 
     function showWord(span) {
         const token = definitions[+span.dataset.i];
-        tip.innerHTML = '';
+        panel.innerHTML = '';
 
-        const head = document.createElement('div');
-        head.className = 'tip-word';
-        head.textContent = token.word;
-        tip.appendChild(head);
+        const close = add('button', '×');
+        close.type = 'button';
+        close.setAttribute('aria-label', 'Close');
+        close.addEventListener('click', hideWord);
 
-        // a word can have several readings (homographs) — show them all
-        token.entries.forEach(entry => {
-            const py = document.createElement('div');
-            py.className = 'tip-pinyin';
-            py.textContent = entry.pinyin;
-            tip.appendChild(py);
+        add('b', token.word).lang = 'zh-Hans';
 
-            const en = document.createElement('div');
-            en.className = 'tip-english';
-            en.textContent = entry.english.replace(/\//g, ' · '); // slash-separated → readable
-            tip.appendChild(en);
+        // The AI gives one reading. The dictionary (older texts) can give
+        // several: show them all.
+        token.entries.forEach((entry, i) => {
+            add('span', entry.pinyin, i === 0 ? panel : add('div', ''));
+            add('div', entry.english.replace(/\s*\/\s*/g, ' · '));   // slash-separated → readable
         });
 
-        if (token.new_character_flag) {
-            const note = document.createElement('div');
-            note.className = 'tip-note';
-            note.textContent = 'This word is not on your list of known words.';
-            tip.appendChild(note);
-        }
+        panel.hidden = false;
+        panel.scrollTop = 0;
 
-        const r = span.getBoundingClientRect();
-        tip.style.display = 'block';
-        tip.style.top  = (window.scrollY + r.bottom + 8) + 'px';
-        tip.style.left = (window.scrollX + r.left) + 'px';
+        // Keep the tapped word in view above the panel.
+        if (span.getBoundingClientRect().bottom > panel.getBoundingClientRect().top - 8) {
+            span.scrollIntoView({ block: 'center' });
+        }
+    }
+
+    function hideWord() {
+        panel.hidden = true;
     }
 
     async function saveWord(i) {
@@ -319,9 +305,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
     document.addEventListener('click', e => {
-        if (!e.target.closest('.word') && !e.target.closest('#word-tooltip')) {
-            tip.style.display = 'none';
-        }
+        if (!e.target.closest('.word') && !e.target.closest('#word-panel')) hideWord();
+    });
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') hideWord();
     });
 });
 </script>
