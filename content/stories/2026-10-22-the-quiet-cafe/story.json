@@ -20,48 +20,64 @@
     },
     {
       "kind": "word",
-      "text": "咖啡店",
+      "text": "咖啡",
       "py": [
         "kā",
-        "fēi",
+        "fēi"
+      ],
+      "gloss": "coffee"
+    },
+    {
+      "kind": "word",
+      "text": "店",
+      "py": [
         "diàn"
       ],
-      "gloss": "coffee shop"
+      "gloss": "shop"
     }
   ],
   "hsk_level": 3,
   "date": "2026-10-22",
-  "teaser": "Nobody speaks in this café. He decides to learn how to order.",
+  "teaser": "After a week of practicing sign language, a regular at a quiet café is ready to order without a pen.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "用",
+          "text": "安静",
           "py": [
-            "yòng"
+            "ān",
+            "jìng"
           ],
-          "gloss": "use, with"
+          "gloss": "quiet"
         },
         {
           "kind": "word",
-          "text": "手",
+          "text": "的",
           "py": [
-            "shǒu"
+            "de"
           ],
-          "gloss": "hand"
+          "gloss": "links a description to a noun"
         },
         {
           "kind": "word",
-          "text": "说话",
+          "text": "咖啡",
           "py": [
-            "shuō",
-            "huà"
+            "kā",
+            "fēi"
           ],
-          "gloss": "talk, speak"
+          "gloss": "coffee"
+        },
+        {
+          "kind": "word",
+          "text": "店",
+          "py": [
+            "diàn"
+          ],
+          "gloss": "shop"
         }
       ],
-      "english_title": "Talking with Hands",
+      "english_title": "The Quiet Café",
       "image": "01.webp",
       "lines": [
         [
@@ -97,7 +113,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -105,15 +121,7 @@
             "py": [
               "jiā"
             ],
-            "gloss": "measure word for shops and businesses"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
+            "gloss": "measure word for shops"
           },
           {
             "kind": "word",
@@ -134,13 +142,20 @@
           },
           {
             "kind": "word",
-            "text": "咖啡店",
+            "text": "咖啡",
             "py": [
               "kā",
-              "fēi",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "word",
+            "text": "店",
+            "py": [
               "diàn"
             ],
-            "gloss": "coffee shop"
+            "gloss": "shop"
           },
           {
             "kind": "punct",
@@ -152,20 +167,53 @@
         [
           {
             "kind": "word",
-            "text": "店员",
+            "text": "在",
             "py": [
-              "diàn",
-              "yuán"
+              "zài"
             ],
-            "gloss": "shop assistant"
+            "gloss": "be at, be in"
           },
           {
             "kind": "word",
-            "text": "们",
+            "text": "这里",
             "py": [
-              "men"
+              "zhè",
+              "lǐ"
             ],
-            "gloss": "makes a word for people plural"
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -173,7 +221,7 @@
             "py": [
               "tīng"
             ],
-            "gloss": "listen"
+            "gloss": "hear"
           },
           {
             "kind": "word",
@@ -181,7 +229,7 @@
             "py": [
               "bu"
             ],
-            "gloss": "marks “can’t” between a verb and its result"
+            "gloss": "cannot, between a verb and its result"
           },
           {
             "kind": "word",
@@ -189,38 +237,7 @@
             "py": [
               "jiàn"
             ],
-            "gloss": "shows something is seen or heard"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
-          },
-          {
-            "kind": "word",
-            "text": "不",
-            "py": [
-              "bù"
-            ],
-            "gloss": "not"
-          },
-          {
-            "kind": "word",
-            "text": "说话",
-            "py": [
-              "shuō",
-              "huà"
-            ],
-            "gloss": "talk, speak"
+            "gloss": "perceive a sound after 听"
           },
           {
             "kind": "punct",
@@ -241,20 +258,28 @@
           },
           {
             "kind": "word",
-            "text": "点",
+            "text": "要",
             "py": [
-              "diǎn"
+              "yào"
             ],
-            "gloss": "order (food)"
+            "gloss": "would like, want"
           },
           {
             "kind": "word",
-            "text": "咖啡",
+            "text": "喝",
             "py": [
-              "kā",
-              "fēi"
+              "hē"
             ],
-            "gloss": "coffee"
+            "gloss": "drink"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
           },
           {
             "kind": "punct",
@@ -264,11 +289,12 @@
           },
           {
             "kind": "word",
-            "text": "要",
+            "text": "可以",
             "py": [
-              "yào"
+              "kě",
+              "yǐ"
             ],
-            "gloss": "need to, have to"
+            "gloss": "can, may"
           },
           {
             "kind": "word",
@@ -298,9 +324,9 @@
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
+            "gloss": "on, above"
           },
           {
             "kind": "punct",
@@ -310,12 +336,20 @@
           },
           {
             "kind": "word",
-            "text": "或者",
+            "text": "也",
             "py": [
-              "huò",
-              "zhě"
+              "yě"
             ],
-            "gloss": "or"
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "可以",
+            "py": [
+              "kě",
+              "yǐ"
+            ],
+            "gloss": "can, may"
           },
           {
             "kind": "word",
@@ -342,416 +376,6 @@
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "第一",
-            "py": [
-              "dì",
-              "yī"
-            ],
-            "gloss": "first"
-          },
-          {
-            "kind": "word",
-            "text": "天",
-            "py": [
-              "tiān"
-            ],
-            "gloss": "day"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "写",
-            "py": [
-              "xiě"
-            ],
-            "gloss": "write"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yì"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "杯",
-            "py": [
-              "bēi"
-            ],
-            "gloss": "cup (measure word)"
-          },
-          {
-            "kind": "word",
-            "text": "咖啡",
-            "py": [
-              "kā",
-              "fēi"
-            ],
-            "gloss": "coffee"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "店员",
-            "py": [
-              "diàn",
-              "yuán"
-            ],
-            "gloss": "shop assistant"
-          },
-          {
-            "kind": "word",
-            "text": "笑",
-            "py": [
-              "xiào"
-            ],
-            "gloss": "laugh, smile"
-          },
-          {
-            "kind": "word",
-            "text": "着",
-            "py": [
-              "zhe"
-            ],
-            "gloss": "marks an ongoing state or action"
-          },
-          {
-            "kind": "word",
-            "text": "用",
-            "py": [
-              "yòng"
-            ],
-            "gloss": "use, with"
-          },
-          {
-            "kind": "word",
-            "text": "手语",
-            "py": [
-              "shǒu",
-              "yǔ"
-            ],
-            "gloss": "sign language"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "句",
-            "py": [
-              "jù"
-            ],
-            "gloss": "measure word for sentences"
-          },
-          {
-            "kind": "word",
-            "text": "话",
-            "py": [
-              "huà"
-            ],
-            "gloss": "words, talk"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "没",
-            "py": [
-              "méi"
-            ],
-            "gloss": "did not, have not"
-          },
-          {
-            "kind": "word",
-            "text": "看懂",
-            "py": [
-              "kàn",
-              "dǒng"
-            ],
-            "gloss": "understand (by reading or watching)"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "Near my office is a very quiet café.\nThe staff can’t hear, and they don’t speak.\nTo order coffee, you write on paper or use sign language.\nOn the first day, I wrote, “One coffee.”\nThe waitress smiled and said something in sign language. I didn’t understand.",
-      "focus": [
-        {
-          "term": "手语",
-          "pinyin": [
-            "shǒu",
-            "yǔ"
-          ],
-          "meaning": "sign language",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "想",
-              "py": [
-                "xiǎng"
-              ],
-              "gloss": "want to"
-            },
-            {
-              "kind": "word",
-              "text": "学",
-              "py": [
-                "xué"
-              ],
-              "gloss": "learn, study"
-            },
-            {
-              "kind": "word",
-              "text": "手语",
-              "py": [
-                "shǒu",
-                "yǔ"
-              ],
-              "gloss": "sign language"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "或者",
-          "pinyin": [
-            "huò",
-            "zhě"
-          ],
-          "meaning": "or",
-          "example": [
-            {
-              "kind": "word",
-              "text": "喝",
-              "py": [
-                "hē"
-              ],
-              "gloss": "drink"
-            },
-            {
-              "kind": "word",
-              "text": "茶",
-              "py": [
-                "chá"
-              ],
-              "gloss": "tea"
-            },
-            {
-              "kind": "word",
-              "text": "或者",
-              "py": [
-                "huò",
-                "zhě"
-              ],
-              "gloss": "or"
-            },
-            {
-              "kind": "word",
-              "text": "咖啡",
-              "py": [
-                "kā",
-                "fēi"
-              ],
-              "gloss": "coffee"
-            },
-            {
-              "kind": "word",
-              "text": "都",
-              "py": [
-                "dōu"
-              ],
-              "gloss": "both"
-            },
-            {
-              "kind": "word",
-              "text": "可以",
-              "py": [
-                "kě",
-                "yǐ"
-              ],
-              "gloss": "can, may"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "我",
-          "py": [
-            "wǒ"
-          ],
-          "gloss": "I, me"
-        },
-        {
-          "kind": "word",
-          "text": "要",
-          "py": [
-            "yào"
-          ],
-          "gloss": "order, ask for"
-        },
-        {
-          "kind": "word",
-          "text": "一",
-          "py": [
-            "yì"
-          ],
-          "gloss": "one, a"
-        },
-        {
-          "kind": "word",
-          "text": "只",
-          "py": [
-            "zhī"
-          ],
-          "gloss": "measure word for animals"
-        },
-        {
-          "kind": "word",
-          "text": "鸡",
-          "py": [
-            "jī"
-          ],
-          "gloss": "chicken"
-        }
-      ],
-      "english_title": "One Chicken, Please",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "回家",
-            "py": [
-              "huí",
-              "jiā"
-            ],
-            "gloss": "go home"
-          },
-          {
-            "kind": "word",
-            "text": "以后",
-            "py": [
-              "yǐ",
-              "hòu"
-            ],
-            "gloss": "after, later"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
           {
             "kind": "word",
             "text": "我",
@@ -799,7 +423,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -820,7 +444,7 @@
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
@@ -836,18 +460,13 @@
             "gloss": "today"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
-            "text": "我",
+            "text": "终于",
             "py": [
-              "wǒ"
+              "zhōng",
+              "yú"
             ],
-            "gloss": "I, me"
+            "gloss": "finally, at last"
           },
           {
             "kind": "word",
@@ -876,12 +495,22 @@
           },
           {
             "kind": "word",
-            "text": "店员",
+            "text": "那个",
             "py": [
-              "diàn",
-              "yuán"
+              "nà",
+              "ge"
             ],
-            "gloss": "shop assistant"
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "女孩儿",
+            "py": [
+              "nǚ",
+              "hái",
+              "r"
+            ],
+            "gloss": "girl"
           },
           {
             "kind": "word",
@@ -941,7 +570,7 @@
             "py": [
               "yào"
             ],
-            "gloss": "order, ask for"
+            "gloss": "would like, want"
           },
           {
             "kind": "word",
@@ -949,7 +578,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -957,7 +586,7 @@
             "py": [
               "bēi"
             ],
-            "gloss": "cup (measure word)"
+            "gloss": "cup, glass (measure word)"
           },
           {
             "kind": "word",
@@ -984,12 +613,11 @@
         [
           {
             "kind": "word",
-            "text": "店员",
+            "text": "她",
             "py": [
-              "diàn",
-              "yuán"
+              "tā"
             ],
-            "gloss": "shop assistant"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -1001,41 +629,11 @@
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "着",
             "py": [
-              "le"
+              "zhe"
             ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "be at, be in"
-          },
-          {
-            "kind": "word",
-            "text": "纸",
-            "py": [
-              "zhǐ"
-            ],
-            "gloss": "paper"
-          },
-          {
-            "kind": "word",
-            "text": "上",
-            "py": [
-              "shang"
-            ],
-            "gloss": "on, in"
+            "gloss": "marks an ongoing state or action"
           },
           {
             "kind": "word",
@@ -1046,13 +644,19 @@
             "gloss": "write"
           },
           {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "down, after writing"
+          },
+          {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -1074,7 +678,7 @@
               "gāng",
               "cái"
             ],
-            "gloss": "just now, a moment ago"
+            "gloss": "just now"
           },
           {
             "kind": "word",
@@ -1104,7 +708,7 @@
             "py": [
               "yào"
             ],
-            "gloss": "order, ask for"
+            "gloss": "would like, want"
           },
           {
             "kind": "word",
@@ -1112,7 +716,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1159,7 +763,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "both"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1229,7 +833,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1247,57 +851,65 @@
           }
         ]
       ],
-      "translation": "At home, I studied online for a week.\nToday, I said to the waitress in sign language,\n“Hello. I’d like a coffee.”\nShe laughed and wrote on the paper,\n“You just said you’d like a chicken.”\nWe both laughed, and she taught me one more time.",
+      "translation": "There’s a quiet café next to my office.\nThe people who work there are deaf.\nCustomers write their orders on paper or use sign language.\nI spent a week learning online,\nand today I finally signed to the young woman at the counter,\n“Hi, I’d like a cup of coffee.”\nShe smiled and wrote, “You just asked for a chicken.”\nWe both laughed, and she showed me the sign again.",
       "focus": [
         {
-          "term": "刚才",
+          "term": "手语",
           "pinyin": [
-            "gāng",
-            "cái"
+            "shǒu",
+            "yǔ"
           ],
-          "meaning": "just now, a moment ago",
+          "meaning": "sign language",
           "example": [
             {
               "kind": "word",
-              "text": "他",
+              "text": "她",
               "py": [
                 "tā"
               ],
-              "gloss": "he, him"
+              "gloss": "she, her"
             },
             {
               "kind": "word",
-              "text": "刚才",
+              "text": "用",
               "py": [
-                "gāng",
-                "cái"
+                "yòng"
               ],
-              "gloss": "just now, a moment ago"
+              "gloss": "use, with"
             },
             {
               "kind": "word",
-              "text": "还",
+              "text": "手语",
               "py": [
-                "hái"
+                "shǒu",
+                "yǔ"
               ],
-              "gloss": "still, also"
+              "gloss": "sign language"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "跟",
               "py": [
-                "zài"
+                "gēn"
               ],
-              "gloss": "be at, be in"
+              "gloss": "with"
             },
             {
               "kind": "word",
-              "text": "这里",
+              "text": "我",
               "py": [
-                "zhè",
-                "lǐ"
+                "wǒ"
               ],
-              "gloss": "here"
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "说话",
+              "py": [
+                "shuō",
+                "huà"
+              ],
+              "gloss": "talk"
             },
             {
               "kind": "punct",
@@ -1308,60 +920,59 @@
           ]
         },
         {
-          "term": "鸡",
+          "term": "杯",
           "pinyin": [
-            "jī"
+            "bēi"
           ],
-          "meaning": "chicken",
+          "meaning": "measure word for a cupful",
           "example": [
             {
               "kind": "word",
-              "text": "奶奶",
+              "text": "请",
               "py": [
-                "nǎi",
-                "nai"
+                "qǐng"
               ],
-              "gloss": "grandma; a polite name for an old woman"
+              "gloss": "please; invite"
             },
             {
               "kind": "word",
-              "text": "家",
+              "text": "给",
               "py": [
-                "jiā"
+                "gěi"
               ],
-              "gloss": "home, family"
+              "gloss": "for, to"
             },
             {
               "kind": "word",
-              "text": "有",
+              "text": "我",
               "py": [
-                "yǒu"
+                "wǒ"
               ],
-              "gloss": "have, there is"
+              "gloss": "I, me"
             },
             {
               "kind": "word",
-              "text": "五",
+              "text": "一",
               "py": [
-                "wǔ"
+                "yì"
               ],
-              "gloss": "five"
+              "gloss": "one"
             },
             {
               "kind": "word",
-              "text": "只",
+              "text": "杯",
               "py": [
-                "zhī"
+                "bēi"
               ],
-              "gloss": "measure word for animals"
+              "gloss": "cup, glass (measure word)"
             },
             {
               "kind": "word",
-              "text": "鸡",
+              "text": "水",
               "py": [
-                "jī"
+                "shuǐ"
               ],
-              "gloss": "chicken"
+              "gloss": "water"
             },
             {
               "kind": "punct",
