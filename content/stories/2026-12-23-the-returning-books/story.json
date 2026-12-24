@@ -1,0 +1,1032 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Returning Books",
+  "title": [
+    {
+      "kind": "word",
+      "text": "书",
+      "py": [
+        "shū"
+      ],
+      "gloss": "book"
+    },
+    {
+      "kind": "word",
+      "text": "回来",
+      "py": [
+        "huí",
+        "lái"
+      ],
+      "gloss": "come back"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action or change"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "Two teachers carry a heavy load up a mountain every autumn.",
+  "chapters": [
+    {
+      "english_title": "The Returning Books",
+      "title": [
+        {
+          "kind": "word",
+          "text": "书",
+          "py": [
+            "shū"
+          ],
+          "gloss": "book"
+        },
+        {
+          "kind": "word",
+          "text": "回来",
+          "py": [
+            "huí",
+            "lái"
+          ],
+          "gloss": "come back"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or change"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "开学",
+            "py": [
+              "kāi",
+              "xué"
+            ],
+            "gloss": "start of the school term"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "陪",
+            "py": [
+              "péi"
+            ],
+            "gloss": "accompany, keep (someone) company"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, leave"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小时",
+            "py": [
+              "xiǎo",
+              "shí"
+            ],
+            "gloss": "hour"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "山路",
+            "py": [
+              "shān",
+              "lù"
+            ],
+            "gloss": "mountain path"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "送",
+            "py": [
+              "sòng"
+            ],
+            "gloss": "deliver"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "村",
+            "py": [
+              "cūn"
+            ],
+            "gloss": "village"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "学校",
+            "py": [
+              "xué",
+              "xiào"
+            ],
+            "gloss": "school"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "二",
+            "py": [
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "小学",
+            "py": [
+              "xiǎo",
+              "xué"
+            ],
+            "gloss": "elementary school"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, moment"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "借",
+            "py": [
+              "jiè"
+            ],
+            "gloss": "borrow, lend"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one (in an ordinal)"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "从来",
+            "py": [
+              "cóng",
+              "lái"
+            ],
+            "gloss": "always; (with 不 or 没) never"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, ask someone to"
+          },
+          {
+            "kind": "word",
+            "text": "孩子",
+            "py": [
+              "hái",
+              "zi"
+            ],
+            "gloss": "child"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "plural ending for people"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "借条",
+            "py": [
+              "jiè",
+              "tiáo"
+            ],
+            "gloss": "written acknowledgment of a loan"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "背",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "back"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, watch"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "借",
+            "py": [
+              "jiè"
+            ],
+            "gloss": "borrow, lend"
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "回来",
+            "py": [
+              "huí",
+              "lái"
+            ],
+            "gloss": "come back"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "Every autumn I walk two hours along a mountain path with my teacher to deliver books to the village school.\nI went to that school twenty years ago. The first book I borrowed is still at home. She never asks the children to sign for the books. “Aren’t you afraid the books won’t come back?” I asked.\nShe pointed at the books on my back and smiled. “Look, even the borrowers come back.”",
+      "focus": [
+        {
+          "term": "山路",
+          "pinyin": [
+            "shān",
+            "lù"
+          ],
+          "meaning": "mountain path",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "条",
+              "py": [
+                "tiáo"
+              ],
+              "gloss": "measure for long objects, fish or boats"
+            },
+            {
+              "kind": "word",
+              "text": "山路",
+              "py": [
+                "shān",
+                "lù"
+              ],
+              "gloss": "mountain path"
+            },
+            {
+              "kind": "word",
+              "text": "特别",
+              "py": [
+                "tè",
+                "bié"
+              ],
+              "gloss": "especially, very"
+            },
+            {
+              "kind": "word",
+              "text": "长",
+              "py": [
+                "cháng"
+              ],
+              "gloss": "long"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "借条",
+          "pinyin": [
+            "jiè",
+            "tiáo"
+          ],
+          "meaning": "written acknowledgment of a loan",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "给",
+              "py": [
+                "gěi"
+              ],
+              "gloss": "give, to"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "写",
+              "py": [
+                "xiě"
+              ],
+              "gloss": "write"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or change"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "张",
+              "py": [
+                "zhāng"
+              ],
+              "gloss": "measure word for flat objects"
+            },
+            {
+              "kind": "word",
+              "text": "借条",
+              "py": [
+                "jiè",
+                "tiáo"
+              ],
+              "gloss": "written acknowledgment of a loan"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
