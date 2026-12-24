@@ -45,36 +45,53 @@
   ],
   "hsk_level": 4,
   "date": "2026-10-03",
-  "teaser": "He spends a month writing ten pages for his daughter’s wedding.",
+  "teaser": "A father prepares ten pages for his daughter’s wedding, but one sentence matters most.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "十",
+          "text": "父亲",
           "py": [
-            "shí"
+            "fù",
+            "qīn"
           ],
-          "gloss": "ten"
+          "gloss": "father"
         },
         {
           "kind": "word",
-          "text": "页",
+          "text": "的",
           "py": [
-            "yè"
+            "de"
           ],
-          "gloss": "page"
+          "gloss": "links a description to a noun"
         },
         {
           "kind": "word",
-          "text": "纸",
+          "text": "一",
           "py": [
-            "zhǐ"
+            "yí"
           ],
-          "gloss": "paper"
+          "gloss": "one, a"
+        },
+        {
+          "kind": "word",
+          "text": "句",
+          "py": [
+            "jù"
+          ],
+          "gloss": "measure word for sentences"
+        },
+        {
+          "kind": "word",
+          "text": "话",
+          "py": [
+            "huà"
+          ],
+          "gloss": "words, talk"
         }
       ],
-      "english_title": "Ten Pages",
+      "english_title": "Father’s Speech",
       "image": "01.webp",
       "lines": [
         [
@@ -93,7 +110,7 @@
             "py": [
               "yào"
             ],
-            "gloss": "be going to"
+            "gloss": "about to"
           },
           {
             "kind": "word",
@@ -134,31 +151,6 @@
               "qīn"
             ],
             "gloss": "father"
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "be at, be in"
-          },
-          {
-            "kind": "word",
-            "text": "婚礼",
-            "py": [
-              "hūn",
-              "lǐ"
-            ],
-            "gloss": "wedding"
-          },
-          {
-            "kind": "word",
-            "text": "上",
-            "py": [
-              "shang"
-            ],
-            "gloss": "on, in"
           },
           {
             "kind": "word",
@@ -273,12 +265,19 @@
           },
           {
             "kind": "word",
-            "text": "二十",
+            "text": "二",
             "py": [
-              "èr",
+              "èr"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
               "shí"
             ],
-            "gloss": "twenty"
+            "gloss": "ten"
           },
           {
             "kind": "word",
@@ -303,7 +302,7 @@
               "yí",
               "gòng"
             ],
-            "gloss": "altogether, in total"
+            "gloss": "in all"
           },
           {
             "kind": "word",
@@ -347,12 +346,19 @@
         [
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -362,12 +368,6 @@
               "shang"
             ],
             "gloss": "evening, night"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
           },
           {
             "kind": "word",
@@ -383,7 +383,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -449,7 +449,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "even"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -469,12 +469,19 @@
           },
           {
             "kind": "word",
-            "text": "睡着",
+            "text": "睡",
             "py": [
-              "shuì",
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
               "zháo"
             ],
-            "gloss": "fall asleep"
+            "gloss": "fall asleep, after sleep"
           },
           {
             "kind": "word",
@@ -490,208 +497,41 @@
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "His daughter was getting married, and she asked him to say a few words at the wedding.\nHer father wrote for a month and rewrote it twenty times.\nIn the end, it was ten pages long.\nEvery evening, he practiced in the kitchen,\nuntil even the dog fell asleep.",
-      "focus": [
-        {
-          "term": "婚礼",
-          "pinyin": [
-            "hūn",
-            "lǐ"
-          ],
-          "meaning": "wedding",
-          "example": [
-            {
-              "kind": "word",
-              "text": "下",
-              "py": [
-                "xià"
-              ],
-              "gloss": "next"
-            },
-            {
-              "kind": "word",
-              "text": "个",
-              "py": [
-                "ge"
-              ],
-              "gloss": "general measure word"
-            },
-            {
-              "kind": "word",
-              "text": "月",
-              "py": [
-                "yuè"
-              ],
-              "gloss": "month"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "去",
-              "py": [
-                "qù"
-              ],
-              "gloss": "go"
-            },
-            {
-              "kind": "word",
-              "text": "参加",
-              "py": [
-                "cān",
-                "jiā"
-              ],
-              "gloss": "take part in"
-            },
-            {
-              "kind": "word",
-              "text": "朋友",
-              "py": [
-                "péng",
-                "you"
-              ],
-              "gloss": "friend"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "婚礼",
-              "py": [
-                "hūn",
-                "lǐ"
-              ],
-              "gloss": "wedding"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "改",
-          "pinyin": [
-            "gǎi"
-          ],
-          "meaning": "change, correct",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "想",
-              "py": [
-                "xiǎng"
-              ],
-              "gloss": "want to"
-            },
-            {
-              "kind": "word",
-              "text": "改",
-              "py": [
-                "gǎi"
-              ],
-              "gloss": "change, correct"
-            },
-            {
-              "kind": "word",
-              "text": "一下",
-              "py": [
-                "yí",
-                "xià"
-              ],
-              "gloss": "briefly (softens a request)"
-            },
-            {
-              "kind": "word",
-              "text": "时间",
-              "py": [
-                "shí",
-                "jiān"
-              ],
-              "gloss": "time"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "一",
-          "py": [
-            "yí"
-          ],
-          "gloss": "one, a"
-        },
-        {
-          "kind": "word",
-          "text": "句",
-          "py": [
-            "jù"
-          ],
-          "gloss": "measure word for sentences"
-        },
-        {
-          "kind": "word",
-          "text": "话",
-          "py": [
-            "huà"
-          ],
-          "gloss": "words, talk"
-        }
-      ],
-      "english_title": "One Sentence",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
-            "text": "婚礼",
+            "text": "女儿",
             "py": [
-              "hūn",
-              "lǐ"
+              "nǚ",
+              "ér"
             ],
-            "gloss": "wedding"
+            "gloss": "daughter"
           },
           {
             "kind": "word",
-            "text": "那天",
+            "text": "结婚",
             "py": [
-              "nà",
+              "jié",
+              "hūn"
+            ],
+            "gloss": "get married"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "that day"
+            "gloss": "day"
           },
           {
             "kind": "punct",
@@ -701,12 +541,11 @@
           },
           {
             "kind": "word",
-            "text": "父亲",
+            "text": "他",
             "py": [
-              "fù",
-              "qīn"
+              "tā"
             ],
-            "gloss": "father"
+            "gloss": "he, him"
           },
           {
             "kind": "word",
@@ -723,14 +562,6 @@
               "chū"
             ],
             "gloss": "out"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "word",
@@ -766,20 +597,12 @@
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "他",
-            "py": [
-              "tā"
-            ],
-            "gloss": "he, him"
-          },
           {
             "kind": "word",
             "text": "看",
@@ -841,7 +664,7 @@
             "py": [
               "zì"
             ],
-            "gloss": "character, written word"
+            "gloss": "written character"
           },
           {
             "kind": "word",
@@ -865,7 +688,7 @@
             "py": [
               "bu"
             ],
-            "gloss": "marks “can’t” between a verb and its result"
+            "gloss": "cannot, in a potential complement"
           },
           {
             "kind": "word",
@@ -886,85 +709,11 @@
         [
           {
             "kind": "word",
-            "text": "大厅",
-            "py": [
-              "dà",
-              "tīng"
-            ],
-            "gloss": "hall"
-          },
-          {
-            "kind": "word",
-            "text": "里",
-            "py": [
-              "lǐ"
-            ],
-            "gloss": "in, inside"
-          },
-          {
-            "kind": "word",
-            "text": "特别",
-            "py": [
-              "tè",
-              "bié"
-            ],
-            "gloss": "especially, very"
-          },
-          {
-            "kind": "word",
-            "text": "安静",
-            "py": [
-              "ān",
-              "jìng"
-            ],
-            "gloss": "quiet"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "最后",
-            "py": [
-              "zuì",
-              "hòu"
-            ],
-            "gloss": "last, finally"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "他",
             "py": [
               "tā"
             ],
             "gloss": "he, him"
-          },
-          {
-            "kind": "word",
-            "text": "把",
-            "py": [
-              "bǎ"
-            ],
-            "gloss": "shows what the action is done to"
-          },
-          {
-            "kind": "word",
-            "text": "纸",
-            "py": [
-              "zhǐ"
-            ],
-            "gloss": "paper"
           },
           {
             "kind": "word",
@@ -983,6 +732,14 @@
             "gloss": "down"
           },
           {
+            "kind": "word",
+            "text": "纸",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "paper"
+          },
+          {
             "kind": "punct",
             "text": "，",
             "py": [],
@@ -994,16 +751,15 @@
             "py": [
               "duì"
             ],
-            "gloss": "to, toward"
+            "gloss": "to"
           },
           {
             "kind": "word",
-            "text": "女儿",
+            "text": "她",
             "py": [
-              "nǚ",
-              "ér"
+              "tā"
             ],
-            "gloss": "daughter"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -1075,16 +831,14 @@
             "py": [
               "hēi"
             ],
-            "gloss": "black, dark"
+            "gloss": "the dark, dark"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "晚上",
@@ -1156,109 +910,15 @@
           }
         ]
       ],
-      "translation": "On the wedding day, he took out his ten pages.\nHe looked at his daughter, but he couldn’t say a single word.\nThe hall was very quiet.\nAt last, he put down the pages and said to her husband,\n“She’s been afraid of the dark ever since she was little.\nPlease leave a light on for her at night.”",
+      "translation": "A bride-to-be asked her father to say a few words on her wedding day.\nHe spent a month writing, made twenty revisions\nand ended up with ten pages.\nHe practiced in the kitchen every night\nuntil even the dog fell asleep listening.\nOn her wedding day he took out the ten pages.\nHe looked at his daughter and couldn’t get a word out.\nHe put down the pages and turned to her husband.\n“She’s been afraid of the dark since she was little. Please leave a light on for her at night.”",
       "focus": [
         {
-          "term": "却",
+          "term": "话",
           "pinyin": [
-            "què"
+            "huà"
           ],
-          "meaning": "but, yet",
+          "meaning": "words, something said",
           "example": [
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "累",
-              "py": [
-                "lèi"
-              ],
-              "gloss": "tired"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
-            {
-              "kind": "word",
-              "text": "却",
-              "py": [
-                "què"
-              ],
-              "gloss": "but, yet"
-            },
-            {
-              "kind": "word",
-              "text": "睡",
-              "py": [
-                "shuì"
-              ],
-              "gloss": "sleep"
-            },
-            {
-              "kind": "word",
-              "text": "不",
-              "py": [
-                "bu"
-              ],
-              "gloss": "marks “can’t” between a verb and its result"
-            },
-            {
-              "kind": "word",
-              "text": "着",
-              "py": [
-                "zháo"
-              ],
-              "gloss": "shows an action succeeds"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "留",
-          "pinyin": [
-            "liú"
-          ],
-          "meaning": "leave, keep",
-          "example": [
-            {
-              "kind": "word",
-              "text": "妈妈",
-              "py": [
-                "mā",
-                "ma"
-              ],
-              "gloss": "mom"
-            },
-            {
-              "kind": "word",
-              "text": "给",
-              "py": [
-                "gěi"
-              ],
-              "gloss": "for, to"
-            },
             {
               "kind": "word",
               "text": "我",
@@ -1269,11 +929,93 @@
             },
             {
               "kind": "word",
-              "text": "留",
+              "text": "还",
               "py": [
-                "liú"
+                "hái"
               ],
-              "gloss": "leave, keep"
+              "gloss": "still, also"
+            },
+            {
+              "kind": "word",
+              "text": "记得",
+              "py": [
+                "jì",
+                "de"
+              ],
+              "gloss": "remember"
+            },
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "说",
+              "py": [
+                "shuō"
+              ],
+              "gloss": "say, speak"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "话",
+              "py": [
+                "huà"
+              ],
+              "gloss": "words, talk"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "黑",
+          "pinyin": [
+            "hēi"
+          ],
+          "meaning": "dark",
+          "example": [
+            {
+              "kind": "word",
+              "text": "外面",
+              "py": [
+                "wài",
+                "miàn"
+              ],
+              "gloss": "outside"
+            },
+            {
+              "kind": "word",
+              "text": "已经",
+              "py": [
+                "yǐ",
+                "jīng"
+              ],
+              "gloss": "already"
+            },
+            {
+              "kind": "word",
+              "text": "黑",
+              "py": [
+                "hēi"
+              ],
+              "gloss": "the dark, dark"
             },
             {
               "kind": "word",
@@ -1282,15 +1024,6 @@
                 "le"
               ],
               "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "word",
-              "text": "晚饭",
-              "py": [
-                "wǎn",
-                "fàn"
-              ],
-              "gloss": "dinner"
             },
             {
               "kind": "punct",
