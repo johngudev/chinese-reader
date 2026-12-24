@@ -23,7 +23,7 @@
       "py": [
         "xià"
       ],
-      "gloss": "time (for quick actions like knocks)"
+      "gloss": "measure word for knocks"
     },
     {
       "kind": "word",
@@ -36,54 +36,44 @@
   ],
   "hsk_level": 4,
   "date": "2026-11-28",
-  "teaser": "Someone knocks on the door at midnight, three times, every night.",
+  "teaser": "Every night at midnight, three knocks sound at the door of a new home.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "每天",
+          "text": "敲",
           "py": [
-            "měi",
-            "tiān"
+            "qiāo"
           ],
-          "gloss": "every day"
+          "gloss": "knock"
         },
         {
           "kind": "word",
-          "text": "夜",
+          "text": "三",
           "py": [
-            "yè"
+            "sān"
           ],
-          "gloss": "night"
+          "gloss": "three"
         },
         {
           "kind": "word",
-          "text": "里",
+          "text": "下",
           "py": [
-            "lǐ"
+            "xià"
           ],
-          "gloss": "in, inside"
+          "gloss": "measure word for knocks"
         },
         {
           "kind": "word",
-          "text": "十二",
+          "text": "门",
           "py": [
-            "shí",
-            "èr"
+            "mén"
           ],
-          "gloss": "twelve"
-        },
-        {
-          "kind": "word",
-          "text": "点",
-          "py": [
-            "diǎn"
-          ],
-          "gloss": "o’clock"
+          "gloss": "door, gate"
         }
       ],
-      "english_title": "Every Midnight",
+      "english_title": "Three Knocks",
       "image": "01.webp",
       "lines": [
         [
@@ -136,37 +126,44 @@
           },
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
-            "text": "夜",
+            "text": "半夜",
             "py": [
+              "bàn",
               "yè"
             ],
-            "gloss": "night"
+            "gloss": "middle of the night"
           },
           {
             "kind": "word",
-            "text": "里",
+            "text": "十",
             "py": [
-              "lǐ"
+              "shí"
             ],
-            "gloss": "in, inside"
+            "gloss": "ten"
           },
           {
             "kind": "word",
-            "text": "十二",
+            "text": "二",
             "py": [
-              "shí",
               "èr"
             ],
-            "gloss": "twelve"
+            "gloss": "two"
           },
           {
             "kind": "word",
@@ -186,20 +183,44 @@
         [
           {
             "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
             "text": "都",
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
-            "text": "有人",
+            "text": "听见",
             "py": [
-              "yǒu",
+              "tīng",
+              "jiàn"
+            ],
+            "gloss": "hear"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
               "rén"
             ],
-            "gloss": "someone"
+            "gloss": "person, people"
           },
           {
             "kind": "word",
@@ -208,67 +229,6 @@
               "qiāo"
             ],
             "gloss": "knock"
-          },
-          {
-            "kind": "word",
-            "text": "门",
-            "py": [
-              "mén"
-            ],
-            "gloss": "door, gate"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "不",
-            "py": [
-              "bù"
-            ],
-            "gloss": "not"
-          },
-          {
-            "kind": "word",
-            "text": "多",
-            "py": [
-              "duō"
-            ],
-            "gloss": "many, much"
-          },
-          {
-            "kind": "word",
-            "text": "不",
-            "py": [
-              "bù"
-            ],
-            "gloss": "not"
-          },
-          {
-            "kind": "word",
-            "text": "少",
-            "py": [
-              "shǎo"
-            ],
-            "gloss": "few, little"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "正好",
-            "py": [
-              "zhèng",
-              "hǎo"
-            ],
-            "gloss": "exactly, just right; as it happens"
           },
           {
             "kind": "word",
@@ -284,7 +244,15 @@
             "py": [
               "xià"
             ],
-            "gloss": "time (for quick actions like knocks)"
+            "gloss": "measure word for knocks"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
           },
           {
             "kind": "punct",
@@ -304,12 +272,6 @@
             "gloss": "but"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "我",
             "py": [
@@ -319,12 +281,11 @@
           },
           {
             "kind": "word",
-            "text": "每次",
+            "text": "一",
             "py": [
-              "měi",
-              "cì"
+              "yì"
             ],
-            "gloss": "every time"
+            "gloss": "as soon as"
           },
           {
             "kind": "word",
@@ -360,11 +321,11 @@
           },
           {
             "kind": "word",
-            "text": "都",
+            "text": "就",
             "py": [
-              "dōu"
+              "jiù"
             ],
-            "gloss": "every time, always"
+            "gloss": "then, right away"
           },
           {
             "kind": "word",
@@ -384,77 +345,6 @@
             "gloss": "person, people"
           },
           {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "邻居",
-            "py": [
-              "lín",
-              "jū"
-            ],
-            "gloss": "neighbor"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "这个",
-            "py": [
-              "zhè",
-              "ge"
-            ],
-            "gloss": "this"
-          },
-          {
-            "kind": "word",
-            "text": "房子",
-            "py": [
-              "fáng",
-              "zi"
-            ],
-            "gloss": "house"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "老",
-            "py": [
-              "lǎo"
-            ],
-            "gloss": "old (of people)"
-          },
-          {
             "kind": "word",
             "text": "了",
             "py": [
@@ -464,87 +354,7 @@
           },
           {
             "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "谁",
-            "py": [
-              "shéi"
-            ],
-            "gloss": "who"
-          },
-          {
-            "kind": "word",
-            "text": "知道",
-            "py": [
-              "zhī",
-              "dào"
-            ],
-            "gloss": "know"
-          },
-          {
-            "kind": "word",
-            "text": "里面",
-            "py": [
-              "lǐ",
-              "miàn"
-            ],
-            "gloss": "inside"
-          },
-          {
-            "kind": "word",
-            "text": "还",
-            "py": [
-              "hái"
-            ],
-            "gloss": "still, also"
-          },
-          {
-            "kind": "word",
-            "text": "住",
-            "py": [
-              "zhù"
-            ],
-            "gloss": "live"
-          },
-          {
-            "kind": "word",
-            "text": "着",
-            "py": [
-              "zhe"
-            ],
-            "gloss": "marks an ongoing state or action"
-          },
-          {
-            "kind": "word",
-            "text": "谁",
-            "py": [
-              "shéi"
-            ],
-            "gloss": "who"
-          },
-          {
-            "kind": "word",
-            "text": "呢",
-            "py": [
-              "ne"
-            ],
-            "gloss": "adds a questioning tone"
-          },
-          {
-            "kind": "punct",
-            "text": "？",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -589,7 +399,7 @@
             "py": [
               "bu"
             ],
-            "gloss": "marks “can’t” between a verb and its result"
+            "gloss": "cannot, between verb and result"
           },
           {
             "kind": "word",
@@ -597,182 +407,13 @@
             "py": [
               "zháo"
             ],
-            "gloss": "shows an action succeeds"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "Since I moved into my new home, every night at midnight,\nsomeone knocks on the door, exactly three times, no more and no less.\nBut whenever I open the door, there is nobody there.\n“This is a very old house,” said my neighbor.\n“Who knows who else is living in it?”\nI was too nervous to sleep.",
-      "focus": [
-        {
-          "term": "正好",
-          "pinyin": [
-            "zhèng",
-            "hǎo"
-          ],
-          "meaning": "exactly, just right; as it happens",
-          "example": [
-            {
-              "kind": "word",
-              "text": "现在",
-              "py": [
-                "xiàn",
-                "zài"
-              ],
-              "gloss": "now"
-            },
-            {
-              "kind": "word",
-              "text": "正好",
-              "py": [
-                "zhèng",
-                "hǎo"
-              ],
-              "gloss": "exactly, just right; as it happens"
-            },
-            {
-              "kind": "word",
-              "text": "十二",
-              "py": [
-                "shí",
-                "èr"
-              ],
-              "gloss": "twelve"
-            },
-            {
-              "kind": "word",
-              "text": "点",
-              "py": [
-                "diǎn"
-              ],
-              "gloss": "o’clock"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "紧张",
-          "pinyin": [
-            "jǐn",
-            "zhāng"
-          ],
-          "meaning": "nervous",
-          "example": [
-            {
-              "kind": "word",
-              "text": "考试",
-              "py": [
-                "kǎo",
-                "shì"
-              ],
-              "gloss": "exam; take an exam"
-            },
-            {
-              "kind": "word",
-              "text": "以前",
-              "py": [
-                "yǐ",
-                "qián"
-              ],
-              "gloss": "before, in the past"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "紧张",
-              "py": [
-                "jǐn",
-                "zhāng"
-              ],
-              "gloss": "nervous"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "门",
-          "py": [
-            "mén"
-          ],
-          "gloss": "door, gate"
-        },
-        {
-          "kind": "word",
-          "text": "后面",
-          "py": [
-            "hòu",
-            "miàn"
-          ],
-          "gloss": "behind, at the back"
-        }
-      ],
-      "english_title": "Behind the Door",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "今天",
-            "py": [
-              "jīn",
-              "tiān"
-            ],
-            "gloss": "today"
+            "gloss": "fall asleep after 睡"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
           },
           {
             "kind": "word",
@@ -834,20 +475,19 @@
         [
           {
             "kind": "word",
-            "text": "十二",
+            "text": "这",
             "py": [
-              "shí",
-              "èr"
+              "zhè"
             ],
-            "gloss": "twelve"
+            "gloss": "this"
           },
           {
             "kind": "word",
-            "text": "点",
+            "text": "次",
             "py": [
-              "diǎn"
+              "cì"
             ],
-            "gloss": "o’clock"
+            "gloss": "time, occasion"
           },
           {
             "kind": "punct",
@@ -856,61 +496,35 @@
             "gloss": ""
           },
           {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
           },
           {
             "kind": "word",
-            "text": "咚",
+            "text": "一",
             "py": [
-              "dōng"
+              "yì"
             ],
-            "gloss": "knock! (sound)"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
+            "gloss": "as soon as"
           },
           {
             "kind": "word",
-            "text": "咚",
+            "text": "响",
             "py": [
-              "dōng"
+              "xiǎng"
             ],
-            "gloss": "knock! (sound)"
+            "gloss": "ring, sound"
           },
           {
             "kind": "punct",
-            "text": "！",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
-          {
-            "kind": "word",
-            "text": "咚",
-            "py": [
-              "dōng"
-            ],
-            "gloss": "knock! (sound)"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
           {
             "kind": "word",
             "text": "我",
@@ -921,28 +535,45 @@
           },
           {
             "kind": "word",
-            "text": "马上",
+            "text": "就",
             "py": [
-              "mǎ",
-              "shàng"
+              "jiù"
             ],
-            "gloss": "right away"
+            "gloss": "then, right away"
           },
           {
             "kind": "word",
-            "text": "开门",
+            "text": "打开",
             "py": [
-              "kāi",
+              "dǎ",
+              "kāi"
+            ],
+            "gloss": "open, turn on"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
               "mén"
             ],
-            "gloss": "open the door"
+            "gloss": "door, gate"
           },
           {
             "kind": "punct",
-            "text": "，",
+            "text": "。",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "低头",
@@ -950,7 +581,7 @@
               "dī",
               "tóu"
             ],
-            "gloss": "look down, lower one’s head"
+            "gloss": "lower one’s head"
           },
           {
             "kind": "word",
@@ -958,7 +589,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "marks a quick, short action"
+            "gloss": "on doing something"
           },
           {
             "kind": "word",
@@ -970,7 +601,7 @@
           },
           {
             "kind": "punct",
-            "text": "：",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -988,7 +619,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1033,38 +664,15 @@
           },
           {
             "kind": "word",
-            "text": "大声",
+            "text": "说",
             "py": [
-              "dà",
-              "shēng"
+              "shuō"
             ],
-            "gloss": "loudly"
-          },
-          {
-            "kind": "word",
-            "text": "笑",
-            "py": [
-              "xiào"
-            ],
-            "gloss": "laugh, smile"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
+            "gloss": "say, speak"
           },
           {
             "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -1119,37 +727,20 @@
             "gloss": "person, people"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
-              "tiān"
+              "měi"
             ],
-            "gloss": "every day"
+            "gloss": "every, each"
           },
           {
             "kind": "word",
-            "text": "夜",
+            "text": "晚",
             "py": [
-              "yè"
+              "wǎn"
             ],
             "gloss": "night"
-          },
-          {
-            "kind": "word",
-            "text": "里",
-            "py": [
-              "lǐ"
-            ],
-            "gloss": "in, inside"
           },
           {
             "kind": "word",
@@ -1157,7 +748,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1165,7 +756,7 @@
             "py": [
               "gěi"
             ],
-            "gloss": "give"
+            "gloss": "for, to"
           },
           {
             "kind": "word",
@@ -1181,7 +772,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1189,7 +780,7 @@
             "py": [
               "kuài"
             ],
-            "gloss": "piece"
+            "gloss": "piece of"
           },
           {
             "kind": "word",
@@ -1202,12 +793,6 @@
           {
             "kind": "punct",
             "text": "。",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
             "py": [],
             "gloss": ""
           }
@@ -1238,15 +823,6 @@
           },
           {
             "kind": "word",
-            "text": "每天",
-            "py": [
-              "měi",
-              "tiān"
-            ],
-            "gloss": "every day"
-          },
-          {
-            "kind": "word",
             "text": "也",
             "py": [
               "yě"
@@ -1260,7 +836,7 @@
               "zhǔn",
               "bèi"
             ],
-            "gloss": "prepare, get ready"
+            "gloss": "prepare"
           },
           {
             "kind": "word",
@@ -1268,7 +844,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -1276,7 +852,7 @@
             "py": [
               "kuài"
             ],
-            "gloss": "piece"
+            "gloss": "piece of"
           },
           {
             "kind": "word",
@@ -1294,23 +870,80 @@
           }
         ]
       ],
-      "translation": "Tonight, I decided to sit behind the door and wait.\nTwelve o’clock. “Knock! Knock! Knock!”\nI opened the door at once and looked down. It was a little dog!\nMy neighbor laughed out loud. “The person who lived here before\ngave him a piece of meat every night.”\nNow I have a piece of meat ready every night, too.",
+      "translation": "After moving into my new home, I heard it every night at midnight.\nSomeone knocked three times.\nBut every time I opened the door, there was nobody there.\nToo nervous to sleep, I decided to sit behind the door and wait.\nThis time I opened it at the first knock.\nI looked down. It was a little dog!\nMy neighbor said the last tenant gave it a piece of meat every night.\nNow I keep a piece ready too.",
       "focus": [
+        {
+          "term": "半夜",
+          "pinyin": [
+            "bàn",
+            "yè"
+          ],
+          "meaning": "midnight",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "半夜",
+              "py": [
+                "bàn",
+                "yè"
+              ],
+              "gloss": "middle of the night"
+            },
+            {
+              "kind": "word",
+              "text": "才",
+              "py": [
+                "cái"
+              ],
+              "gloss": "only then, not until"
+            },
+            {
+              "kind": "word",
+              "text": "到",
+              "py": [
+                "dào"
+              ],
+              "gloss": "arrive, reach"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "home, family"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
         {
           "term": "低头",
           "pinyin": [
             "dī",
             "tóu"
           ],
-          "meaning": "look down, lower one’s head",
+          "meaning": "to lower one’s head",
           "example": [
             {
               "kind": "word",
-              "text": "别",
+              "text": "他",
               "py": [
-                "bié"
+                "tā"
               ],
-              "gloss": "don’t"
+              "gloss": "he, him"
             },
             {
               "kind": "word",
@@ -1319,7 +952,7 @@
                 "dī",
                 "tóu"
               ],
-              "gloss": "look down, lower one’s head"
+              "gloss": "lower one’s head"
             },
             {
               "kind": "word",
@@ -1331,70 +964,44 @@
             },
             {
               "kind": "word",
-              "text": "手机",
+              "text": "了",
               "py": [
-                "shǒu",
-                "jī"
+                "le"
               ],
-              "gloss": "cell phone"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "以前",
-          "pinyin": [
-            "yǐ",
-            "qián"
-          ],
-          "meaning": "before, in the past",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
+              "gloss": "marks a completed action or a change"
             },
             {
               "kind": "word",
-              "text": "以前",
+              "text": "看",
               "py": [
-                "yǐ",
-                "qián"
+                "kàn"
               ],
-              "gloss": "before, in the past"
+              "gloss": "look at"
             },
             {
               "kind": "word",
-              "text": "住",
+              "text": "自己",
               "py": [
-                "zhù"
+                "zì",
+                "jǐ"
               ],
-              "gloss": "live"
+              "gloss": "oneself, by oneself"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "的",
               "py": [
-                "zài"
+                "de"
               ],
-              "gloss": "be at, be in"
+              "gloss": "links a description to a noun"
             },
             {
               "kind": "word",
-              "text": "国外",
+              "text": "鞋",
               "py": [
-                "guó",
-                "wài"
+                "xié"
               ],
-              "gloss": "abroad"
+              "gloss": "shoe"
             },
             {
               "kind": "punct",
