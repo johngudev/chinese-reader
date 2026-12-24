@@ -1,0 +1,1588 @@
+{
+  "english_title": "The Wrong Interview",
+  "title": [
+    {
+      "kind": "word",
+      "text": "走",
+      "py": [
+        "zǒu"
+      ],
+      "gloss": "walk, go"
+    },
+    {
+      "kind": "word",
+      "text": "错",
+      "py": [
+        "cuò"
+      ],
+      "gloss": "wrong, mistaken"
+    },
+    {
+      "kind": "word",
+      "text": "公司",
+      "py": [
+        "gōng",
+        "sī"
+      ],
+      "gloss": "company, office"
+    }
+  ],
+  "hsk_level": 3,
+  "date": "2026-12-23",
+  "teaser": "My interview was going beautifully until the manager offered me the job.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "回答",
+          "py": [
+            "huí",
+            "dá"
+          ],
+          "gloss": "answer"
+        },
+        {
+          "kind": "word",
+          "text": "得",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a verb to how it is done"
+        },
+        {
+          "kind": "word",
+          "text": "很",
+          "py": [
+            "hěn"
+          ],
+          "gloss": "very"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "py": [
+            "hǎo"
+          ],
+          "gloss": "good, well"
+        }
+      ],
+      "english_title": "A Good Interview",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for businesses"
+          },
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "word",
+            "text": "面试",
+            "py": [
+              "miàn",
+              "shì"
+            ],
+            "gloss": "job interview"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "着急",
+            "py": [
+              "zháo",
+              "jí"
+            ],
+            "gloss": "worried, anxious"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter, into"
+          },
+          {
+            "kind": "word",
+            "text": "办公室",
+            "py": [
+              "bàn",
+              "gōng",
+              "shì"
+            ],
+            "gloss": "office"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "right away, then"
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "start, begin"
+          },
+          {
+            "kind": "word",
+            "text": "介绍",
+            "py": [
+              "jiè",
+              "shào"
+            ],
+            "gloss": "introduce"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, much"
+          },
+          {
+            "kind": "word",
+            "text": "问题",
+            "py": [
+              "wèn",
+              "tí"
+            ],
+            "gloss": "question"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "回答",
+            "py": [
+              "huí",
+              "dá"
+            ],
+            "gloss": "answer"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "最后",
+            "py": [
+              "zuì",
+              "hòu"
+            ],
+            "gloss": "last, finally"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "上班",
+            "py": [
+              "shàng",
+              "bān"
+            ],
+            "gloss": "go to work"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "饭店",
+            "py": [
+              "fàn",
+              "diàn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "word",
+            "text": "正在",
+            "py": [
+              "zhèng",
+              "zài"
+            ],
+            "gloss": "in the middle of doing something"
+          },
+          {
+            "kind": "word",
+            "text": "招聘",
+            "py": [
+              "zhāo",
+              "pìn"
+            ],
+            "gloss": "recruit, hire"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "需要",
+            "py": [
+              "xū",
+              "yào"
+            ],
+            "gloss": "need"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "这样",
+            "py": [
+              "zhè",
+              "yàng"
+            ],
+            "gloss": "like this"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "饭店",
+            "py": [
+              "fàn",
+              "diàn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be, is"
+          },
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Today I went for an interview at a bank.\nI was in such a hurry that I started introducing myself the moment I walked into the office.\nThe manager asked a lot of questions. I answered them all well.\nFinally he said, “Great! Come to work tomorrow.\nOur restaurant is hiring, and you’re just the person we need!”\nA restaurant? I was supposed to be at the bank!",
+      "focus": [
+        {
+          "term": "面试",
+          "meaning": "job interview",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "明天",
+              "py": [
+                "míng",
+                "tiān"
+              ],
+              "gloss": "tomorrow"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "need to, have to"
+            },
+            {
+              "kind": "word",
+              "text": "去",
+              "py": [
+                "qù"
+              ],
+              "gloss": "go"
+            },
+            {
+              "kind": "word",
+              "text": "银行",
+              "py": [
+                "yín",
+                "háng"
+              ],
+              "gloss": "bank"
+            },
+            {
+              "kind": "word",
+              "text": "面试",
+              "py": [
+                "miàn",
+                "shì"
+              ],
+              "gloss": "job interview"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ],
+          "pinyin": [
+            "miàn",
+            "shì"
+          ]
+        },
+        {
+          "term": "招聘",
+          "meaning": "to recruit or hire",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "公司",
+              "py": [
+                "gōng",
+                "sī"
+              ],
+              "gloss": "company, office"
+            },
+            {
+              "kind": "word",
+              "text": "正在",
+              "py": [
+                "zhèng",
+                "zài"
+              ],
+              "gloss": "in the middle of doing something"
+            },
+            {
+              "kind": "word",
+              "text": "招聘",
+              "py": [
+                "zhāo",
+                "pìn"
+              ],
+              "gloss": "recruit, hire"
+            },
+            {
+              "kind": "word",
+              "text": "司机",
+              "py": [
+                "sī",
+                "jī"
+              ],
+              "gloss": "driver"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ],
+          "pinyin": [
+            "zhāo",
+            "pìn"
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "四",
+          "py": [
+            "sì"
+          ],
+          "gloss": "four"
+        },
+        {
+          "kind": "word",
+          "text": "楼",
+          "py": [
+            "lóu"
+          ],
+          "gloss": "floor"
+        },
+        {
+          "kind": "word",
+          "text": "和",
+          "py": [
+            "hé"
+          ],
+          "gloss": "and"
+        },
+        {
+          "kind": "word",
+          "text": "五",
+          "py": [
+            "wǔ"
+          ],
+          "gloss": "five"
+        },
+        {
+          "kind": "word",
+          "text": "楼",
+          "py": [
+            "lóu"
+          ],
+          "gloss": "floor"
+        }
+      ],
+      "english_title": "The Fourth Floor",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "五",
+            "py": [
+              "wǔ"
+            ],
+            "gloss": "five"
+          },
+          {
+            "kind": "word",
+            "text": "楼",
+            "py": [
+              "lóu"
+            ],
+            "gloss": "floor"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "饭店",
+            "py": [
+              "fàn",
+              "diàn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "四",
+            "py": [
+              "sì"
+            ],
+            "gloss": "four"
+          },
+          {
+            "kind": "word",
+            "text": "楼",
+            "py": [
+              "lóu"
+            ],
+            "gloss": "floor"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "不好意思",
+            "py": [
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
+            ],
+            "gloss": "embarrassed"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "对不起",
+            "py": [
+              "duì",
+              "bu",
+              "qǐ"
+            ],
+            "gloss": "sorry"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "word",
+            "text": "面试",
+            "py": [
+              "miàn",
+              "shì"
+            ],
+            "gloss": "job interview"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "word",
+            "text": "地方",
+            "py": [
+              "dì",
+              "fang"
+            ],
+            "gloss": "place"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "经理",
+            "py": [
+              "jīng",
+              "lǐ"
+            ],
+            "gloss": "manager"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没关系",
+            "py": [
+              "méi",
+              "guān",
+              "xi"
+            ],
+            "gloss": "it doesn’t matter"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, know how to"
+          },
+          {
+            "kind": "word",
+            "text": "做饭",
+            "py": [
+              "zuò",
+              "fàn"
+            ],
+            "gloss": "cook"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, know how to"
+          },
+          {
+            "kind": "word",
+            "text": "一点儿",
+            "py": [
+              "yì",
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "in that case"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "试",
+            "py": [
+              "shì"
+            ],
+            "gloss": "try"
+          },
+          {
+            "kind": "word",
+            "text": "试",
+            "py": [
+              "shi"
+            ],
+            "gloss": "try (repeated for a brief attempt)"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "现在",
+            "py": [
+              "xiàn",
+              "zài"
+            ],
+            "gloss": "now"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be, is"
+          },
+          {
+            "kind": "word",
+            "text": "饭店",
+            "py": [
+              "fàn",
+              "diàn"
+            ],
+            "gloss": "restaurant"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "厨师",
+            "py": [
+              "chú",
+              "shī"
+            ],
+            "gloss": "chef"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "prepare"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "菜",
+            "py": [
+              "cài"
+            ],
+            "gloss": "dish"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "The bank was on the fifth floor and the restaurant was on the fourth. I’d gone to the wrong place!\nEmbarrassed, I said, “I’m sorry. I’m here for a bank interview. I went to the wrong place.”\nThe manager smiled. “That’s all right. Can you cook?”\n“A little.” “Then give it a try!”\nNow I’m the chef at the restaurant,\nand the people from the bank come in every day to eat my cooking.",
+      "focus": [
+        {
+          "term": "面试",
+          "meaning": "job interview",
+          "example": [
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "面试",
+              "py": [
+                "miàn",
+                "shì"
+              ],
+              "gloss": "job interview"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be, is"
+            },
+            {
+              "kind": "word",
+              "text": "几",
+              "py": [
+                "jǐ"
+              ],
+              "gloss": "what number"
+            },
+            {
+              "kind": "word",
+              "text": "点",
+              "py": [
+                "diǎn"
+              ],
+              "gloss": "o’clock"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ],
+          "pinyin": [
+            "miàn",
+            "shì"
+          ]
+        },
+        {
+          "term": "厨师",
+          "meaning": "chef",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be, is"
+            },
+            {
+              "kind": "word",
+              "text": "饭店",
+              "py": [
+                "fàn",
+                "diàn"
+              ],
+              "gloss": "restaurant"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "厨师",
+              "py": [
+                "chú",
+                "shī"
+              ],
+              "gloss": "chef"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ],
+          "pinyin": [
+            "chú",
+            "shī"
+          ]
+        }
+      ]
+    }
+  ]
+}
