@@ -1,0 +1,18 @@
+IMAGES FOR: One Shoe from Every House (每家丢了一只鞋), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a group of villagers in nightclothes and coats, with lanterns: a big farmer with a beard, a grandmother with curlers, a thin teacher with glasses and a boy of about eight; a sleek black cat with green eyes; an enormous old tree; many different single shoes.
+
+PICTURE 1, saved as 01.webp (chapter 1: The Shoe Thief)
+Scene: a village square in the morning. The villagers stand in a circle, each wearing one shoe and one bare foot, or one shoe and one slipper, and point accusing fingers at one another: the bearded farmer in one rubber boot, the grandmother in one red shoe, the thin teacher in one brown shoe, the boy in one sneaker.
+Important: every single person is missing one shoe. That is the joke.
+
+PICTURE 2, saved as 02.webp (chapter 2: Under the Tree)
+Scene: the roots of an enormous old tree at night, lit by lanterns. A dozen single shoes stand in a cosy circle, a boot, a red shoe, a brown shoe, a sneaker, and in each one sleeps a tiny kitten of a different colour. The black mother cat with green eyes lies curled around them and looks up calmly. The villagers kneel behind the lanterns, speechless with tenderness.
+Important: each kitten in its own shoe. The shoes match the missing ones in the first picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

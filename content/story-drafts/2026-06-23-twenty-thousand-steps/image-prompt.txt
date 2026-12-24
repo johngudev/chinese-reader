@@ -1,0 +1,18 @@
+IMAGES FOR: Twenty Thousand Steps (两万步), 2 pictures, one for each chapter
+
+Keep these the same in every picture: Grandma, about seventy-five, with curly grey hair, big glasses and a flowery blouse; her dog, a young, lively, long-legged yellow dog; a ground-floor flat with a small green lawn outside.
+
+PICTURE 1, saved as 01.webp (chapter 1: Grandma Is Number One)
+Scene: a doctor’s office. Grandma sits proudly on a chair with her new phone held up like a gold medal. The young doctor claps his hands in admiration. Behind Grandma, her grandson, about twenty, scratches his head and looks very doubtful.
+Important: Grandma’s smile is a little too innocent. The phone screen cannot be read.
+
+PICTURE 2, saved as 02.webp (chapter 2: Where Is the Phone?)
+Scene: seen from inside the flat. In the foreground, Grandma sits deep in the sofa with her feet up, a half-eaten apple in her hand, watching television contentedly. Through the big open window behind her, the yellow dog races across the lawn after a butterfly, with a phone tied to its back in a little flowery bag.
+Important: both the lazy grandmother and the racing dog are clearly visible. The dog looks delighted.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

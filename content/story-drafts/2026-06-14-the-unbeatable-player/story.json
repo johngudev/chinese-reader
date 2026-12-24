@@ -1,0 +1,1443 @@
+{
+  "english_title": "The Unbeatable Player",
+  "title": [
+    {
+      "kind": "word",
+      "text": "赢",
+      "py": [
+        "yíng"
+      ],
+      "gloss": "win"
+    },
+    {
+      "kind": "word",
+      "text": "不",
+      "py": [
+        "bu"
+      ],
+      "gloss": "marks “can’t” between a verb and its result"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "liǎo"
+      ],
+      "gloss": "be able to (after a verb)"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "人",
+      "py": [
+        "rén"
+      ],
+      "gloss": "person, people"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-06-14",
+  "teaser": "Every night, a boy loses his favorite game to the same mysterious player.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "punct",
+          "text": "“",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "早",
+          "py": [
+            "zǎo"
+          ],
+          "gloss": "early"
+        },
+        {
+          "kind": "word",
+          "text": "点儿",
+          "py": [
+            "diǎn",
+            "r"
+          ],
+          "gloss": "a little, some"
+        },
+        {
+          "kind": "word",
+          "text": "睡",
+          "py": [
+            "shuì"
+          ],
+          "gloss": "sleep"
+        },
+        {
+          "kind": "punct",
+          "text": "”",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "“Go to Bed Early”",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "网上",
+            "py": [
+              "wǎng",
+              "shang"
+            ],
+            "gloss": "online"
+          },
+          {
+            "kind": "word",
+            "text": "玩",
+            "py": [
+              "wán"
+            ],
+            "gloss": "play, have fun"
+          },
+          {
+            "kind": "word",
+            "text": "游戏",
+            "py": [
+              "yóu",
+              "xì"
+            ],
+            "gloss": "game"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "特别",
+            "py": [
+              "tè",
+              "bié"
+            ],
+            "gloss": "especially, very"
+          },
+          {
+            "kind": "word",
+            "text": "厉害",
+            "py": [
+              "lì",
+              "hai"
+            ],
+            "gloss": "amazing, very good; severe"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "从来",
+            "py": [
+              "cóng",
+              "lái"
+            ],
+            "gloss": "always; (with 不 or 没) never"
+          },
+          {
+            "kind": "word",
+            "text": "没",
+            "py": [
+              "méi"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "赢",
+            "py": [
+              "yíng"
+            ],
+            "gloss": "win"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "marks a past experience"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "那个",
+            "py": [
+              "nà",
+              "ge"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "名字",
+            "py": [
+              "míng",
+              "zi"
+            ],
+            "gloss": "name"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "be called"
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "early"
+          },
+          {
+            "kind": "word",
+            "text": "点儿",
+            "py": [
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, some"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "每次",
+            "py": [
+              "měi",
+              "cì"
+            ],
+            "gloss": "every time"
+          },
+          {
+            "kind": "word",
+            "text": "赢",
+            "py": [
+              "yíng"
+            ],
+            "gloss": "win"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "just, exactly"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to, until"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "只好",
+            "py": [
+              "zhǐ",
+              "hǎo"
+            ],
+            "gloss": "have no choice but to"
+          },
+          {
+            "kind": "word",
+            "text": "关",
+            "py": [
+              "guān"
+            ],
+            "gloss": "turn off, close"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "电脑",
+            "py": [
+              "diàn",
+              "nǎo"
+            ],
+            "gloss": "computer"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "睡觉",
+            "py": [
+              "shuì",
+              "jiào"
+            ],
+            "gloss": "sleep, go to bed"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Every night, my son plays a game online.\nOne player is so good that my son has never beaten him.\nThat player’s name is “Go to Bed Early.”\nEvery time he wins, he says, “That’s all for today. Good night!”\nSo my son has to turn off the computer and go to bed.",
+      "focus": [
+        {
+          "term": "赢",
+          "pinyin": [
+            "yíng"
+          ],
+          "meaning": "win",
+          "example": [
+            {
+              "kind": "word",
+              "text": "昨天",
+              "py": [
+                "zuó",
+                "tiān"
+              ],
+              "gloss": "yesterday"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "比赛",
+              "py": [
+                "bǐ",
+                "sài"
+              ],
+              "gloss": "match, competition"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "赢",
+              "py": [
+                "yíng"
+              ],
+              "gloss": "win"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "厉害",
+          "pinyin": [
+            "lì",
+            "hai"
+          ],
+          "meaning": "amazing, very good; severe",
+          "example": [
+            {
+              "kind": "word",
+              "text": "你",
+              "py": [
+                "nǐ"
+              ],
+              "gloss": "you"
+            },
+            {
+              "kind": "word",
+              "text": "真",
+              "py": [
+                "zhēn"
+              ],
+              "gloss": "really"
+            },
+            {
+              "kind": "word",
+              "text": "厉害",
+              "py": [
+                "lì",
+                "hai"
+              ],
+              "gloss": "amazing, very good; severe"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "都",
+              "py": [
+                "dōu"
+              ],
+              "gloss": "all"
+            },
+            {
+              "kind": "word",
+              "text": "做",
+              "py": [
+                "zuò"
+              ],
+              "gloss": "do, make"
+            },
+            {
+              "kind": "word",
+              "text": "对",
+              "py": [
+                "duì"
+              ],
+              "gloss": "right, correct"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "厨房",
+          "py": [
+            "chú",
+            "fáng"
+          ],
+          "gloss": "kitchen"
+        },
+        {
+          "kind": "word",
+          "text": "里",
+          "py": [
+            "lǐ"
+          ],
+          "gloss": "in, inside"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "灯",
+          "py": [
+            "dēng"
+          ],
+          "gloss": "lamp, light"
+        }
+      ],
+      "english_title": "In the Kitchen",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "夜",
+            "py": [
+              "yè"
+            ],
+            "gloss": "night"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "起来",
+            "py": [
+              "qǐ",
+              "lái"
+            ],
+            "gloss": "get up"
+          },
+          {
+            "kind": "word",
+            "text": "喝",
+            "py": [
+              "hē"
+            ],
+            "gloss": "drink"
+          },
+          {
+            "kind": "word",
+            "text": "水",
+            "py": [
+              "shuǐ"
+            ],
+            "gloss": "water"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "厨房",
+            "py": [
+              "chú",
+              "fáng"
+            ],
+            "gloss": "kitchen"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "lamp, light"
+          },
+          {
+            "kind": "word",
+            "text": "亮",
+            "py": [
+              "liàng"
+            ],
+            "gloss": "bright; be lit"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "戴",
+            "py": [
+              "dài"
+            ],
+            "gloss": "wear (glasses, a hat)"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "眼镜",
+            "py": [
+              "yǎn",
+              "jìng"
+            ],
+            "gloss": "glasses"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "电脑",
+            "py": [
+              "diàn",
+              "nǎo"
+            ],
+            "gloss": "computer"
+          },
+          {
+            "kind": "word",
+            "text": "前面",
+            "py": [
+              "qián",
+              "miàn"
+            ],
+            "gloss": "in front, ahead"
+          },
+          {
+            "kind": "word",
+            "text": "练习",
+            "py": [
+              "liàn",
+              "xí"
+            ],
+            "gloss": "practice"
+          },
+          {
+            "kind": "word",
+            "text": "游戏",
+            "py": [
+              "yóu",
+              "xì"
+            ],
+            "gloss": "game"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "儿子",
+            "py": [
+              "ér",
+              "zi"
+            ],
+            "gloss": "son"
+          },
+          {
+            "kind": "word",
+            "text": "吃惊",
+            "py": [
+              "chī",
+              "jīng"
+            ],
+            "gloss": "surprised"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "‘",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "early"
+          },
+          {
+            "kind": "word",
+            "text": "点儿",
+            "py": [
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, some"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "punct",
+            "text": "’",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "原来",
+            "py": [
+              "yuán",
+              "lái"
+            ],
+            "gloss": "so it turns out that"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "不好意思",
+            "py": [
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
+            ],
+            "gloss": "embarrassed"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "为了",
+            "py": [
+              "wèi",
+              "le"
+            ],
+            "gloss": "in order to"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, make"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "早",
+            "py": [
+              "zǎo"
+            ],
+            "gloss": "early"
+          },
+          {
+            "kind": "word",
+            "text": "点儿",
+            "py": [
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, some"
+          },
+          {
+            "kind": "word",
+            "text": "睡",
+            "py": [
+              "shuì"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "练",
+            "py": [
+              "liàn"
+            ],
+            "gloss": "practice"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "月",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "month"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "One night, my son got up for a drink of water\nand saw a light on in the kitchen.\nMom was sitting at a computer with her glasses on, practicing the game.\n“So ‘Go to Bed Early’ is you!” he said, astonished.\nMom smiled, embarrassed.\n“To get you to bed early, I practiced for three months.”",
+      "focus": [
+        {
+          "term": "戴",
+          "pinyin": [
+            "dài"
+          ],
+          "meaning": "wear (glasses, a hat)",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "戴",
+              "py": [
+                "dài"
+              ],
+              "gloss": "wear (glasses, a hat)"
+            },
+            {
+              "kind": "word",
+              "text": "着",
+              "py": [
+                "zhe"
+              ],
+              "gloss": "marks an ongoing state or action"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yí"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "py": [
+                "ge"
+              ],
+              "gloss": "general measure word"
+            },
+            {
+              "kind": "word",
+              "text": "红",
+              "py": [
+                "hóng"
+              ],
+              "gloss": "red"
+            },
+            {
+              "kind": "word",
+              "text": "帽子",
+              "py": [
+                "mào",
+                "zi"
+              ],
+              "gloss": "hat"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "眼镜",
+          "pinyin": [
+            "yǎn",
+            "jìng"
+          ],
+          "meaning": "glasses",
+          "example": [
+            {
+              "kind": "word",
+              "text": "没有",
+              "py": [
+                "méi",
+                "yǒu"
+              ],
+              "gloss": "not have, there is no"
+            },
+            {
+              "kind": "word",
+              "text": "眼镜",
+              "py": [
+                "yǎn",
+                "jìng"
+              ],
+              "gloss": "glasses"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "py": [
+                "kàn"
+              ],
+              "gloss": "look at"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "py": [
+                "bu"
+              ],
+              "gloss": "marks “can’t” between a verb and its result"
+            },
+            {
+              "kind": "word",
+              "text": "清楚",
+              "py": [
+                "qīng",
+                "chu"
+              ],
+              "gloss": "clear"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

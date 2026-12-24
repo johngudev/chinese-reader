@@ -1,0 +1,18 @@
+IMAGES FOR: Three in the Morning (早上三个，晚上四个), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1 is set in ancient China: an old man with a white topknot and a straw cape, a dozen lively brown monkeys, a basket of red apples. Chapter 2 is set today: a woman of about thirty with shoulder-length hair and a grey coat, a very smart shop assistant with a bow tie, a red winter coat in a shop.
+
+PICTURE 1, saved as 01.webp (chapter 1: The Clever Monkeys)
+Scene: ancient China, a sunny clearing with a thatched hut. The old man with the white topknot sits on a stump beside a basket of red apples and holds up four fingers of one hand and three of the other with a perfectly innocent face. Around him, a dozen monkeys dance, throw their arms up, hug each other and turn somersaults with joy.
+Important: the four fingers and three fingers are easy to count.
+
+PICTURE 2, saved as 02.webp (chapter 2: Twenty Percent Off)
+Scene: a bedroom in the evening. The woman stands in front of a tall mirror wearing one new red winter coat and holding up a second one that is exactly the same; her delighted smile is just collapsing. In the mirror, where her reflection should be, a brown monkey in the same red coat looks back at her and holds up four fingers of one hand and three of the other.
+Important: the monkey in the mirror is the punchline. No readable price tags.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

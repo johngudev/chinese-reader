@@ -1,0 +1,18 @@
+IMAGES FOR: Breakfast and Dinner (早饭和晚饭), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a man of about thirty with short hair and a navy sweater; a woman of about thirty with a chin-length bob and a white blouse; two kitchens on opposite sides of the world.
+
+PICTURE 1, saved as 01.webp (chapter 1: One Meal Together)
+Scene: one picture made of two kitchens joined in the middle by a soft edge, as if they shared a single table. On the left, morning sun, coffee and bread: the man in the navy sweater raises his cup. On the right, a rainy evening, a lamp, rice and a bowl of soup: the woman with the bob raises her bowl. Each looks at the other across the join.
+Important: they seem to sit at the same table, half in the morning and half at night.
+
+PICTURE 2, saved as 02.webp (chapter 2: Come Down)
+Scene: a little restaurant on the ground floor of an apartment building in the evening. The man in the navy sweater sits at a table for two by the window, with steaming dishes and an empty chair in front of him and a big suitcase beside him. Through the window behind him we see the woman, in house slippers and with wet hair, running down the last steps of the building with her arms already open.
+Important: she is about to reach him. Joy.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

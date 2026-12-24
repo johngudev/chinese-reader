@@ -1,0 +1,1289 @@
+{
+  "english_title": "Twenty Thousand Steps",
+  "title": [
+    {
+      "kind": "word",
+      "text": "两万",
+      "py": [
+        "liǎng",
+        "wàn"
+      ],
+      "gloss": "twenty thousand"
+    },
+    {
+      "kind": "word",
+      "text": "步",
+      "py": [
+        "bù"
+      ],
+      "gloss": "step"
+    }
+  ],
+  "hsk_level": 3,
+  "date": "2026-06-23",
+  "teaser": "Grandma’s new phone counts her steps, and the numbers are amazing.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "奶奶",
+          "py": [
+            "nǎi",
+            "nai"
+          ],
+          "gloss": "grandma; a polite name for an old woman"
+        },
+        {
+          "kind": "word",
+          "text": "第一",
+          "py": [
+            "dì",
+            "yī"
+          ],
+          "gloss": "first"
+        }
+      ],
+      "english_title": "Grandma Is Number One",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "告诉",
+            "py": [
+              "gào",
+              "su"
+            ],
+            "gloss": "tell"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "多少",
+            "py": [
+              "duō",
+              "shao"
+            ],
+            "gloss": "how much, how many"
+          },
+          {
+            "kind": "word",
+            "text": "步",
+            "py": [
+              "bù"
+            ],
+            "gloss": "step"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "第一",
+            "py": [
+              "dì",
+              "yī"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "两千",
+            "py": [
+              "liǎng",
+              "qiān"
+            ],
+            "gloss": "two thousand"
+          },
+          {
+            "kind": "word",
+            "text": "步",
+            "py": [
+              "bù"
+            ],
+            "gloss": "step"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "星期",
+            "py": [
+              "xīng",
+              "qī"
+            ],
+            "gloss": "week"
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "每天",
+            "py": [
+              "měi",
+              "tiān"
+            ],
+            "gloss": "every day"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "两万",
+            "py": [
+              "liǎng",
+              "wàn"
+            ],
+            "gloss": "twenty thousand"
+          },
+          {
+            "kind": "word",
+            "text": "步",
+            "py": [
+              "bù"
+            ],
+            "gloss": "step"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "医生",
+            "py": [
+              "yī",
+              "shēng"
+            ],
+            "gloss": "doctor"
+          },
+          {
+            "kind": "word",
+            "text": "高兴",
+            "py": [
+              "gāo",
+              "xìng"
+            ],
+            "gloss": "happy, glad"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "身体",
+            "py": [
+              "shēn",
+              "tǐ"
+            ],
+            "gloss": "body, health"
+          },
+          {
+            "kind": "word",
+            "text": "真",
+            "py": [
+              "zhēn"
+            ],
+            "gloss": "really"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "平时",
+            "py": [
+              "píng",
+              "shí"
+            ],
+            "gloss": "usually, normally"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "爱",
+            "py": [
+              "ài"
+            ],
+            "gloss": "love"
+          },
+          {
+            "kind": "word",
+            "text": "走路",
+            "py": [
+              "zǒu",
+              "lù"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds warmth or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Grandma bought a new phone. It can tell her\nhow many steps she walks every day.\nOn the first day, Grandma walked two thousand steps.\nA week later, she was walking twenty thousand steps a day!\n“You’re in wonderful health!” said the doctor happily.\nBut Grandma doesn’t usually like walking!",
+      "focus": [
+        {
+          "term": "步",
+          "pinyin": [
+            "bù"
+          ],
+          "meaning": "step",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "走",
+              "py": [
+                "zǒu"
+              ],
+              "gloss": "walk, go"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "五千",
+              "py": [
+                "wǔ",
+                "qiān"
+              ],
+              "gloss": "five thousand"
+            },
+            {
+              "kind": "word",
+              "text": "步",
+              "py": [
+                "bù"
+              ],
+              "gloss": "step"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "平时",
+          "pinyin": [
+            "píng",
+            "shí"
+          ],
+          "meaning": "usually, normally",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "平时",
+              "py": [
+                "píng",
+                "shí"
+              ],
+              "gloss": "usually, normally"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "py": [
+                "bù"
+              ],
+              "gloss": "not"
+            },
+            {
+              "kind": "word",
+              "text": "喝",
+              "py": [
+                "hē"
+              ],
+              "gloss": "drink"
+            },
+            {
+              "kind": "word",
+              "text": "酒",
+              "py": [
+                "jiǔ"
+              ],
+              "gloss": "alcohol"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "手机",
+          "py": [
+            "shǒu",
+            "jī"
+          ],
+          "gloss": "cell phone"
+        },
+        {
+          "kind": "word",
+          "text": "在",
+          "py": [
+            "zài"
+          ],
+          "gloss": "be at, be in"
+        },
+        {
+          "kind": "word",
+          "text": "哪儿",
+          "py": [
+            "nǎ",
+            "r"
+          ],
+          "gloss": "where"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "Where Is the Phone?",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "星期天",
+            "py": [
+              "xīng",
+              "qī",
+              "tiān"
+            ],
+            "gloss": "Sunday"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "visit"
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "沙发",
+            "py": [
+              "shā",
+              "fā"
+            ],
+            "gloss": "sofa"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一边",
+            "py": [
+              "yì",
+              "biān"
+            ],
+            "gloss": "while (doing two things at once)"
+          },
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "苹果",
+            "py": [
+              "píng",
+              "guǒ"
+            ],
+            "gloss": "apple"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一边",
+            "py": [
+              "yì",
+              "biān"
+            ],
+            "gloss": "while (doing two things at once)"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "watch, see"
+          },
+          {
+            "kind": "word",
+            "text": "电视",
+            "py": [
+              "diàn",
+              "shì"
+            ],
+            "gloss": "television"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, go"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一万",
+            "py": [
+              "yí",
+              "wàn"
+            ],
+            "gloss": "ten thousand"
+          },
+          {
+            "kind": "word",
+            "text": "步",
+            "py": [
+              "bù"
+            ],
+            "gloss": "step"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "外面",
+            "py": [
+              "wài",
+              "miàn"
+            ],
+            "gloss": "outside"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "marks a quick, short action"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "草地",
+            "py": [
+              "cǎo",
+              "dì"
+            ],
+            "gloss": "lawn, grass"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shang"
+            ],
+            "gloss": "on, in"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "back (as in “back and forth”)"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "forth (as in “back and forth”)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "手机",
+            "py": [
+              "shǒu",
+              "jī"
+            ],
+            "gloss": "cell phone"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "word",
+            "text": "身上",
+            "py": [
+              "shēn",
+              "shang"
+            ],
+            "gloss": "on one’s body"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "On Sunday, I went to see Grandma.\nShe was sitting on the sofa, eating an apple and watching TV.\n“I’ve already walked ten thousand steps today!” she said.\nI took a look outside.\nThe dog was running around on the grass,\nand Grandma’s phone was on the dog!",
+      "focus": [
+        {
+          "term": "一边",
+          "pinyin": [
+            "yì",
+            "biān"
+          ],
+          "meaning": "while (doing two things at once)",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "一边",
+              "py": [
+                "yì",
+                "biān"
+              ],
+              "gloss": "while (doing two things at once)"
+            },
+            {
+              "kind": "word",
+              "text": "走",
+              "py": [
+                "zǒu"
+              ],
+              "gloss": "walk, go"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "一边",
+              "py": [
+                "yì",
+                "biān"
+              ],
+              "gloss": "while (doing two things at once)"
+            },
+            {
+              "kind": "word",
+              "text": "听",
+              "py": [
+                "tīng"
+              ],
+              "gloss": "listen"
+            },
+            {
+              "kind": "word",
+              "text": "歌",
+              "py": [
+                "gē"
+              ],
+              "gloss": "song"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "身上",
+          "pinyin": [
+            "shēn",
+            "shang"
+          ],
+          "meaning": "on one’s body",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "身上",
+              "py": [
+                "shēn",
+                "shang"
+              ],
+              "gloss": "on one’s body"
+            },
+            {
+              "kind": "word",
+              "text": "没有",
+              "py": [
+                "méi",
+                "yǒu"
+              ],
+              "gloss": "not have, there is no"
+            },
+            {
+              "kind": "word",
+              "text": "钱",
+              "py": [
+                "qián"
+              ],
+              "gloss": "money"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

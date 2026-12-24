@@ -1,0 +1,18 @@
+IMAGES FOR: Stealing the Bell (偷铃铛的人), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1 is set in ancient China: a thin man with a thin moustache and a dark blue robe, a big shiny bronze bell over a red door, and the owner of the house in a nightcap. Chapter 2 is set today: a girl of three with two tiny pigtails and polka-dot pyjamas, her brother, about eleven, and their mother with a striped apron.
+
+PICTURE 1, saved as 01.webp (chapter 1: Covering His Ears)
+Scene: ancient China, a quiet street in the moonlight. The thin man with the thin moustache stands on tiptoe under a big bronze bell that hangs over a red door. He has tied a scarf around his own ears and pulls at the bell with a blissful smile, while the bell rings so loudly that the roof tiles jump. In all the windows, lights go on, and the owner in his nightcap stands right behind him with his hands on his hips.
+Important: his blissful, deaf smile is the joke.
+
+PICTURE 2, saved as 02.webp (chapter 2: Closing Her Eyes)
+Scene: a kitchen in the afternoon. The tiny girl in polka-dot pyjamas sits on the floor in the light of the open fridge with half a cream cake between her knees, cream up to her ears, a spoon in her hand and her eyes squeezed tightly shut, completely sure that she is invisible. Her brother crouches beside her. Behind both of them stands their mother in the striped apron with her hand over her mouth, shaking with silent laughter.
+Important: the closed eyes and the mother right behind her.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

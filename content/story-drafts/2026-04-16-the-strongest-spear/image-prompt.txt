@@ -1,0 +1,18 @@
+IMAGES FOR: The Strongest Spear (矛和盾), 2 pictures, one for each chapter
+
+Keep these the same in every picture: chapter 1 is set in ancient China: a loud street seller with a long moustache and a colourful robe, a tall spear and a big round bronze shield, and a boy with a clever face. Chapter 2 is set today: a wife of about thirty with a high ponytail, lying on a sofa, and her husband of the same age with an apron and a wok.
+
+PICTURE 1, saved as 01.webp (chapter 1: Two Perfect Things)
+Scene: ancient China, a lively market street. The loud seller with the long moustache stands on a box, the tall spear in his right hand and the big round shield in his left, and has just stopped in the middle of a sentence, his mouth open. In front of the crowd stands a small boy with a clever face, pointing with one finger at the spear and with the other at the shield. The crowd begins to laugh.
+Important: the two pointing fingers. Nobody is fighting.
+
+PICTURE 2, saved as 02.webp (chapter 2: Anything Is Fine)
+Scene: a small apartment in the evening. The wife with the high ponytail lies on the sofa with a cushion on her stomach and waves one hand as if to say “anything,” while shaking her head at the same time. The husband in the apron stands in front of her, a wok held up like a shield in his left hand and a long cooking ladle like a spear in his right, completely lost.
+Important: the wok and the ladle repeat the shield and spear of the first picture. That is the joke.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

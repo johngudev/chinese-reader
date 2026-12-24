@@ -1,0 +1,1298 @@
+{
+  "english_title": "The Dragon Needs a Job",
+  "title": [
+    {
+      "kind": "word",
+      "text": "龙",
+      "py": [
+        "lóng"
+      ],
+      "gloss": "dragon"
+    },
+    {
+      "kind": "word",
+      "text": "找",
+      "py": [
+        "zhǎo"
+      ],
+      "gloss": "look for"
+    },
+    {
+      "kind": "word",
+      "text": "工作",
+      "py": [
+        "gōng",
+        "zuò"
+      ],
+      "gloss": "work, job"
+    }
+  ],
+  "hsk_level": 4,
+  "date": "2026-12-03",
+  "teaser": "A dragon is too big for the bank and too dangerous for the library.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "太",
+          "py": [
+            "tài"
+          ],
+          "gloss": "too, so"
+        },
+        {
+          "kind": "word",
+          "text": "大",
+          "py": [
+            "dà"
+          ],
+          "gloss": "big"
+        },
+        {
+          "kind": "punct",
+          "text": "，",
+          "py": [],
+          "gloss": ""
+        },
+        {
+          "kind": "word",
+          "text": "太",
+          "py": [
+            "tài"
+          ],
+          "gloss": "too, so"
+        },
+        {
+          "kind": "word",
+          "text": "热",
+          "py": [
+            "rè"
+          ],
+          "gloss": "hot"
+        }
+      ],
+      "english_title": "Too Big, Too Hot",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "龙",
+            "py": [
+              "lóng"
+            ],
+            "gloss": "dragon"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "want to"
+          },
+          {
+            "kind": "word",
+            "text": "找",
+            "py": [
+              "zhǎo"
+            ],
+            "gloss": "look for"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "份",
+            "py": [
+              "fèn"
+            ],
+            "gloss": "measure word for jobs or documents"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "银行",
+            "py": [
+              "yín",
+              "háng"
+            ],
+            "gloss": "bank"
+          },
+          {
+            "kind": "word",
+            "text": "拒绝",
+            "py": [
+              "jù",
+              "jué"
+            ],
+            "gloss": "refuse, turn down"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "因为",
+            "py": [
+              "yīn",
+              "wèi"
+            ],
+            "gloss": "because"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter, into"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bu"
+            ],
+            "gloss": "marks “can’t” between a verb and its result"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "liǎo"
+            ],
+            "gloss": "be able to (after a verb)"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "图书馆",
+            "py": [
+              "tú",
+              "shū",
+              "guǎn"
+            ],
+            "gloss": "library"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "拒绝",
+            "py": [
+              "jù",
+              "jué"
+            ],
+            "gloss": "refuse, turn down"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "因为",
+            "py": [
+              "yīn",
+              "wèi"
+            ],
+            "gloss": "because"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "as soon as (with 就)"
+          },
+          {
+            "kind": "word",
+            "text": "咳嗽",
+            "py": [
+              "ké",
+              "sou"
+            ],
+            "gloss": "cough"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "书",
+            "py": [
+              "shū"
+            ],
+            "gloss": "book"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "可能",
+            "py": [
+              "kě",
+              "néng"
+            ],
+            "gloss": "maybe, possible"
+          },
+          {
+            "kind": "word",
+            "text": "着火",
+            "py": [
+              "zháo",
+              "huǒ"
+            ],
+            "gloss": "catch fire"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "every time, always"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do, make"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bu"
+            ],
+            "gloss": "marks “can’t” between a verb and its result"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "龙",
+            "py": [
+              "lóng"
+            ],
+            "gloss": "dragon"
+          },
+          {
+            "kind": "word",
+            "text": "伤心",
+            "py": [
+              "shāng",
+              "xīn"
+            ],
+            "gloss": "sad, heartbroken"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit; ride in"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "路边",
+            "py": [
+              "lù",
+              "biān"
+            ],
+            "gloss": "roadside"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "A dragon was looking for a job.\nThe bank turned him down because he couldn’t get through the door.\nThe library turned him down, too,\nbecause if he coughed, the books might catch fire.\n“I’m no good at anything.”\nThe dragon sat down sadly by the side of the road.",
+      "focus": [
+        {
+          "term": "龙",
+          "pinyin": [
+            "lóng"
+          ],
+          "meaning": "dragon",
+          "example": [
+            {
+              "kind": "word",
+              "text": "中国",
+              "py": [
+                "zhōng",
+                "guó"
+              ],
+              "gloss": "China"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "很多",
+              "py": [
+                "hěn",
+                "duō"
+              ],
+              "gloss": "many, a lot of"
+            },
+            {
+              "kind": "word",
+              "text": "龙",
+              "py": [
+                "lóng"
+              ],
+              "gloss": "dragon"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "故事",
+              "py": [
+                "gù",
+                "shi"
+              ],
+              "gloss": "story"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "拒绝",
+          "pinyin": [
+            "jù",
+            "jué"
+          ],
+          "meaning": "refuse, turn down",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he, him"
+            },
+            {
+              "kind": "word",
+              "text": "拒绝",
+              "py": [
+                "jù",
+                "jué"
+              ],
+              "gloss": "refuse, turn down"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "礼物",
+              "py": [
+                "lǐ",
+                "wù"
+              ],
+              "gloss": "gift"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "寒冷",
+          "py": [
+            "hán",
+            "lěng"
+          ],
+          "gloss": "cold"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "晚上",
+          "py": [
+            "wǎn",
+            "shang"
+          ],
+          "gloss": "evening, night"
+        }
+      ],
+      "english_title": "A Cold Night",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "旁边",
+            "py": [
+              "páng",
+              "biān"
+            ],
+            "gloss": "beside, next to"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "烤肉店",
+            "py": [
+              "kǎo",
+              "ròu",
+              "diàn"
+            ],
+            "gloss": "barbecue restaurant"
+          },
+          {
+            "kind": "word",
+            "text": "突然",
+            "py": [
+              "tū",
+              "rán"
+            ],
+            "gloss": "suddenly"
+          },
+          {
+            "kind": "word",
+            "text": "没",
+            "py": [
+              "méi"
+            ],
+            "gloss": "did not, have not"
+          },
+          {
+            "kind": "word",
+            "text": "火",
+            "py": [
+              "huǒ"
+            ],
+            "gloss": "fire"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "客人",
+            "py": [
+              "kè",
+              "rén"
+            ],
+            "gloss": "guest, customer"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "makes a word for people plural"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "饿",
+            "py": [
+              "è"
+            ],
+            "gloss": "hungry"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state or action"
+          },
+          {
+            "kind": "word",
+            "text": "肚子",
+            "py": [
+              "dù",
+              "zi"
+            ],
+            "gloss": "stomach, belly"
+          },
+          {
+            "kind": "word",
+            "text": "等",
+            "py": [
+              "děng"
+            ],
+            "gloss": "wait"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "师傅",
+            "py": [
+              "shī",
+              "fu"
+            ],
+            "gloss": "a polite name for a skilled worker"
+          },
+          {
+            "kind": "word",
+            "text": "急",
+            "py": [
+              "jí"
+            ],
+            "gloss": "anxious, worried"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "满",
+            "py": [
+              "mǎn"
+            ],
+            "gloss": "full"
+          },
+          {
+            "kind": "word",
+            "text": "头",
+            "py": [
+              "tóu"
+            ],
+            "gloss": "head"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "汗",
+            "py": [
+              "hàn"
+            ],
+            "gloss": "sweat"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "龙",
+            "py": [
+              "lóng"
+            ],
+            "gloss": "dragon"
+          },
+          {
+            "kind": "word",
+            "text": "小声",
+            "py": [
+              "xiǎo",
+              "shēng"
+            ],
+            "gloss": "quietly"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也许",
+            "py": [
+              "yě",
+              "xǔ"
+            ],
+            "gloss": "maybe, perhaps"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "帮忙",
+            "py": [
+              "bāng",
+              "máng"
+            ],
+            "gloss": "help out, lend a hand"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "轻轻",
+            "py": [
+              "qīng",
+              "qīng"
+            ],
+            "gloss": "gently, softly"
+          },
+          {
+            "kind": "word",
+            "text": "吹",
+            "py": [
+              "chuī"
+            ],
+            "gloss": "blow"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "口",
+            "py": [
+              "kǒu"
+            ],
+            "gloss": "mouthful"
+          },
+          {
+            "kind": "word",
+            "text": "气",
+            "py": [
+              "qì"
+            ],
+            "gloss": "breath, air"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "肉",
+            "py": [
+              "ròu"
+            ],
+            "gloss": "meat"
+          },
+          {
+            "kind": "word",
+            "text": "马上",
+            "py": [
+              "mǎ",
+              "shàng"
+            ],
+            "gloss": "right away"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "烤",
+            "py": [
+              "kǎo"
+            ],
+            "gloss": "grill, roast"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "shows something is finished"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "师傅",
+            "py": [
+              "shī",
+              "fu"
+            ],
+            "gloss": "a polite name for a skilled worker"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "上班",
+            "py": [
+              "shàng",
+              "bān"
+            ],
+            "gloss": "go to work"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "That evening, the fire went out in the barbecue restaurant next door,\nand all the customers sat waiting with empty stomachs.\nThe cook was so worried that he was dripping with sweat.\n“Maybe I can help,” said the dragon quietly.\nHe blew one gentle breath, and the meat was done at once!\n“Can you start work tomorrow?” asked the cook.",
+      "focus": [
+        {
+          "term": "烤",
+          "pinyin": [
+            "kǎo"
+          ],
+          "meaning": "grill, roast",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "今天",
+              "py": [
+                "jīn",
+                "tiān"
+              ],
+              "gloss": "today"
+            },
+            {
+              "kind": "word",
+              "text": "吃",
+              "py": [
+                "chī"
+              ],
+              "gloss": "eat"
+            },
+            {
+              "kind": "word",
+              "text": "烤",
+              "py": [
+                "kǎo"
+              ],
+              "gloss": "grill, roast"
+            },
+            {
+              "kind": "word",
+              "text": "鱼",
+              "py": [
+                "yú"
+              ],
+              "gloss": "fish"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "吹",
+          "pinyin": [
+            "chuī"
+          ],
+          "meaning": "blow",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "吹",
+              "py": [
+                "chuī"
+              ],
+              "gloss": "blow"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "吹",
+              "py": [
+                "chuī"
+              ],
+              "gloss": "blow"
+            },
+            {
+              "kind": "word",
+              "text": "热茶",
+              "py": [
+                "rè",
+                "chá"
+              ],
+              "gloss": "hot tea"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

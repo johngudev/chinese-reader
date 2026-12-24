@@ -1,0 +1,18 @@
+IMAGES FOR: The Polite Thief (有礼貌的小偷), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a man of about fifty with wild grey hair, a dressing gown and slippers; a police officer, a serious young woman with a notebook; an old oil painting of a sailing boat in a heavy golden frame; an old wooden house door.
+
+PICTURE 1, saved as 01.webp (chapter 1: Gone)
+Scene: an old-fashioned living room in the morning. The man with the wild hair, in dressing gown and slippers, points in despair at a pale empty rectangle on the wallpaper where a painting used to hang. The police officer beside him writes in her notebook. Through the half-open, crooked old door behind them, sunlight falls on the floor.
+Important: the empty space on the wall is the centre of the picture. The badly fitting door is visible.
+
+PICTURE 2, saved as 02.webp (chapter 2: A Letter)
+Scene: the front step of the house on a bright morning. The painting of the sailing boat, tied with a neat red ribbon, leans against a door that is now perfectly straight, freshly painted and shining, with a brand-new golden lock. The man in the dressing gown stands in the open doorway with a letter in his hand, completely speechless. Far down the street, a figure with a toolbox tips his hat and walks away.
+Important: the perfect new door is the joke. The letter has no readable writing. The thief is seen only from behind.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

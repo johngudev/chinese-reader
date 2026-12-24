@@ -1,0 +1,18 @@
+IMAGES FOR: One Stone from Each Country (妈妈的石头), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the narrator, a man in his mid-thirties with a travel backpack; his mother, about sixty-five, with grey hair tied back and a blue garden apron; small stones of many colours; a little house with a garden.
+
+PICTURE 1, saved as 01.webp (chapter 1: No Presents)
+Scene: a windy beach in a far northern country at sunset, with a red lighthouse and black rocks. The man in a travel coat, his backpack and a small suitcase beside him, crouches down and holds a small, smooth, blue-grey stone up to the light, choosing it as carefully as if it were a jewel. A few other pretty stones lie in his palm.
+Important: the little stone in the evening light is the centre of the picture.
+
+PICTURE 2, saved as 02.webp (chapter 2: Mom’s Path)
+Scene: a small garden full of flowers in bright morning light. A winding path made of small stones in every colour, red, white, green, black, gold and blue, leads through it, shining like a mosaic. The mother, in her blue apron, walks barefoot along the path with her arms a little spread, smiling with closed eyes. Her son stands at the end of the path with one hand over his mouth, overcome.
+Important: the colourful stone path is the star of the picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

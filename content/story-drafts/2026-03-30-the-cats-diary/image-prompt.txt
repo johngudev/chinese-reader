@@ -1,0 +1,18 @@
+IMAGES FOR: The Cat’s Diary (猫的日记), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the cat, elegant, grey and white, with green eyes and a very superior expression; her two humans, a tall man of about thirty with a beard and a woman of about thirty with a messy bun and glasses; a comfortable apartment.
+
+PICTURE 1, saved as 01.webp (chapter 1: Monday)
+Scene: a bedroom in the early morning sun. The man with the beard and the woman with the messy bun are fast asleep, all arms and legs. On the man’s chest sits the grey-and-white cat, perfectly upright, one paw pressed firmly on his nose, looking down at him like a strict headmistress.
+Important: the cat’s superior expression is the joke.
+
+PICTURE 2, saved as 02.webp (chapter 2: Tuesday)
+Scene: a dim living room on a rainy evening, one lamp on. The woman with the glasses sits curled up on the sofa, tears on her cheeks, and buries her face in the fur of the grey-and-white cat, who sits on her lap very straight, patient and dignified, looking at us as if to say “all part of the job.” One paw rests on the woman’s arm.
+Important: tender and funny at the same time.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

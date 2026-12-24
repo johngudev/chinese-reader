@@ -1,0 +1,18 @@
+IMAGES FOR: The Stop with No Bus (没有车的车站), 2 pictures, one for each chapter
+
+Keep these the same in every picture: Grandma, about eighty-five, small and neat, in a lilac coat and hat with a handbag on her knees; a young carer of about twenty-four in a light green tunic; a wooden bus shelter in a flower garden in front of a low, friendly building where many old people live.
+
+PICTURE 1, saved as 01.webp (chapter 1: Waiting)
+Scene: an autumn afternoon with golden leaves. Grandma sits very upright on the bench of the little bus shelter with her handbag on her knees, her hat on straight, looking hopefully down the empty road. The garden and the low building with rocking chairs on its veranda are behind her.
+Important: she looks patient and dignified, not lost or frightened. The bus stop sign has no readable writing.
+
+PICTURE 2, saved as 02.webp (chapter 2: A Cup of Tea)
+Scene: the same bus shelter in soft evening light. The young carer sits close beside Grandma; both hold steaming cups. Grandma is telling a story with bright eyes, one hand showing how tall a small child was, and the young woman listens as if she had all the time in the world. A few fallen leaves lie on the road, which is overgrown with grass: no bus has ever driven there.
+Important: the grass on the road is a quiet clue. The feeling is tender.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

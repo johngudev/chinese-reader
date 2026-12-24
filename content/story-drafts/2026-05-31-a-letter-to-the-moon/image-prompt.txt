@@ -1,0 +1,18 @@
+IMAGES FOR: A Letter to the Moon (给月亮写信), 2 pictures, one for each chapter
+
+Keep these the same in every picture: a girl of about six with a round face, a fringe and star-patterned pyjamas; her father, about thirty-five, with glasses and a soft grey sweater; a cosy bedroom with a big window and a large full moon outside.
+
+PICTURE 1, saved as 01.webp (chapter 1: Dear Moon)
+Scene: the bedroom at night. The girl sits at a small desk, writing a letter in big careful pencil strokes, with a drawing of a tiny astronaut next to it. Outside the window hangs an enormous glowing full moon, and on its surface, very small, stands a tiny lit-up house. Her father leans in the doorway and watches her tenderly.
+Important: the writing cannot be read. The mood is hopeful, not sad.
+
+PICTURE 2, saved as 02.webp (chapter 2: The Moon Writes Back)
+Scene: the same bedroom at night. The girl sits up in bed under a blanket and reads a silvery, softly shining letter with wide eyes. Her father sits on the edge of the bed, looking up at the ceiling a little too innocently, with a smudge of silver paint on his fingers. The big moon shines in through the window onto the letter.
+Important: the silver paint on Dad’s fingers is a small hidden clue. The letter has no readable writing.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.

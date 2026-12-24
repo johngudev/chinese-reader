@@ -1,0 +1,18 @@
+IMAGES FOR: The Dentist (怕看牙的医生), 2 pictures, one for each chapter
+
+Keep these the same in every picture: the dentist, a big, strong man of about forty with a black beard and a white coat; a small boy of about six with a missing front tooth and a green T-shirt; a bright, friendly dentist’s office with a potted plant.
+
+PICTURE 1, saved as 01.webp (chapter 1: Don’t Be Afraid)
+Scene: the big bearded dentist lies in his own dentist’s chair like a frightened child: he grips both arm rests, his eyes are squeezed shut and his knees are pulled up. His colleague, a calm young woman in a white coat, bends over him with a small mirror and smiles patiently.
+Important: keep it funny and gentle. No needles, no drills, no blood.
+
+PICTURE 2, saved as 02.webp (chapter 2: Count to Ten)
+Scene: the same room. The little boy with the missing tooth stands beside the dentist’s chair, holding the huge hand of the bearded dentist and counting on the fingers of his other hand like a wise old teacher. The dentist looks at him with grateful, slightly wet eyes. The colleague behind them is putting her little mirror away and smiles.
+Important: the big man being comforted by the tiny boy is the centre of the picture.
+
+Style: match the other Storybook pictures. A warm, painterly storybook illustration with visible texture, rich colour, soft directional light, expressive faces and a detailed background. A Chinese setting.
+No text, letters, captions, logos or borders in the picture.
+
+File names: 01.webp and 02.webp, saved in this folder. Use exactly these names: story.json already points to them.
+Size of each: wide, 1380 x 600 pixels (the site crops to that shape). Keep faces and the main subject away from the top and bottom edges.
+Do not change story.json. The site ignores this text file, so it can stay here.
