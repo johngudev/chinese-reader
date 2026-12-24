@@ -30,30 +30,38 @@
   ],
   "hsk_level": 4,
   "date": "2026-04-10",
-  "teaser": "Mom is away for a week, and Dad is doing the cooking.",
+  "teaser": "While Mom is away, Dad cooks every meal and the children clean their plates.",
   "chapters": [
     {
+      "english_title": "A Week Without Mom",
       "title": [
         {
           "kind": "word",
-          "text": "爸爸",
+          "text": "妈妈",
           "py": [
-            "bà",
-            "ba"
+            "mā",
+            "ma"
           ],
-          "gloss": "dad"
+          "gloss": "mom"
         },
         {
           "kind": "word",
-          "text": "做饭",
+          "text": "出差",
           "py": [
-            "zuò",
-            "fàn"
+            "chū",
+            "chāi"
           ],
-          "gloss": "cook, make a meal"
+          "gloss": "go on a business trip"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or a change"
         }
       ],
-      "english_title": "Dad Cooks",
       "image": "01.webp",
       "lines": [
         [
@@ -77,11 +85,19 @@
           },
           {
             "kind": "word",
-            "text": "一",
+            "text": "的",
             "py": [
-              "yí"
+              "de"
             ],
-            "gloss": "one, a"
+            "gloss": "links a modifier or owner to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
           },
           {
             "kind": "word",
@@ -143,12 +159,19 @@
         [
           {
             "kind": "word",
-            "text": "第一",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
               "yī"
             ],
-            "gloss": "first"
+            "gloss": "one in an ordinal number"
           },
           {
             "kind": "word",
@@ -174,11 +197,11 @@
           },
           {
             "kind": "word",
-            "text": "做",
+            "text": "烧",
             "py": [
-              "zuò"
+              "shāo"
             ],
-            "gloss": "do, make"
+            "gloss": "cook"
           },
           {
             "kind": "word",
@@ -186,7 +209,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -198,11 +221,11 @@
           },
           {
             "kind": "word",
-            "text": "是",
+            "text": "都",
             "py": [
-              "shì"
+              "dōu"
             ],
-            "gloss": "be"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -214,18 +237,20 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "了",
             "py": [
-              "de"
+              "le"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "汤",
@@ -236,12 +261,11 @@
           },
           {
             "kind": "word",
-            "text": "特别",
+            "text": "也",
             "py": [
-              "tè",
-              "bié"
+              "yě"
             ],
-            "gloss": "especially, very"
+            "gloss": "also, too"
           },
           {
             "kind": "word",
@@ -250,6 +274,39 @@
               "xián"
             ],
             "gloss": "salty"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to how it is done"
+          },
+          {
+            "kind": "word",
+            "text": "喝",
+            "py": [
+              "hē"
+            ],
+            "gloss": "drink"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "下去",
+            "py": [
+              "xià",
+              "qu"
+            ],
+            "gloss": "continue, go down"
           },
           {
             "kind": "punct",
@@ -314,7 +371,9 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "就",
@@ -376,363 +435,20 @@
         [
           {
             "kind": "word",
-            "text": "爸爸",
-            "py": [
-              "bà",
-              "ba"
-            ],
-            "gloss": "dad"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "得意",
-            "py": [
-              "dé",
-              "yì"
-            ],
-            "gloss": "pleased with oneself"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "原来",
-            "py": [
-              "yuán",
-              "lái"
-            ],
-            "gloss": "so it turns out that"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "这么",
-            "py": [
-              "zhè",
-              "me"
-            ],
-            "gloss": "so, like this"
-          },
-          {
-            "kind": "word",
-            "text": "厉害",
-            "py": [
-              "lì",
-              "hai"
-            ],
-            "gloss": "amazing, very good; severe"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "明天",
-            "py": [
-              "míng",
-              "tiān"
-            ],
-            "gloss": "tomorrow"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "给",
-            "py": [
-              "gěi"
-            ],
-            "gloss": "for, to"
-          },
-          {
-            "kind": "word",
-            "text": "你们",
-            "py": [
-              "nǐ",
-              "men"
-            ],
-            "gloss": "you (plural)"
-          },
-          {
-            "kind": "word",
-            "text": "做",
-            "py": [
-              "zuò"
-            ],
-            "gloss": "do, make"
-          },
-          {
-            "kind": "word",
-            "text": "更",
-            "py": [
-              "gèng"
-            ],
-            "gloss": "more, even more"
-          },
-          {
-            "kind": "word",
-            "text": "多",
-            "py": [
-              "duō"
-            ],
-            "gloss": "many, much"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "菜",
-            "py": [
-              "cài"
-            ],
-            "gloss": "dish, vegetables"
-          },
-          {
-            "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "Mom was away on business for a week, so Dad was in charge of the cooking.\nOn the first day, his fish was black, and the soup was terribly salty.\nMy brother and I didn’t want to hurt his feelings, so we said, “Delicious!”\nDad was very pleased with himself. “I had no idea I was this good!\nTomorrow I’ll cook you even more dishes!”",
-      "focus": [
-        {
-          "term": "负责",
-          "pinyin": [
-            "fù",
-            "zé"
-          ],
-          "meaning": "be in charge of",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "负责",
-              "py": [
-                "fù",
-                "zé"
-              ],
-              "gloss": "be in charge of"
-            },
-            {
-              "kind": "word",
-              "text": "洗",
-              "py": [
-                "xǐ"
-              ],
-              "gloss": "wash"
-            },
-            {
-              "kind": "word",
-              "text": "碗",
-              "py": [
-                "wǎn"
-              ],
-              "gloss": "bowl"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "咸",
-          "pinyin": [
-            "xián"
-          ],
-          "meaning": "salty",
-          "example": [
-            {
-              "kind": "word",
-              "text": "这个",
-              "py": [
-                "zhè",
-                "ge"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "菜",
-              "py": [
-                "cài"
-              ],
-              "gloss": "dish, vegetables"
-            },
-            {
-              "kind": "word",
-              "text": "太",
-              "py": [
-                "tài"
-              ],
-              "gloss": "too, so"
-            },
-            {
-              "kind": "word",
-              "text": "咸",
-              "py": [
-                "xián"
-              ],
-              "gloss": "salty"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "妈妈",
-          "py": [
-            "mā",
-            "ma"
-          ],
-          "gloss": "mom"
-        },
-        {
-          "kind": "word",
-          "text": "回来",
-          "py": [
-            "huí",
-            "lái"
-          ],
-          "gloss": "come back"
-        },
-        {
-          "kind": "word",
-          "text": "了",
-          "py": [
-            "le"
-          ],
-          "gloss": "marks a completed action or a change"
-        }
-      ],
-      "english_title": "Mom Is Back",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "个",
-            "py": [
-              "ge"
-            ],
-            "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
-            "text": "星期",
-            "py": [
-              "xīng",
-              "qī"
-            ],
-            "gloss": "week"
-          },
-          {
-            "kind": "word",
-            "text": "以后",
-            "py": [
-              "yǐ",
-              "hòu"
-            ],
-            "gloss": "after, later"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "妈妈",
             "py": [
               "mā",
               "ma"
             ],
             "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "as soon as"
           },
           {
             "kind": "word",
@@ -744,21 +460,11 @@
             "gloss": "come back"
           },
           {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "爸爸",
@@ -770,12 +476,20 @@
           },
           {
             "kind": "word",
-            "text": "骄傲",
+            "text": "就",
             "py": [
-              "jiāo",
-              "ào"
+              "jiù"
             ],
-            "gloss": "proud"
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "得意",
+            "py": [
+              "dé",
+              "yì"
+            ],
+            "gloss": "pleased with oneself"
           },
           {
             "kind": "word",
@@ -787,20 +501,11 @@
           },
           {
             "kind": "word",
-            "text": "告诉",
+            "text": "说",
             "py": [
-              "gào",
-              "su"
+              "shuō"
             ],
-            "gloss": "tell"
-          },
-          {
-            "kind": "word",
-            "text": "她",
-            "py": [
-              "tā"
-            ],
-            "gloss": "she, her"
+            "gloss": "say, speak"
           },
           {
             "kind": "punct",
@@ -813,6 +518,44 @@
           {
             "kind": "punct",
             "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "做",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "do, make"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a modifier or owner to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "菜",
+            "py": [
+              "cài"
+            ],
+            "gloss": "dish, vegetables"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -835,12 +578,27 @@
           },
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "全",
+            "py": [
+              "quán"
+            ],
+            "gloss": "completely"
           },
           {
             "kind": "word",
@@ -848,47 +606,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "every time, always"
-          },
-          {
-            "kind": "word",
-            "text": "把",
-            "py": [
-              "bǎ"
-            ],
-            "gloss": "shows what the action is done to"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "做",
-            "py": [
-              "zuò"
-            ],
-            "gloss": "do, make"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "菜",
-            "py": [
-              "cài"
-            ],
-            "gloss": "dish, vegetables"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -982,7 +700,7 @@
             "py": [
               "yòu"
             ],
-            "gloss": "again"
+            "gloss": "again, in turn"
           },
           {
             "kind": "word",
@@ -1018,7 +736,7 @@
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "：",
             "py": [],
             "gloss": ""
           }
@@ -1032,69 +750,37 @@
           },
           {
             "kind": "word",
-            "text": "奇怪",
+            "text": "那",
             "py": [
-              "qí",
-              "guài"
+              "nà"
             ],
-            "gloss": "strange"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
+            "gloss": "that"
           },
           {
             "kind": "word",
-            "text": "她",
+            "text": "怎么",
             "py": [
-              "tā"
+              "zěn",
+              "me"
             ],
-            "gloss": "she, her"
+            "gloss": "how, how come"
           },
           {
             "kind": "word",
-            "text": "说",
+            "text": "你们",
             "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "孩子",
-            "py": [
-              "hái",
-              "zi"
-            ],
-            "gloss": "child"
-          },
-          {
-            "kind": "word",
-            "text": "们",
-            "py": [
+              "nǐ",
               "men"
             ],
-            "gloss": "makes a word for people plural"
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "俩",
+            "py": [
+              "liǎ"
+            ],
+            "gloss": "the two (of us)"
           },
           {
             "kind": "word",
@@ -1102,7 +788,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "both"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1130,21 +816,6 @@
         [
           {
             "kind": "word",
-            "text": "可是",
-            "py": [
-              "kě",
-              "shì"
-            ],
-            "gloss": "but"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "狗",
             "py": [
               "gǒu"
@@ -1153,12 +824,11 @@
           },
           {
             "kind": "word",
-            "text": "怎么",
+            "text": "倒",
             "py": [
-              "zěn",
-              "me"
+              "dào"
             ],
-            "gloss": "why, how come"
+            "gloss": "by contrast"
           },
           {
             "kind": "word",
@@ -1166,7 +836,7 @@
             "py": [
               "pàng"
             ],
-            "gloss": "fat"
+            "gloss": "fat; put on weight"
           },
           {
             "kind": "word",
@@ -1207,49 +877,47 @@
           }
         ]
       ],
-      "translation": "A week later, Mom came home.\nDad told her proudly,\n“The children finished everything I cooked, every single day!”\nMom looked at us, and then she looked at the dog.\n“How strange,” she said. “The children have both lost weight,\nso why has the dog got so much fatter?”",
+      "translation": "While Mom was away on business for a week, Dad did the cooking.\nThe first day, he cooked the fish until it was black,\nand the soup was too salty to drink.\nMy brother and I didn’t want to hurt his feelings,\nso we said, “Delicious!”\nAs soon as Mom came home, Dad proudly announced,\n“The kids finished every last bite of my cooking every day!”\nMom looked at us, then at the dog.\n“Then how come you two have lost weight\nand the dog has put on so much?”",
       "focus": [
         {
-          "term": "骄傲",
+          "term": "烧",
           "pinyin": [
-            "jiāo",
-            "ào"
+            "shāo"
           ],
-          "meaning": "proud",
+          "meaning": "to cook",
           "example": [
             {
               "kind": "word",
-              "text": "妈妈",
+              "text": "爸爸",
               "py": [
-                "mā",
-                "ma"
+                "bà",
+                "ba"
               ],
-              "gloss": "mom"
+              "gloss": "dad"
             },
             {
               "kind": "word",
-              "text": "为",
+              "text": "会",
               "py": [
-                "wèi"
+                "huì"
               ],
-              "gloss": "for"
+              "gloss": "can, know how to"
             },
             {
               "kind": "word",
-              "text": "我",
+              "text": "烧",
               "py": [
-                "wǒ"
+                "shāo"
               ],
-              "gloss": "I, me"
+              "gloss": "cook"
             },
             {
               "kind": "word",
-              "text": "骄傲",
+              "text": "鱼",
               "py": [
-                "jiāo",
-                "ào"
+                "yú"
               ],
-              "gloss": "proud"
+              "gloss": "fish"
             },
             {
               "kind": "punct",
@@ -1260,75 +928,76 @@
           ]
         },
         {
-          "term": "瘦",
+          "term": "黑",
           "pinyin": [
-            "shòu"
+            "hēi"
           ],
-          "meaning": "thin",
+          "meaning": "black",
           "example": [
             {
               "kind": "word",
-              "text": "你",
+              "text": "这",
               "py": [
-                "nǐ"
+                "zhè"
               ],
-              "gloss": "you"
+              "gloss": "this"
             },
             {
               "kind": "word",
-              "text": "太",
+              "text": "只",
               "py": [
-                "tài"
+                "zhī"
               ],
-              "gloss": "too, so"
+              "gloss": "measure word for animals"
             },
             {
               "kind": "word",
-              "text": "瘦",
+              "text": "狗",
               "py": [
-                "shòu"
+                "gǒu"
               ],
-              "gloss": "thin"
+              "gloss": "dog"
             },
             {
               "kind": "word",
-              "text": "了",
+              "text": "的",
               "py": [
-                "le"
+                "de"
               ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
+              "gloss": "links a modifier or owner to a noun"
             },
             {
               "kind": "word",
-              "text": "多",
+              "text": "耳朵",
               "py": [
-                "duō"
+                "ěr",
+                "duo"
               ],
-              "gloss": "more"
+              "gloss": "ear"
             },
             {
               "kind": "word",
-              "text": "吃",
+              "text": "是",
               "py": [
-                "chī"
+                "shì"
               ],
-              "gloss": "eat"
+              "gloss": "be"
             },
             {
               "kind": "word",
-              "text": "一点儿",
+              "text": "黑",
               "py": [
-                "yì",
-                "diǎn",
-                "r"
+                "hēi"
               ],
-              "gloss": "a little"
+              "gloss": "black, dark"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a modifier or owner to a noun"
             },
             {
               "kind": "punct",
