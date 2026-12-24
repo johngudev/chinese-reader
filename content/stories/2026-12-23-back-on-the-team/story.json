@@ -1,0 +1,984 @@
+{
+  "hsk_level": 4,
+  "english_title": "Back on the Team",
+  "title": [
+    {
+      "kind": "word",
+      "text": "重新",
+      "py": [
+        "chóng",
+        "xīn"
+      ],
+      "gloss": "anew, again"
+    },
+    {
+      "kind": "word",
+      "text": "参加",
+      "py": [
+        "cān",
+        "jiā"
+      ],
+      "gloss": "take part in"
+    },
+    {
+      "kind": "word",
+      "text": "比赛",
+      "py": [
+        "bǐ",
+        "sài"
+      ],
+      "gloss": "match, competition"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "An invitation arrives for two former teammates.",
+  "chapters": [
+    {
+      "english_title": "Back on the Team",
+      "title": [
+        {
+          "kind": "word",
+          "text": "重新",
+          "py": [
+            "chóng",
+            "xīn"
+          ],
+          "gloss": "anew, again"
+        },
+        {
+          "kind": "word",
+          "text": "参加",
+          "py": [
+            "cān",
+            "jiā"
+          ],
+          "gloss": "take part in"
+        },
+        {
+          "kind": "word",
+          "text": "比赛",
+          "py": [
+            "bǐ",
+            "sài"
+          ],
+          "gloss": "match, competition"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "收到",
+            "py": [
+              "shōu",
+              "dào"
+            ],
+            "gloss": "receive"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "封",
+            "py": [
+              "fēng"
+            ],
+            "gloss": "measure word for letters"
+          },
+          {
+            "kind": "word",
+            "text": "邀请信",
+            "py": [
+              "yāo",
+              "qǐng",
+              "xìn"
+            ],
+            "gloss": "invitation letter"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "go back, return"
+          },
+          {
+            "kind": "word",
+            "text": "学校",
+            "py": [
+              "xué",
+              "xiào"
+            ],
+            "gloss": "school"
+          },
+          {
+            "kind": "word",
+            "text": "参加",
+            "py": [
+              "cān",
+              "jiā"
+            ],
+            "gloss": "take part in"
+          },
+          {
+            "kind": "word",
+            "text": "篮球",
+            "py": [
+              "lán",
+              "qiú"
+            ],
+            "gloss": "basketball"
+          },
+          {
+            "kind": "word",
+            "text": "比赛",
+            "py": [
+              "bǐ",
+              "sài"
+            ],
+            "gloss": "match, competition"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "马上",
+            "py": [
+              "mǎ",
+              "shàng"
+            ],
+            "gloss": "right away"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "队友",
+            "py": [
+              "duì",
+              "yǒu"
+            ],
+            "gloss": "teammate"
+          },
+          {
+            "kind": "word",
+            "text": "打",
+            "py": [
+              "dǎ"
+            ],
+            "gloss": "hit, make a call"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "电话",
+            "py": [
+              "diàn",
+              "huà"
+            ],
+            "gloss": "phone call"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "七",
+            "py": [
+              "qī"
+            ],
+            "gloss": "seven"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, more"
+          },
+          {
+            "kind": "word",
+            "text": "岁",
+            "py": [
+              "suì"
+            ],
+            "gloss": "years old"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "able to"
+          },
+          {
+            "kind": "word",
+            "text": "动",
+            "py": [
+              "dòng"
+            ],
+            "gloss": "move"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "当然",
+            "py": [
+              "dāng",
+              "rán"
+            ],
+            "gloss": "of course"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "比赛",
+            "py": [
+              "bǐ",
+              "sài"
+            ],
+            "gloss": "match, competition"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "word",
+            "text": "先",
+            "py": [
+              "xiān"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "走",
+            "py": [
+              "zǒu"
+            ],
+            "gloss": "walk, leave"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "球场",
+            "py": [
+              "qiú",
+              "chǎng"
+            ],
+            "gloss": "ball court"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "赢",
+            "py": [
+              "yíng"
+            ],
+            "gloss": "win"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "出门",
+            "py": [
+              "chū",
+              "mén"
+            ],
+            "gloss": "leave home"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "窗",
+            "py": [
+              "chuāng"
+            ],
+            "gloss": "window"
+          },
+          {
+            "kind": "word",
+            "text": "外",
+            "py": [
+              "wài"
+            ],
+            "gloss": "outside"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, watch"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "老",
+            "py": [
+              "lǎo"
+            ],
+            "gloss": "old"
+          },
+          {
+            "kind": "word",
+            "text": "朋友",
+            "py": [
+              "péng",
+              "you"
+            ],
+            "gloss": "friend"
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "跑",
+            "py": [
+              "pǎo"
+            ],
+            "gloss": "run"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "go past"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "座",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "measure for bridges or mountains"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "桥",
+            "py": [
+              "qiáo"
+            ],
+            "gloss": "bridge"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "Grandpa received an invitation to play basketball at his old school. He called his former teammate right away.\nGrandma asked, “You’re both over seventy. Can you still run?”\n“Of course!” Grandpa laughed. “This time, whoever walks to the court first wins.”\nWith that he headed out. Grandma glanced out the window. His old friend was already across the bridge, running.",
+      "focus": [
+        {
+          "term": "队友",
+          "pinyin": [
+            "duì",
+            "yǒu"
+          ],
+          "meaning": "teammate",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "队友",
+              "py": [
+                "duì",
+                "yǒu"
+              ],
+              "gloss": "teammate"
+            },
+            {
+              "kind": "word",
+              "text": "跑",
+              "py": [
+                "pǎo"
+              ],
+              "gloss": "run"
+            },
+            {
+              "kind": "word",
+              "text": "得",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a verb to a description"
+            },
+            {
+              "kind": "word",
+              "text": "很",
+              "py": [
+                "hěn"
+              ],
+              "gloss": "very"
+            },
+            {
+              "kind": "word",
+              "text": "快",
+              "py": [
+                "kuài"
+              ],
+              "gloss": "fast, quickly; hurry"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "邀请信",
+          "pinyin": [
+            "yāo",
+            "qǐng",
+            "xìn"
+          ],
+          "meaning": "invitation letter",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "收到",
+              "py": [
+                "shōu",
+                "dào"
+              ],
+              "gloss": "receive"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or change"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "封",
+              "py": [
+                "fēng"
+              ],
+              "gloss": "measure word for letters"
+            },
+            {
+              "kind": "word",
+              "text": "邀请信",
+              "py": [
+                "yāo",
+                "qǐng",
+                "xìn"
+              ],
+              "gloss": "invitation letter"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
