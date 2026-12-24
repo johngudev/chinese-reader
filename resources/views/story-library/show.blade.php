@@ -9,6 +9,8 @@
 
     $book      from StoryPresenter::book()
     $shelfUrl  the shelf, with the filters the reader came from
+    $known     the reader's known words, word => true; null for a visitor.
+               Read by _tokens, which marks every other word as new
     $modes     pinyin choices for the selector, value => label
     $mode      the choice the page opens with
 
@@ -31,7 +33,7 @@
 </x-slot>
 
 <div class="sl sl-page"
-     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode]) }})"
+     x-data="storyLibraryReader({{ Illuminate\Support\Js::from(['count' => $count, 'mode' => $mode, 'modes' => array_keys($modes), 'remember' => $known !== null]) }})"
      data-pinyin="{{ $mode }}" :data-pinyin="mode"
      @keydown.window="onKey($event)" @click.window="onClick($event)">
 

@@ -75,4 +75,32 @@ class UserChineseWordsList extends Model
 
         return $list;
     }
+
+    /**
+     * Give words a new status: word => 'known', 'learning' or 'unknown'.
+     * Each word leaves the list it was in and joins the right one, so it is
+     * never in both. Words that are not mentioned stay as they are.
+     *
+     * This is the only place that changes a user's words one by one.
+     *
+     * @param  array<string, string>  $statuses
+     */
+    public static function saveStatuses(User $user, array $statuses): void
+    {
+        $list = self::fillFromCharacters($user) ?? $user->wordsList()->make();
+
+        $changed = array_map('strval', array_keys($statuses));
+
+        foreach (['known', 'learning'] as $status) {
+            $column = $status.'_words';
+
+            $list->$column = array_merge(
+                array_values(array_diff($list->$column ?? [], $changed)),
+                array_map('strval', array_keys($statuses, $status, true)),
+            );
+        }
+
+        $list->save();
+        $user->setRelation('wordsList', $list);
+    }
 }

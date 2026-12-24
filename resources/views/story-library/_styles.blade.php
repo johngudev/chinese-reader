@@ -15,7 +15,8 @@
 
     Pinyin is always in the HTML (<ruby>字<rt>zì</rt></ruby>) and hidden
     by default. A data-pinyin attribute decides what shows: "all" = every
-    word; no attribute or "none" = hidden. On screen it sits on the .sl
+    word; "new" = only words the reader does not know (.sl-new); no
+    attribute or "none" = hidden. New words are red in both "all" and "new". On screen it sits on the .sl
     wrapper itself; on a print sheet it sits on the sheet.
 --}}
 <style>
@@ -86,7 +87,9 @@
     .sl .sl-pun { vertical-align: baseline; line-height: 1.2; }
     .sl ruby { ruby-align: center; }
     .sl rt { display: none; font: normal .43em/1.25 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #596a66; letter-spacing: 0; white-space: nowrap; padding: 0 .07em; }
-    .sl[data-pinyin="all"] rt, .sl [data-pinyin="all"] rt { display: ruby-text; }
+    .sl[data-pinyin="all"] rt, .sl [data-pinyin="all"] rt, .sl[data-pinyin="new"] .sl-new rt { display: ruby-text; }
+    .sl[data-pinyin="all"] .sl-new, .sl[data-pinyin="new"] .sl-new,
+    .sl[data-pinyin="all"] .sl-new rt, .sl[data-pinyin="new"] .sl-new rt { color: var(--sl-red); }
 
     /* ───────────── reader ───────────── */
     .sl .sl-spread { display: grid; grid-template-columns: 46% 1fr; gap: 5%; }
@@ -180,7 +183,7 @@
         .sl .sl-story { font-size: 30px; gap: 1px; }
         .sl .sl-row { display: block; line-height: 2.12; min-height: 1.8em; }
         .sl .sl-row .sl-pun { display: inline; }
-        .sl[data-pinyin="all"] .sl-story .sl-row { line-height: 2.45; }
+        .sl[data-pinyin="all"] .sl-story .sl-row, .sl[data-pinyin="new"] .sl-story .sl-row { line-height: 2.45; }
         .sl .sl-h2 { font-size: 30px; }
         .sl .sl-tools { font-size: 12px; }
         .sl .sl-tools select { max-width: 109px; }
@@ -207,7 +210,7 @@
         .sl .sl-end button { font-size: 13px; padding: 10px; }
         .sl .sl-def { max-height: 45vh; overflow: auto; }
         .sl rt { font-size: .48em; }
-        .sl[data-pinyin="all"] .sl-story .sl-row { line-height: 2.55; }
+        .sl[data-pinyin="all"] .sl-story .sl-row, .sl[data-pinyin="new"] .sl-story .sl-row { line-height: 2.55; }
     }
 
     @media screen and (max-width: 415px) {

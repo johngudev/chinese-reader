@@ -10,8 +10,8 @@
 
     $levels  [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
 
-    Phase 1: clicks are not saved. Phase 2 saves them from setStatus() and
-    toggleAll() below, and removes the preview note.
+    Every change shows at once and is then saved in the background by save()
+    in the script. A save that fails goes unnoticed for now.
 
     Styles are kept in the page (all under .hw), so it works without
     running `npm run build`.
@@ -150,7 +150,6 @@
 
             <p class="hw-note">
                 Click a word to open it. Click its circle to change it: unknown, learning, known.
-                Preview: changes aren’t saved yet and reset when you reload the page.
             </p>
 
             <div class="hw-grid" :class="{ 'hw-with-english': english, 'hw-with-pinyin': pinyin }">
@@ -324,7 +323,22 @@
 
                 setStatus(word, status) {
                     this.undo = null;
+                    if (word.status === status) return;
                     word.status = status;
+                    this.save({ [word.word]: status });
+                },
+
+                // Send changed words to the server: { word: status, ... }.
+                save(changes) {
+                    fetch('/hsk-words', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json',
+                            'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
+                        },
+                        body: JSON.stringify({ changes }),
+                    }).catch(() => {});
                 },
 
                 // ── The word popup ─────────────────────────────────
@@ -397,14 +411,20 @@
                     return sentence.split(word).flatMap((part, i) => i ? [word, part] : [part]);
                 },
 
+                // "Mark all" and its undo, saved together in one go.
                 toggleAll() {
-                    if (this.undo) {
-                        this.words.forEach((w, i) => w.status = this.undo[i]);
-                        this.undo = null;
-                        return;
-                    }
-                    this.undo = this.words.map(w => w.status);
-                    this.words.forEach(w => w.status = 'known');
+                    const before = this.words.map(w => w.status);
+                    const after  = this.undo ?? before.map(() => 'known');
+                    const changes = {};
+
+                    this.words.forEach((w, i) => {
+                        if (w.status === after[i]) return;
+                        w.status = after[i];
+                        changes[w.word] = after[i];
+                    });
+
+                    this.undo = this.undo ? null : before;
+                    this.save(changes);
                 },
             };
             });

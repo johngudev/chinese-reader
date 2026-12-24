@@ -117,6 +117,9 @@ class StoryLibraryController extends Controller
     /**
      * One book, starting at chapter 1. An unknown, invalid or removed
      * story is a 404.
+     *
+     * Signed-in readers see the words they do not know yet in red with
+     * pinyin; visitors get the plain page.
      */
     public function show(Request $request, string $slug)
     {
@@ -132,13 +135,17 @@ class StoryLibraryController extends Controller
             'page'   => ctype_digit((string) $request->query('page')) && (int) $request->query('page') > 1 ? (int) $request->query('page') : null,
         ], fn ($value) => $value !== null && $value !== '');
 
+        $known = $this->knownWords($request);
+
         return response()
             ->view('story-library.show', [
                 'book'     => $this->presenter->book($slug, $story),
                 'shelfUrl' => route('story-library.index', $back),
-                // Phase 1: everyone reads the same neutral page.
-                'modes'    => ['none' => 'Hidden', 'all' => 'All words'],
-                'mode'     => 'none',
+                'known'    => $known,
+                'modes'    => $known === null
+                    ? ['none' => 'Hidden', 'all' => 'All words']
+                    : ['new' => 'New words', 'all' => 'All words', 'none' => 'Hidden'],
+                'mode'     => $known === null ? 'none' : 'new',
             ])
             ->withHeaders(self::NO_STORE);
     }
@@ -177,6 +184,22 @@ class StoryLibraryController extends Controller
     }
 
     // ───────────────────────── helpers ─────────────────────────
+
+    /**
+     * The words the reader knows, as word => true, or null for a visitor.
+     * Everything else in a story is new to them: words they are learning,
+     * words they have not marked, and words that are not on the HSK list.
+     *
+     * @return array<string, true>|null
+     */
+    private function knownWords(Request $request): ?array
+    {
+        $user = $request->user();
+
+        return $user === null
+            ? null
+            : array_fill_keys(array_keys($user->hskWordStatuses(), 'known', true), true);
+    }
 
     /**
      * @param  array<string, array<string, mixed>>  $entries
