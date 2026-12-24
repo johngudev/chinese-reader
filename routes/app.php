@@ -12,6 +12,7 @@ use App\Services\Texts\TextWriter;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
 
 /*
 |--------------------------------------------------------------------------
@@ -33,6 +34,16 @@ Route::middleware('auth')->group(function () {
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
+
+// Saves a reader's last choice as their default (savePreference in public-layout).
+Route::post('/preferences', function () {
+    auth()->user()->update(request()->validate([
+        'pinyin_mode'     => ['sometimes', Rule::in(['none', 'new', 'all'])],
+        'story_hsk_level' => ['sometimes', 'integer', 'between:1,9'],
+    ]));
+
+    return response()->noContent();
+})->middleware(['auth', 'throttle:60,1'])->name('preferences.update');
 
 Route::get('/story', function () {
     return view('story');

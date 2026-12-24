@@ -28,6 +28,8 @@ class User extends Authenticatable
         'panel_advanced_open',
         'panel_theme',
         'panel_focus_words',
+        'pinyin_mode',
+        'story_hsk_level',
     ];
 
     /**
@@ -48,6 +50,7 @@ class User extends Authenticatable
     protected $casts = [
         'email_verified_at' => 'datetime',
         'panel_advanced_open' => 'boolean',
+        'story_hsk_level' => 'integer',
     ];
 
     /**

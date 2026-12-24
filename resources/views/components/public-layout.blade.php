@@ -49,6 +49,25 @@
         gtag('js', new Date());
         gtag('config', 'G-CLDQDHQB7N');
     </script>
+
+    @auth
+    <script>
+        // Remember a choice for this reader, in the background (POST /preferences).
+        // If it fails the page still works; the choice is just not remembered.
+        window.savePreference = (name, value) => {
+            fetch('/preferences', {
+                method: 'POST',
+                keepalive: true,   // finishes even when a click leaves the page
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json',
+                    'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
+                },
+                body: JSON.stringify({ [name]: value }),
+            }).catch(() => {});
+        };
+    </script>
+    @endauth
 </head>
 
 <body class="font-sans antialiased">

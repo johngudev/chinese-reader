@@ -4,10 +4,9 @@
     Registered on alpine:init from an inline script, because
     resources/js/app.js starts Alpine as soon as it loads.
 
-    The component holds only small view state. It never asks the server
-    for anything, and looking a word up changes nothing about the reader's
-    account. The one thing it keeps in the browser is a signed-in reader's
-    pinyin choice, so it stays the same from story to story.
+    The component holds only small view state. Looking a word up changes
+    nothing about the reader's account. The one thing it saves is a
+    signed-in reader's pinyin choice, so every story opens with it.
 --}}
 <script>
 document.addEventListener('alpine:init', () => {
@@ -15,23 +14,10 @@ document.addEventListener('alpine:init', () => {
     // Print type sizes for the passage, largest first.
     const PRINT_SIZES = [20, 19, 18, 17, 16, 15, 14];
 
-    const PINYIN_KEY = 'stories.pinyin';
-
-    // The pinyin the page opens with: this reader's last choice, if there is
-    // one. Storage can be blocked (private windows), so the reader never
-    // depends on it.
-    const openingMode = (cfg) => {
-        if (!cfg.remember) return cfg.mode;
-        try {
-            const kept = localStorage.getItem(PINYIN_KEY);
-            return ['none', 'new', 'all'].includes(kept) ? kept : cfg.mode;
-        } catch (e) { return cfg.mode; }
-    };
-
     Alpine.data('storyLibraryReader', (cfg) => ({
         count: cfg.count,
         chapter: 0,
-        mode: openingMode(cfg),     // pinyin setting; kept when the chapter changes
+        mode: cfg.mode,             // pinyin setting; kept when the chapter changes
         showTranslation: false,
         def: null,                  // the word in the definition panel: { text, py, gloss }
         announcement: '',
@@ -42,9 +28,7 @@ document.addEventListener('alpine:init', () => {
             window.addEventListener('beforeprint', () => this.fitSheets());
 
             if (cfg.remember) {
-                this.$watch('mode', (mode) => {
-                    try { localStorage.setItem(PINYIN_KEY, mode); } catch (e) { /* not kept */ }
-                });
+                this.$watch('mode', (mode) => savePreference('pinyin_mode', mode));
             }
         },
 

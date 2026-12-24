@@ -2,7 +2,8 @@
 
 {{-- $marksNew: the words carry new_character_flag for this reader's own list
      of known words. Then new words are red and the pinyin switch has three
-     parts, as in the stories. --}}
+     parts, as in the stories. It opens on the reader's last choice. --}}
+@php($pinyin = $marksNew ? (auth()->user()?->pinyin_mode ?? 'new') : 'none')
 
 @if(!empty($definitions))
 <script>
@@ -11,7 +12,7 @@
 @endif
 
 {{-- Reading area --}}
-<article data-pinyin="{{ $marksNew ? 'new' : 'none' }}" class="px-8 py-10 sm:px-12 sm:py-14 bg-white relative">
+<article data-pinyin="{{ $pinyin }}" class="px-8 py-10 sm:px-12 sm:py-14 bg-white relative">
 
     {{-- Pinyin switch, and Print for premium (top right) --}}
     <div class="absolute top-8 right-4 sm:right-8 flex items-center gap-4">
@@ -20,7 +21,7 @@
                 <span id="pinyin-pick-label">Pinyin</span>
                 <div class="pinyin-pick-track">
                     @foreach (['none' => ['Off', 'No pinyin'], 'new' => ['New', 'Pinyin on words you don’t know yet'], 'all' => ['All', 'Pinyin on every word']] as $value => [$label, $title])
-                        <label title="{{ $title }}"><input type="radio" name="pinyin" value="{{ $value }}" @checked($value === 'new')><span>{{ $label }}</span></label>
+                        <label title="{{ $title }}"><input type="radio" name="pinyin" value="{{ $value }}" @checked($value === $pinyin)><span>{{ $label }}</span></label>
                     @endforeach
                 </div>
             </div>
@@ -88,21 +89,10 @@
             article.dataset.pinyin = toggle.checked ? 'all' : 'none';
         });
 
-        // Off / New / All. The choice is shared with the stories and kept in
-        // the browser; storage can be blocked (private windows).
-        const KEY   = 'stories.pinyin';
-        const parts = [...article.querySelectorAll('input[name="pinyin"]')];
-        if (!parts.length) return;
-
-        let kept = null;
-        try { kept = localStorage.getItem(KEY); } catch (e) { /* not kept */ }
-        const start = parts.find(part => part.value === kept) ?? parts.find(part => part.value === 'new');
-        start.checked = true;
-        article.dataset.pinyin = start.value;
-
-        parts.forEach(part => part.addEventListener('change', () => {
+        // Off / New / All. The choice is shared with the stories.
+        article.querySelectorAll('input[name="pinyin"]').forEach(part => part.addEventListener('change', () => {
             article.dataset.pinyin = part.value;
-            try { localStorage.setItem(KEY, part.value); } catch (e) { /* not kept */ }
+            savePreference('pinyin_mode', part.value);
         }));
     });
     </script>

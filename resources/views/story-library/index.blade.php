@@ -4,7 +4,7 @@
     $state    ok | empty | no-matches | unavailable
     $cards    from StoryPresenter::card()
     $totals   ['stories' => n, 'chapters' => n]   the whole library, not the filtered view
-    $levels   the HSK links: ['label', 'url' (null = coming soon), 'active']
+    $levels   the HSK links: ['level', 'label', 'url' (null = coming soon), 'active']
     $filters  ['hsk' => int, 'q' => string]
     $pager    ['page', 'pages', 'previous', 'next']
 
@@ -41,7 +41,8 @@
                     <nav class="sl-levels" aria-label="HSK level">
                         @foreach ($levels as $level)
                             @if ($level['url'] !== null)
-                                <a href="{{ $level['url'] }}" @if ($level['active']) aria-current="page" @endif>{{ $level['label'] }}</a>
+                                {{-- A click also saves the level as this reader's own (savePreference: public-layout). --}}
+                                <a href="{{ $level['url'] }}" @auth onclick="savePreference('story_hsk_level', {{ $level['level'] }})" @endauth @if ($level['active']) aria-current="page" @endif>{{ $level['label'] }}</a>
                             @else
                                 {{-- A button, so a tap or the Tab key brings up the note too. --}}
                                 <button type="button" aria-disabled="true" aria-label="{{ $level['label'] }}, coming soon" data-soon="Coming Soon!">{{ $level['label'] }}</button>

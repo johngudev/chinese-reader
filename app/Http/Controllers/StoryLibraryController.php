@@ -25,7 +25,7 @@ class StoryLibraryController extends Controller
     /** HSK levels of the shelf. It always shows one level at a time. */
     private const HSK_LEVELS = [1, 2, 3, 4];
 
-    /** The level the shelf opens with. Later: the reader's own saved level. */
+    /** The level the shelf opens with until a reader has chosen one. */
     private const DEFAULT_LEVEL = 1;
 
     /** Levels shown greyed out as "Coming Soon!". Move one up to open it. */
@@ -135,8 +135,9 @@ class StoryLibraryController extends Controller
                 'book'     => $this->presenter->book($slug, $story),
                 'shelfUrl' => route('story-library.index', $back),
                 'known'    => $known,
-                // The pinyin a story opens with: on new words, or none for a visitor.
-                'mode'     => $known === null ? 'none' : 'new',
+                // The pinyin a story opens with: the reader's last choice, or on
+                // new words. None for a visitor.
+                'mode'     => $known === null ? 'none' : ($request->user()->pinyin_mode ?? 'new'),
             ])
             ->withHeaders(self::NO_STORE);
     }
@@ -192,11 +193,14 @@ class StoryLibraryController extends Controller
             : array_fill_keys(array_keys($user->hskWordStatuses(), 'known', true), true);
     }
 
-    /** The level asked for. None, or one that is not open, gives the default. */
+    /**
+     * The level in the address, else the one the reader last chose. Neither,
+     * or a level that is not open, gives the default.
+     */
     private function hskLevel(Request $request): int
     {
-        $level = $request->query('hsk');
-        $level = is_string($level) && ctype_digit($level) ? (int) $level : null;
+        $level = $request->query('hsk') ?? $request->user()?->story_hsk_level;
+        $level = is_numeric($level) ? (int) $level : null;
 
         return in_array($level, self::HSK_LEVELS, true) ? $level : self::DEFAULT_LEVEL;
     }
@@ -206,7 +210,7 @@ class StoryLibraryController extends Controller
      * again at page 1. A level without a url is coming soon.
      *
      * @param  array{hsk: int, q: string}  $filters
-     * @return list<array{label: string, url: string|null, active: bool}>
+     * @return list<array{level: int, label: string, url: string|null, active: bool}>
      */
     private function levels(array $filters): array
     {
@@ -214,6 +218,7 @@ class StoryLibraryController extends Controller
 
         foreach (self::HSK_LEVELS as $level) {
             $levels[] = [
+                'level'  => $level,
                 'label'  => 'HSK '.$level,
                 'url'    => route('story-library.index', $this->query(['hsk' => $level] + $filters, 1)),
                 'active' => $filters['hsk'] === $level,
@@ -221,7 +226,7 @@ class StoryLibraryController extends Controller
         }
 
         foreach (self::HSK_COMING_SOON as $level) {
-            $levels[] = ['label' => 'HSK '.$level, 'url' => null, 'active' => false];
+            $levels[] = ['level' => $level, 'label' => 'HSK '.$level, 'url' => null, 'active' => false];
         }
 
         return $levels;
