@@ -1,0 +1,979 @@
+{
+  "hsk_level": 4,
+  "english_title": "The Missing Tree",
+  "title": [
+    {
+      "kind": "word",
+      "text": "少",
+      "py": [
+        "shǎo"
+      ],
+      "gloss": "few, be short of"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks a completed action or change"
+    },
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yì"
+      ],
+      "gloss": "one, a"
+    },
+    {
+      "kind": "word",
+      "text": "棵",
+      "py": [
+        "kē"
+      ],
+      "gloss": "measure word for trees and plants"
+    },
+    {
+      "kind": "word",
+      "text": "树",
+      "py": [
+        "shù"
+      ],
+      "gloss": "tree"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "Grandma spots a mistake in a family landscape.",
+  "chapters": [
+    {
+      "english_title": "The Missing Tree",
+      "title": [
+        {
+          "kind": "word",
+          "text": "少",
+          "py": [
+            "shǎo"
+          ],
+          "gloss": "few, be short of"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks a completed action or change"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yì"
+          ],
+          "gloss": "one, a"
+        },
+        {
+          "kind": "word",
+          "text": "棵",
+          "py": [
+            "kē"
+          ],
+          "gloss": "measure word for trees and plants"
+        },
+        {
+          "kind": "word",
+          "text": "树",
+          "py": [
+            "shù"
+          ],
+          "gloss": "tree"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "按照",
+            "py": [
+              "àn",
+              "zhào"
+            ],
+            "gloss": "according to"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "张",
+            "py": [
+              "zhāng"
+            ],
+            "gloss": "measure word for flat objects"
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photograph"
+          },
+          {
+            "kind": "word",
+            "text": "画",
+            "py": [
+              "huà"
+            ],
+            "gloss": "draw, painting"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "幅",
+            "py": [
+              "fú"
+            ],
+            "gloss": "measure word for paintings"
+          },
+          {
+            "kind": "word",
+            "text": "家乡",
+            "py": [
+              "jiā",
+              "xiāng"
+            ],
+            "gloss": "hometown"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "风景画",
+            "py": [
+              "fēng",
+              "jǐng",
+              "huà"
+            ],
+            "gloss": "landscape painting"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "送",
+            "py": [
+              "sòng"
+            ],
+            "gloss": "deliver"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, watch"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "久",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "long (time)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "word",
+            "text": "河",
+            "py": [
+              "hé"
+            ],
+            "gloss": "river"
+          },
+          {
+            "kind": "word",
+            "text": "边",
+            "py": [
+              "biān"
+            ],
+            "gloss": "side, edge"
+          },
+          {
+            "kind": "word",
+            "text": "少",
+            "py": [
+              "shǎo"
+            ],
+            "gloss": "few, be short of"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "棵",
+            "py": [
+              "kē"
+            ],
+            "gloss": "measure word for trees and plants"
+          },
+          {
+            "kind": "word",
+            "text": "树",
+            "py": [
+              "shù"
+            ],
+            "gloss": "tree"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "出",
+            "py": [
+              "chū"
+            ],
+            "gloss": "out"
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photograph"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, watch"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photograph"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "那个",
+            "py": [
+              "nà",
+              "ge"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "地方",
+            "py": [
+              "dì",
+              "fang"
+            ],
+            "gloss": "place"
+          },
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
+          },
+          {
+            "kind": "word",
+            "text": "草",
+            "py": [
+              "cǎo"
+            ],
+            "gloss": "grass"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "指",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "point"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "marks an ongoing state"
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photograph"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "爷爷",
+            "py": [
+              "yé",
+              "ye"
+            ],
+            "gloss": "grandpa; a polite name for an old man"
+          },
+          {
+            "kind": "word",
+            "text": "手",
+            "py": [
+              "shǒu"
+            ],
+            "gloss": "hand"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "树枝",
+            "py": [
+              "shù",
+              "zhī"
+            ],
+            "gloss": "branch"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "刚",
+            "py": [
+              "gāng"
+            ],
+            "gloss": "just, only just"
+          },
+          {
+            "kind": "word",
+            "text": "准备",
+            "py": [
+              "zhǔn",
+              "bèi"
+            ],
+            "gloss": "prepare"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "种",
+            "py": [
+              "zhǒng"
+            ],
+            "gloss": "kind, type"
+          },
+          {
+            "kind": "word",
+            "text": "下去",
+            "py": [
+              "xià",
+              "qu"
+            ],
+            "gloss": "continue, go down"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "hold, take"
+          },
+          {
+            "kind": "word",
+            "text": "起",
+            "py": [
+              "qǐ"
+            ],
+            "gloss": "up, back to mind"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "笔",
+            "py": [
+              "bǐ"
+            ],
+            "gloss": "pen"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please; invite"
+          },
+          {
+            "kind": "word",
+            "text": "奶奶",
+            "py": [
+              "nǎi",
+              "nai"
+            ],
+            "gloss": "grandma; a polite name for an old woman"
+          },
+          {
+            "kind": "word",
+            "text": "告诉",
+            "py": [
+              "gào",
+              "su"
+            ],
+            "gloss": "tell"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "棵",
+            "py": [
+              "kē"
+            ],
+            "gloss": "measure word for trees and plants"
+          },
+          {
+            "kind": "word",
+            "text": "树",
+            "py": [
+              "shù"
+            ],
+            "gloss": "tree"
+          },
+          {
+            "kind": "word",
+            "text": "后来",
+            "py": [
+              "hòu",
+              "lái"
+            ],
+            "gloss": "later"
+          },
+          {
+            "kind": "word",
+            "text": "长",
+            "py": [
+              "zhǎng"
+            ],
+            "gloss": "grow"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links an action with its result or manner"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, more"
+          },
+          {
+            "kind": "word",
+            "text": "高",
+            "py": [
+              "gāo"
+            ],
+            "gloss": "tall, high"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "I painted our hometown from an old photo and gave the picture to Grandma.\nShe studied it. “There’s a tree missing by the river.” I showed her the photo. There was only grass.\nGrandma pointed to the branch in Grandpa’s hand. “He was just about to plant it that day.”\nI picked up my brush again and asked Grandma how tall the tree grew.",
+      "focus": [
+        {
+          "term": "风景画",
+          "pinyin": [
+            "fēng",
+            "jǐng",
+            "huà"
+          ],
+          "meaning": "landscape painting",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "买",
+              "py": [
+                "mǎi"
+              ],
+              "gloss": "buy"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action or change"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one, a"
+            },
+            {
+              "kind": "word",
+              "text": "幅",
+              "py": [
+                "fú"
+              ],
+              "gloss": "measure word for paintings"
+            },
+            {
+              "kind": "word",
+              "text": "风景画",
+              "py": [
+                "fēng",
+                "jǐng",
+                "huà"
+              ],
+              "gloss": "landscape painting"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "树枝",
+          "pinyin": [
+            "shù",
+            "zhī"
+          ],
+          "meaning": "branch",
+          "example": [
+            {
+              "kind": "word",
+              "text": "小",
+              "py": [
+                "xiǎo"
+              ],
+              "gloss": "small"
+            },
+            {
+              "kind": "word",
+              "text": "鸟",
+              "py": [
+                "niǎo"
+              ],
+              "gloss": "bird"
+            },
+            {
+              "kind": "word",
+              "text": "站",
+              "py": [
+                "zhàn"
+              ],
+              "gloss": "stop, stand"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, in"
+            },
+            {
+              "kind": "word",
+              "text": "树枝",
+              "py": [
+                "shù",
+                "zhī"
+              ],
+              "gloss": "branch"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on, up"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
