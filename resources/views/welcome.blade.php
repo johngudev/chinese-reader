@@ -275,12 +275,10 @@
                 @if (config('news-articles.enabled'))
                     <a href="{{ route('news-articles.index') }}" class="sp-nav-link">News Articles</a>
                 @endif
-                @auth
-                    <a href="{{ url('/dashboard') }}" class="sp-btn sp-btn-ink sp-btn-small">Dashboard</a>
-                @else
+                @guest
                     <a href="{{ route('login') }}" class="sp-nav-link">Log in</a>
                     <a href="{{ route('register') }}" class="sp-btn sp-btn-ink sp-btn-small">Sign up free</a>
-                @endauth
+                @endguest
             </nav>
         </header>
 

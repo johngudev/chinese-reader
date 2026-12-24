@@ -19,8 +19,9 @@ use Illuminate\Support\Str;
 | in via require from web.php, so these inherit the "web" middleware group.
 */
 
+// Where a reader lands after logging in, and where the logo leads: the stories.
 Route::get('/dashboard', function () {
-    return redirect('/characters');
+    return redirect()->route('story-library.index');
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 

@@ -22,9 +22,11 @@
 
                 <!-- Navigation Links -->
                 <div class="app-nav-links hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
-                    <x-nav-link :href="route('dash')" :active="request()->routeIs('dash')">
-                        {{ __('Dashboard') }}
-                    </x-nav-link>
+                    @if (config('story-library.enabled'))
+                        <x-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
+                            {{ __('Stories') }}
+                        </x-nav-link>
+                    @endif
                     <x-nav-link :href="route('generate')" :active="request()->routeIs('generate')">
                         {{ __('Generate Text') }}
                     </x-nav-link>
@@ -34,11 +36,6 @@
                     <x-nav-link :href="route('saved-words')" :active="request()->routeIs('saved-words')">
                         {{ __('Saved Words') }}
                     </x-nav-link>
-                    @if (config('story-library.enabled'))
-                        <x-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
-                            {{ __('Stories') }}
-                        </x-nav-link>
-                    @endif
                     @if (config('news-articles.enabled'))
                         <x-nav-link :href="route('news-articles.index')" :active="request()->routeIs('news-articles.*')">
                             {{ __('News Articles') }}
@@ -111,9 +108,11 @@
     <!-- Responsive Navigation Menu -->
     <div :class="{'block': open, 'hidden': ! open}" class="hidden sm:hidden">
         <div class="pt-2 pb-3 space-y-1">
-            <x-responsive-nav-link :href="route('dash')" :active="request()->routeIs('dash')">
-                {{ __('Dashboard') }}
-            </x-responsive-nav-link>
+            @if (config('story-library.enabled'))
+                <x-responsive-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
+                    {{ __('Stories') }}
+                </x-responsive-nav-link>
+            @endif
             <x-responsive-nav-link :href="route('generate')" :active="request()->routeIs('generate')">
                 {{ __('Generate Text') }}
             </x-responsive-nav-link>
@@ -123,11 +122,6 @@
             <x-responsive-nav-link :href="route('saved-words')" :active="request()->routeIs('saved-words')">
                 {{ __('Saved Words') }}
             </x-responsive-nav-link>
-            @if (config('story-library.enabled'))
-                <x-responsive-nav-link :href="route('story-library.index')" :active="request()->routeIs('story-library.*')">
-                    {{ __('Stories') }}
-                </x-responsive-nav-link>
-            @endif
             @if (config('news-articles.enabled'))
                 <x-responsive-nav-link :href="route('news-articles.index')" :active="request()->routeIs('news-articles.*')">
                     {{ __('News Articles') }}
