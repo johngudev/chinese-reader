@@ -45,7 +45,7 @@
   ],
   "hsk_level": 4,
   "date": "2026-08-31",
-  "teaser": "His girlfriend always reads the last page of a book before the first.",
+  "teaser": "When his girlfriend opens the book he wrote for her birthday, he knows exactly where she’ll start.",
   "chapters": [
     {
       "title": [
@@ -59,27 +59,58 @@
         },
         {
           "kind": "word",
-          "text": "知道",
+          "text": "看",
           "py": [
-            "zhī",
-            "dào"
+            "kàn"
           ],
-          "gloss": "know"
+          "gloss": "read"
         },
         {
           "kind": "word",
-          "text": "结果",
+          "text": "最后",
           "py": [
-            "jié",
-            "guǒ"
+            "zuì",
+            "hòu"
           ],
-          "gloss": "result; as a result"
+          "gloss": "last, finally"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yí"
+          ],
+          "gloss": "one, a"
+        },
+        {
+          "kind": "word",
+          "text": "页",
+          "py": [
+            "yè"
+          ],
+          "gloss": "page"
         }
       ],
-      "english_title": "I Need to Know",
+      "english_title": "She Reads the Ending First",
       "image": "01.webp",
       "lines": [
         [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
           {
             "kind": "word",
             "text": "女朋友",
@@ -132,11 +163,19 @@
           },
           {
             "kind": "word",
-            "text": "看",
+            "text": "翻",
             "py": [
-              "kàn"
+              "fān"
             ],
-            "gloss": "read"
+            "gloss": "turn to a page"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "to"
           },
           {
             "kind": "word",
@@ -173,45 +212,6 @@
         [
           {
             "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "问",
-            "py": [
-              "wèn"
-            ],
-            "gloss": "ask"
-          },
-          {
-            "kind": "word",
-            "text": "她",
-            "py": [
-              "tā"
-            ],
-            "gloss": "she, her"
-          },
-          {
-            "kind": "word",
-            "text": "原因",
-            "py": [
-              "yuán",
-              "yīn"
-            ],
-            "gloss": "reason"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "她",
             "py": [
               "tā"
@@ -231,9 +231,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -259,19 +257,21 @@
           },
           {
             "kind": "word",
-            "text": "结果",
+            "text": "结局",
             "py": [
               "jié",
-              "guǒ"
+              "jú"
             ],
-            "gloss": "result; as a result"
+            "gloss": "ending"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "我",
@@ -303,7 +303,7 @@
               "fàng",
               "xīn"
             ],
-            "gloss": "not worry, feel at ease"
+            "gloss": "rest assured"
           },
           {
             "kind": "word",
@@ -312,6 +312,22 @@
               "de"
             ],
             "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "往",
+            "py": [
+              "wǎng"
+            ],
+            "gloss": "toward"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "on, further along"
           },
           {
             "kind": "word",
@@ -337,390 +353,6 @@
         [
           {
             "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "watch, see"
-          },
-          {
-            "kind": "word",
-            "text": "电影",
-            "py": [
-              "diàn",
-              "yǐng"
-            ],
-            "gloss": "movie"
-          },
-          {
-            "kind": "word",
-            "text": "以前",
-            "py": [
-              "yǐ",
-              "qián"
-            ],
-            "gloss": "before, in the past"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "她",
-            "py": [
-              "tā"
-            ],
-            "gloss": "she, her"
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
-          },
-          {
-            "kind": "word",
-            "text": "要",
-            "py": [
-              "yào"
-            ],
-            "gloss": "need to, have to"
-          },
-          {
-            "kind": "word",
-            "text": "先",
-            "py": [
-              "xiān"
-            ],
-            "gloss": "first"
-          },
-          {
-            "kind": "word",
-            "text": "问",
-            "py": [
-              "wèn"
-            ],
-            "gloss": "ask"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "最后",
-            "py": [
-              "zuì",
-              "hòu"
-            ],
-            "gloss": "last, finally"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "他们",
-            "py": [
-              "tā",
-              "men"
-            ],
-            "gloss": "they, them"
-          },
-          {
-            "kind": "word",
-            "text": "在",
-            "py": [
-              "zài"
-            ],
-            "gloss": "be at, be in"
-          },
-          {
-            "kind": "word",
-            "text": "一起",
-            "py": [
-              "yì",
-              "qǐ"
-            ],
-            "gloss": "together"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "吗",
-            "py": [
-              "ma"
-            ],
-            "gloss": "makes a yes-or-no question"
-          },
-          {
-            "kind": "punct",
-            "text": "？",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "觉得",
-            "py": [
-              "jué",
-              "de"
-            ],
-            "gloss": "think, feel"
-          },
-          {
-            "kind": "word",
-            "text": "她",
-            "py": [
-              "tā"
-            ],
-            "gloss": "she, her"
-          },
-          {
-            "kind": "word",
-            "text": "真",
-            "py": [
-              "zhēn"
-            ],
-            "gloss": "really"
-          },
-          {
-            "kind": "word",
-            "text": "有趣",
-            "py": [
-              "yǒu",
-              "qù"
-            ],
-            "gloss": "interesting, fun"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "When my girlfriend reads a novel, she always reads the last page first.\nI asked her why, and she said,\n“I can only relax and read when I know how it ends.”\nBefore we watch a movie, she always has to ask me,\n“Do they end up together?”\nI think she’s so funny.",
-      "focus": [
-        {
-          "term": "小说",
-          "pinyin": [
-            "xiǎo",
-            "shuō"
-          ],
-          "meaning": "novel",
-          "example": [
-            {
-              "kind": "word",
-              "text": "这",
-              "py": [
-                "zhè"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "本",
-              "py": [
-                "běn"
-              ],
-              "gloss": "measure word for books"
-            },
-            {
-              "kind": "word",
-              "text": "小说",
-              "py": [
-                "xiǎo",
-                "shuō"
-              ],
-              "gloss": "novel"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "有名",
-              "py": [
-                "yǒu",
-                "míng"
-              ],
-              "gloss": "famous"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "原因",
-          "pinyin": [
-            "yuán",
-            "yīn"
-          ],
-          "meaning": "reason",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "不",
-              "py": [
-                "bù"
-              ],
-              "gloss": "not"
-            },
-            {
-              "kind": "word",
-              "text": "知道",
-              "py": [
-                "zhī",
-                "dào"
-              ],
-              "gloss": "know"
-            },
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "word",
-              "text": "迟到",
-              "py": [
-                "chí",
-                "dào"
-              ],
-              "gloss": "be late"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "原因",
-              "py": [
-                "yuán",
-                "yīn"
-              ],
-              "gloss": "reason"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "最后",
-          "py": [
-            "zuì",
-            "hòu"
-          ],
-          "gloss": "last, finally"
-        },
-        {
-          "kind": "word",
-          "text": "一",
-          "py": [
-            "yí"
-          ],
-          "gloss": "one, a"
-        },
-        {
-          "kind": "word",
-          "text": "页",
-          "py": [
-            "yè"
-          ],
-          "gloss": "page"
-        }
-      ],
-      "english_title": "The Last Page",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
             "text": "她",
             "py": [
               "tā"
@@ -738,12 +370,19 @@
           },
           {
             "kind": "word",
-            "text": "那天",
+            "text": "那",
             "py": [
-              "nà",
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "that day"
+            "gloss": "day"
           },
           {
             "kind": "punct",
@@ -765,7 +404,7 @@
             "py": [
               "sòng"
             ],
-            "gloss": "give (as a gift)"
+            "gloss": "give as a gift"
           },
           {
             "kind": "word",
@@ -855,7 +494,7 @@
             "py": [
               "de"
             ],
-            "gloss": "stresses who, when, where or how"
+            "gloss": "links a description to a noun"
           },
           {
             "kind": "punct",
@@ -931,20 +570,19 @@
           },
           {
             "kind": "word",
-            "text": "打开",
+            "text": "翻",
             "py": [
-              "dǎ",
-              "kāi"
+              "fān"
             ],
-            "gloss": "open, turn on"
+            "gloss": "turn to a page"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "到",
             "py": [
-              "le"
+              "dào"
             ],
-            "gloss": "marks a completed action or a change"
+            "gloss": "to"
           },
           {
             "kind": "word",
@@ -981,11 +619,21 @@
         [
           {
             "kind": "word",
-            "text": "那",
+            "text": "上面",
             "py": [
-              "nà"
+              "shàng",
+              "miàn"
             ],
-            "gloss": "that"
+            "gloss": "on the page"
+          },
+          {
+            "kind": "word",
+            "text": "只有",
+            "py": [
+              "zhǐ",
+              "yǒu"
+            ],
+            "gloss": "only, there is only"
           },
           {
             "kind": "word",
@@ -997,35 +645,11 @@
           },
           {
             "kind": "word",
-            "text": "页",
+            "text": "句",
             "py": [
-              "yè"
+              "jù"
             ],
-            "gloss": "page"
-          },
-          {
-            "kind": "word",
-            "text": "上",
-            "py": [
-              "shang"
-            ],
-            "gloss": "on, in"
-          },
-          {
-            "kind": "word",
-            "text": "写",
-            "py": [
-              "xiě"
-            ],
-            "gloss": "write"
-          },
-          {
-            "kind": "word",
-            "text": "着",
-            "py": [
-              "zhe"
-            ],
-            "gloss": "marks an ongoing state or action"
+            "gloss": "measure word for sentences"
           },
           {
             "kind": "punct",
@@ -1121,11 +745,17 @@
           },
           {
             "kind": "word",
-            "text": "着",
+            "text": "了",
             "py": [
-              "zhe"
+              "le"
             ],
-            "gloss": "marks an ongoing state or action"
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
           },
           {
             "kind": "word",
@@ -1174,12 +804,6 @@
             "gloss": "now"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "我",
             "py": [
@@ -1203,7 +827,7 @@
               "fàng",
               "xīn"
             ],
-            "gloss": "not worry, feel at ease"
+            "gloss": "rest assured"
           },
           {
             "kind": "word",
@@ -1223,12 +847,19 @@
           },
           {
             "kind": "word",
-            "text": "第一",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
               "yī"
             ],
-            "gloss": "first"
+            "gloss": "one, in an ordinal"
           },
           {
             "kind": "word",
@@ -1260,15 +891,15 @@
           }
         ]
       ],
-      "translation": "On her birthday, I gave her a novel.\nI had written it myself, and it was about the two of us.\nShe turned straight to the last page.\nOn it was written, “Will you marry me?”\nShe smiled and said, “I will!\nNow I can relax and read the first page.”",
+      "translation": "Whenever my girlfriend reads a novel, she turns to the last page first.\n“Once I know how it ends,” she says,\n“I can settle down and enjoy the book.”\nFor her birthday, I gave her a novel\nI’d written about the two of us.\nShe turned straight to the last page.\nThere was just one line. “Will you marry me?”\n“Yes!” she said with a smile.\n“Now I can read the first page in peace.”",
       "focus": [
         {
-          "term": "愿意",
+          "term": "结局",
           "pinyin": [
-            "yuàn",
-            "yì"
+            "jié",
+            "jú"
           ],
-          "meaning": "be willing",
+          "meaning": "ending",
           "example": [
             {
               "kind": "word",
@@ -1280,28 +911,47 @@
             },
             {
               "kind": "word",
-              "text": "愿意",
+              "text": "喜欢",
               "py": [
-                "yuàn",
-                "yì"
+                "xǐ",
+                "huan"
               ],
-              "gloss": "be willing"
+              "gloss": "like"
             },
             {
               "kind": "word",
-              "text": "帮",
+              "text": "这个",
               "py": [
-                "bāng"
+                "zhè",
+                "ge"
               ],
-              "gloss": "help"
+              "gloss": "this"
             },
             {
               "kind": "word",
-              "text": "我",
+              "text": "故事",
               "py": [
-                "wǒ"
+                "gù",
+                "shi"
               ],
-              "gloss": "I, me"
+              "gloss": "story"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "结局",
+              "py": [
+                "jié",
+                "jú"
+              ],
+              "gloss": "ending"
             },
             {
               "kind": "word",
@@ -1320,45 +970,59 @@
           ]
         },
         {
-          "term": "俩",
+          "term": "翻",
           "pinyin": [
-            "liǎ"
+            "fān"
           ],
-          "meaning": "the two (of us)",
+          "meaning": "to turn a page",
           "example": [
             {
               "kind": "word",
-              "text": "我们",
+              "text": "请",
               "py": [
-                "wǒ",
-                "men"
+                "qǐng"
               ],
-              "gloss": "we, us"
+              "gloss": "please; invite"
             },
             {
               "kind": "word",
-              "text": "俩",
+              "text": "翻",
               "py": [
-                "liǎ"
+                "fān"
               ],
-              "gloss": "the two (of us)"
+              "gloss": "turn to a page"
             },
             {
               "kind": "word",
-              "text": "是",
+              "text": "到",
               "py": [
-                "shì"
+                "dào"
               ],
-              "gloss": "be"
+              "gloss": "to"
             },
             {
               "kind": "word",
-              "text": "同学",
+              "text": "第",
               "py": [
-                "tóng",
-                "xué"
+                "dì"
               ],
-              "gloss": "classmate"
+              "gloss": "ordinal prefix"
+            },
+            {
+              "kind": "word",
+              "text": "三",
+              "py": [
+                "sān"
+              ],
+              "gloss": "three"
+            },
+            {
+              "kind": "word",
+              "text": "页",
+              "py": [
+                "yè"
+              ],
+              "gloss": "page"
             },
             {
               "kind": "punct",
