@@ -1,0 +1,1009 @@
+{
+  "english_title": "Same Birthday",
+  "title": [
+    {
+      "kind": "word",
+      "text": "谁",
+      "py": [
+        "shéi"
+      ],
+      "gloss": "who"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "生日",
+      "py": [
+        "shēng",
+        "rì"
+      ],
+      "gloss": "birthday"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-12-23",
+  "teaser": "An office birthday cake seems like the perfect surprise, right up until someone mentions Amy.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "谁",
+          "py": [
+            "shéi"
+          ],
+          "gloss": "who"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "生日",
+          "py": [
+            "shēng",
+            "rì"
+          ],
+          "gloss": "birthday"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
+        }
+      ],
+      "english_title": "Same Birthday",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "生日",
+            "py": [
+              "shēng",
+              "rì"
+            ],
+            "gloss": "birthday"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "previous, last"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "星期",
+            "py": [
+              "xīng",
+              "qī"
+            ],
+            "gloss": "week"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for companies"
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company, office"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think, suppose"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "同事",
+            "py": [
+              "tóng",
+              "shì"
+            ],
+            "gloss": "colleague"
+          },
+          {
+            "kind": "word",
+            "text": "们",
+            "py": [
+              "men"
+            ],
+            "gloss": "makes a word for people plural"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a guess or suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "公司",
+            "py": [
+              "gōng",
+              "sī"
+            ],
+            "gloss": "company, office"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "桌子",
+            "py": [
+              "zhuō",
+              "zi"
+            ],
+            "gloss": "table"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "previous, last"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "蛋糕",
+            "py": [
+              "dàn",
+              "gāo"
+            ],
+            "gloss": "cake"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "高兴",
+            "py": [
+              "gāo",
+              "xìng"
+            ],
+            "gloss": "happy, glad"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "谢谢",
+            "py": [
+              "xiè",
+              "xie"
+            ],
+            "gloss": "thank you"
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "how, how come"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "生日",
+            "py": [
+              "shēng",
+              "rì"
+            ],
+            "gloss": "birthday"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "同事",
+            "py": [
+              "tóng",
+              "shì"
+            ],
+            "gloss": "colleague"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "name",
+            "text": "Amy",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "生日",
+            "py": [
+              "shēng",
+              "rì"
+            ],
+            "gloss": "birthday"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Amy",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "生日",
+            "py": [
+              "shēng",
+              "rì"
+            ],
+            "gloss": "birthday"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "一起",
+            "py": [
+              "yì",
+              "qǐ"
+            ],
+            "gloss": "together"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guò"
+            ],
+            "gloss": "celebrate"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a guess or suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Today’s my birthday. I started at this company last week,\nso I figured none of my coworkers would know yet.\nWhen I got to work, I saw a big cake on the table!\nI was thrilled. “Thank you, everyone! How did you know it was my birthday?” I said.\n“It’s Amy’s birthday today,” a coworker said.\nAmy asked me, “Is it your birthday too?\nCome on, let’s celebrate together!”",
+      "focus": [
+        {
+          "term": "蛋糕",
+          "pinyin": [
+            "dàn",
+            "gāo"
+          ],
+          "meaning": "cake",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这个",
+              "py": [
+                "zhè",
+                "ge"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "蛋糕",
+              "py": [
+                "dàn",
+                "gāo"
+              ],
+              "gloss": "cake"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "py": [
+                "mā",
+                "ma"
+              ],
+              "gloss": "mom"
+            },
+            {
+              "kind": "word",
+              "text": "做",
+              "py": [
+                "zuò"
+              ],
+              "gloss": "do, make"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "同事",
+          "pinyin": [
+            "tóng",
+            "shì"
+          ],
+          "meaning": "coworker",
+          "example": [
+            {
+              "kind": "word",
+              "text": "她",
+              "py": [
+                "tā"
+              ],
+              "gloss": "she, her"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "links a description to a noun"
+            },
+            {
+              "kind": "word",
+              "text": "新",
+              "py": [
+                "xīn"
+              ],
+              "gloss": "new"
+            },
+            {
+              "kind": "word",
+              "text": "同事",
+              "py": [
+                "tóng",
+                "shì"
+              ],
+              "gloss": "colleague"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
