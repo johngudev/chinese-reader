@@ -248,7 +248,7 @@ Route::delete('/saved-words/{savedWord}', [SavedWordController::class, 'destroy'
 
 Route::get('/saved-words', [SavedWordController::class, 'index'])->name('saved-words');
 
-// The user's HSK words, by level. Not linked in the menu until clicks are saved.
+// The user's HSK words, by level. Clicks are not saved yet.
 Route::get('/hsk-words', [HskWordsController::class, 'index'])->name('hsk-words');
 Route::get('/hsk-words/{word}', [HskWordsController::class, 'show'])->name('hsk-words.show');   // JSON, for the word popup
 

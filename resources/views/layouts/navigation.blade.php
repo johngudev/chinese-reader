@@ -31,6 +31,9 @@
                     <x-nav-link :href="route('characters')" :active="request()->routeIs('characters')">
                         {{ __('Characters') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('hsk-words')" :active="request()->routeIs('hsk-words')">
+                        {{ __('HSK Words') }}
+                    </x-nav-link>
                     <x-nav-link :href="route('history')" :active="request()->routeIs('history')">
                         {{ __('History') }}
                     </x-nav-link>
@@ -122,6 +125,9 @@
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('characters')" :active="request()->routeIs('characters')">
                 {{ __('Characters') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('hsk-words')" :active="request()->routeIs('hsk-words')">
+                {{ __('HSK Words') }}
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('history')" :active="request()->routeIs('history')">
                 {{ __('History') }}
