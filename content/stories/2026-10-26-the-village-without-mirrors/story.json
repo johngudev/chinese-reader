@@ -39,64 +39,50 @@
   ],
   "hsk_level": 4,
   "date": "2026-10-26",
-  "teaser": "In this village there are no mirrors, so people ask each other how they look.",
+  "teaser": "A village discovers what mirrors show and what a neighbor might notice instead.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "我",
+          "text": "没有",
           "py": [
-            "wǒ"
+            "méi",
+            "yǒu"
           ],
-          "gloss": "I, me"
+          "gloss": "not have, there is no"
         },
         {
           "kind": "word",
-          "text": "今天",
+          "text": "镜子",
           "py": [
-            "jīn",
-            "tiān"
+            "jìng",
+            "zi"
           ],
-          "gloss": "today"
+          "gloss": "mirror"
         },
         {
           "kind": "word",
-          "text": "怎么样",
+          "text": "的",
           "py": [
-            "zěn",
-            "me",
-            "yàng"
+            "de"
           ],
-          "gloss": "how is it?"
+          "gloss": "links a description to a noun"
         },
         {
-          "kind": "punct",
-          "text": "？",
-          "py": [],
-          "gloss": ""
+          "kind": "word",
+          "text": "村子",
+          "py": [
+            "cūn",
+            "zi"
+          ],
+          "gloss": "village"
         }
       ],
-      "english_title": "How Do I Look?",
+      "english_title": "The Village Without Mirrors",
       "image": "01.webp",
       "lines": [
         [
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "久",
-            "py": [
-              "jiǔ"
-            ],
-            "gloss": "long (time)"
-          },
           {
             "kind": "word",
             "text": "以前",
@@ -126,7 +112,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -173,12 +159,19 @@
         [
           {
             "kind": "word",
-            "text": "每天",
+            "text": "每",
             "py": [
-              "měi",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
               "tiān"
             ],
-            "gloss": "every day"
+            "gloss": "day"
           },
           {
             "kind": "word",
@@ -197,12 +190,12 @@
           },
           {
             "kind": "word",
-            "text": "人们",
+            "text": "大家",
             "py": [
-              "rén",
-              "men"
+              "dà",
+              "jiā"
             ],
-            "gloss": "people"
+            "gloss": "everyone"
           },
           {
             "kind": "word",
@@ -215,36 +208,11 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "就",
             "py": [
-              "de"
+              "jiù"
             ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "时候",
-            "py": [
-              "shí",
-              "hou"
-            ],
-            "gloss": "time, moment"
-          },
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "every time, always"
-          },
-          {
-            "kind": "word",
-            "text": "会",
-            "py": [
-              "huì"
-            ],
-            "gloss": "will, be likely to"
+            "gloss": "then, right away"
           },
           {
             "kind": "word",
@@ -259,9 +227,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -284,23 +250,6 @@
               "tiān"
             ],
             "gloss": "today"
-          },
-          {
-            "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "起来",
-            "py": [
-              "qǐ",
-              "lái"
-            ],
-            "gloss": "(看起来) look, seem"
           },
           {
             "kind": "word",
@@ -371,7 +320,7 @@
             "py": [
               "liàng"
             ],
-            "gloss": "bright; be lit"
+            "gloss": "lit up, bright"
           },
           {
             "kind": "punct",
@@ -412,9 +361,9 @@
             "text": "起来",
             "py": [
               "qǐ",
-              "lái"
+              "lai"
             ],
-            "gloss": "begin to (after a verb)"
+            "gloss": "get up, begin"
           },
           {
             "kind": "word",
@@ -449,231 +398,12 @@
         [
           {
             "kind": "word",
-            "text": "大家",
+            "text": "后来",
             "py": [
-              "dà",
-              "jiā"
+              "hòu",
+              "lái"
             ],
-            "gloss": "everyone"
-          },
-          {
-            "kind": "word",
-            "text": "每天",
-            "py": [
-              "měi",
-              "tiān"
-            ],
-            "gloss": "every day"
-          },
-          {
-            "kind": "word",
-            "text": "都",
-            "py": [
-              "dōu"
-            ],
-            "gloss": "every time, always"
-          },
-          {
-            "kind": "word",
-            "text": "有",
-            "py": [
-              "yǒu"
-            ],
-            "gloss": "have, there is"
-          },
-          {
-            "kind": "word",
-            "text": "好",
-            "py": [
-              "hǎo"
-            ],
-            "gloss": "good, well"
-          },
-          {
-            "kind": "word",
-            "text": "心情",
-            "py": [
-              "xīn",
-              "qíng"
-            ],
-            "gloss": "mood"
-          },
-          {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ]
-      ],
-      "translation": "Long ago, there was a village without mirrors.\nEvery morning, when people met, they would ask,\n“How do I look today?”\n“Your eyes are so bright!” “You have a lovely smile!”\nEveryone was in a good mood every day.",
-      "focus": [
-        {
-          "term": "村子",
-          "pinyin": [
-            "cūn",
-            "zi"
-          ],
-          "meaning": "village",
-          "example": [
-            {
-              "kind": "word",
-              "text": "这个",
-              "py": [
-                "zhè",
-                "ge"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "村子",
-              "py": [
-                "cūn",
-                "zi"
-              ],
-              "gloss": "village"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "安静",
-              "py": [
-                "ān",
-                "jìng"
-              ],
-              "gloss": "quiet"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "心情",
-          "pinyin": [
-            "xīn",
-            "qíng"
-          ],
-          "meaning": "mood",
-          "example": [
-            {
-              "kind": "word",
-              "text": "今天",
-              "py": [
-                "jīn",
-                "tiān"
-              ],
-              "gloss": "today"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "心情",
-              "py": [
-                "xīn",
-                "qíng"
-              ],
-              "gloss": "mood"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "好",
-              "py": [
-                "hǎo"
-              ],
-              "gloss": "good, well"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "镜子",
-          "py": [
-            "jìng",
-            "zi"
-          ],
-          "gloss": "mirror"
-        },
-        {
-          "kind": "word",
-          "text": "来",
-          "py": [
-            "lái"
-          ],
-          "gloss": "come"
-        },
-        {
-          "kind": "word",
-          "text": "了",
-          "py": [
-            "le"
-          ],
-          "gloss": "marks a completed action or a change"
-        }
-      ],
-      "english_title": "Then Came the Mirrors",
-      "image": "02.webp",
-      "lines": [
-        [
-          {
-            "kind": "word",
-            "text": "有",
-            "py": [
-              "yǒu"
-            ],
-            "gloss": "have, there is"
-          },
-          {
-            "kind": "word",
-            "text": "一",
-            "py": [
-              "yì"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
-            "text": "天",
-            "py": [
-              "tiān"
-            ],
-            "gloss": "day"
+            "gloss": "later"
           },
           {
             "kind": "punct",
@@ -683,12 +413,19 @@
           },
           {
             "kind": "word",
-            "text": "有人",
+            "text": "有",
             "py": [
-              "yǒu",
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
               "rén"
             ],
-            "gloss": "someone"
+            "gloss": "person, people"
           },
           {
             "kind": "word",
@@ -697,22 +434,6 @@
               "lái"
             ],
             "gloss": "come"
-          },
-          {
-            "kind": "word",
-            "text": "村",
-            "py": [
-              "cūn"
-            ],
-            "gloss": "village"
-          },
-          {
-            "kind": "word",
-            "text": "里",
-            "py": [
-              "lǐ"
-            ],
-            "gloss": "in, inside"
           },
           {
             "kind": "word",
@@ -739,12 +460,19 @@
           },
           {
             "kind": "word",
-            "text": "大家",
+            "text": "每",
             "py": [
-              "dà",
+              "měi"
+            ],
+            "gloss": "every, each"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
               "jiā"
             ],
-            "gloss": "everyone"
+            "gloss": "household"
           },
           {
             "kind": "word",
@@ -752,7 +480,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "all"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -771,6 +499,22 @@
             "gloss": "marks a completed action or a change"
           },
           {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "面",
+            "py": [
+              "miàn"
+            ],
+            "gloss": "measure word for mirrors"
+          },
+          {
             "kind": "punct",
             "text": "。",
             "py": [],
@@ -779,18 +523,38 @@
         ],
         [
           {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
+            "kind": "word",
+            "text": "有的",
+            "py": [
+              "yǒu",
+              "de"
+            ],
+            "gloss": "some"
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "人",
             "py": [
-              "wǒ"
+              "rén"
             ],
-            "gloss": "I, me"
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "嫌",
+            "py": [
+              "xián"
+            ],
+            "gloss": "find fault with"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
           },
           {
             "kind": "word",
@@ -827,37 +591,34 @@
           },
           {
             "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
+            "text": "，",
             "py": [],
             "gloss": ""
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "有的",
             "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
+              "yǒu",
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "some"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "嫌",
+            "py": [
+              "xián"
+            ],
+            "gloss": "find fault with"
           },
           {
             "kind": "word",
@@ -882,17 +643,11 @@
             "py": [
               "shǎo"
             ],
-            "gloss": "few, little"
+            "gloss": "few, be short of"
           },
           {
             "kind": "punct",
-            "text": "！",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -900,35 +655,27 @@
         [
           {
             "kind": "word",
-            "text": "从此",
+            "text": "谁",
             "py": [
-              "cóng",
-              "cǐ"
+              "shéi"
             ],
-            "gloss": "from then on"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "gloss": "who"
           },
           {
             "kind": "word",
-            "text": "没有",
+            "text": "也",
             "py": [
-              "méi",
-              "yǒu"
+              "yě"
             ],
-            "gloss": "not have, there is no"
+            "gloss": "also, too"
           },
           {
             "kind": "word",
-            "text": "人",
+            "text": "不",
             "py": [
-              "rén"
+              "bú"
             ],
-            "gloss": "person, people"
+            "gloss": "not"
           },
           {
             "kind": "word",
@@ -960,7 +707,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -980,9 +727,8 @@
           },
           {
             "kind": "word",
-            "text": "以后",
+            "text": "后",
             "py": [
-              "yǐ",
               "hòu"
             ],
             "gloss": "after, later"
@@ -995,29 +741,12 @@
           },
           {
             "kind": "word",
-            "text": "他们",
+            "text": "大家",
             "py": [
-              "tā",
-              "men"
+              "dà",
+              "jiā"
             ],
-            "gloss": "they, them"
-          },
-          {
-            "kind": "word",
-            "text": "把",
-            "py": [
-              "bǎ"
-            ],
-            "gloss": "shows what the action is done to"
-          },
-          {
-            "kind": "word",
-            "text": "镜子",
-            "py": [
-              "jìng",
-              "zi"
-            ],
-            "gloss": "mirror"
+            "gloss": "everyone"
           },
           {
             "kind": "word",
@@ -1025,7 +754,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "all"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -1044,45 +773,22 @@
             "gloss": "marks a completed action or a change"
           },
           {
-            "kind": "punct",
-            "text": "。",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
             "kind": "word",
-            "text": "第二",
+            "text": "镜子",
             "py": [
-              "dì",
-              "èr"
+              "jìng",
+              "zi"
             ],
-            "gloss": "second"
-          },
-          {
-            "kind": "word",
-            "text": "天",
-            "py": [
-              "tiān"
-            ],
-            "gloss": "day"
-          },
-          {
-            "kind": "word",
-            "text": "早上",
-            "py": [
-              "zǎo",
-              "shang"
-            ],
-            "gloss": "morning"
+            "gloss": "mirror"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "又",
@@ -1093,12 +799,12 @@
           },
           {
             "kind": "word",
-            "text": "有人",
+            "text": "开始",
             "py": [
-              "yǒu",
-              "rén"
+              "kāi",
+              "shǐ"
             ],
-            "gloss": "someone"
+            "gloss": "start, begin"
           },
           {
             "kind": "word",
@@ -1113,9 +819,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -1141,23 +845,6 @@
           },
           {
             "kind": "word",
-            "text": "看",
-            "py": [
-              "kàn"
-            ],
-            "gloss": "look at"
-          },
-          {
-            "kind": "word",
-            "text": "起来",
-            "py": [
-              "qǐ",
-              "lái"
-            ],
-            "gloss": "(看起来) look, seem"
-          },
-          {
-            "kind": "word",
             "text": "怎么样",
             "py": [
               "zěn",
@@ -1180,57 +867,64 @@
           }
         ]
       ],
-      "translation": "One day, someone came to the village selling mirrors, and everybody bought one.\n“My nose is too big!” “I don’t have enough hair!”\nFrom then on, nobody smiled.\nA month later, they threw all the mirrors away.\nThe next morning, someone asked again,\n“How do I look today?”",
+      "translation": "Once there was a village without mirrors.\nEvery morning, neighbors would ask each other, “How do I look today?”\n“Your eyes are so bright!” “You have such a lovely smile!”\nThen a mirror seller came and every family bought one.\nSome thought their noses were too big. Others thought their hair was too thin.\nNobody smiled anymore.\nA month later, everyone threw their mirrors away\nand went back to asking, “How do I look today?”",
       "focus": [
         {
-          "term": "鼻子",
+          "term": "村子",
           "pinyin": [
-            "bí",
+            "cūn",
             "zi"
           ],
-          "meaning": "nose",
+          "meaning": "village",
           "example": [
             {
               "kind": "word",
-              "text": "狗",
+              "text": "这",
               "py": [
-                "gǒu"
+                "zhè"
               ],
-              "gloss": "dog"
+              "gloss": "this"
             },
             {
               "kind": "word",
-              "text": "的",
+              "text": "个",
               "py": [
-                "de"
+                "ge"
               ],
-              "gloss": "links a description to a noun"
+              "gloss": "general measure word"
             },
             {
               "kind": "word",
-              "text": "鼻子",
+              "text": "村子",
               "py": [
-                "bí",
+                "cūn",
                 "zi"
               ],
-              "gloss": "nose"
+              "gloss": "village"
             },
             {
               "kind": "word",
-              "text": "很",
+              "text": "在",
               "py": [
-                "hěn"
+                "zài"
               ],
-              "gloss": "very"
+              "gloss": "be at, be in"
             },
             {
               "kind": "word",
-              "text": "厉害",
+              "text": "山",
               "py": [
-                "lì",
-                "hai"
+                "shān"
               ],
-              "gloss": "amazing, very good; severe"
+              "gloss": "mountain"
+            },
+            {
+              "kind": "word",
+              "text": "下",
+              "py": [
+                "xià"
+              ],
+              "gloss": "below, next"
             },
             {
               "kind": "punct",
@@ -1241,53 +935,68 @@
           ]
         },
         {
-          "term": "扔",
+          "term": "嫌",
           "pinyin": [
-            "rēng"
+            "xián"
           ],
-          "meaning": "throw",
+          "meaning": "to find fault with",
           "example": [
             {
               "kind": "word",
-              "text": "旧",
+              "text": "他",
               "py": [
-                "jiù"
+                "tā"
               ],
-              "gloss": "old (of things)"
+              "gloss": "he, him"
             },
             {
               "kind": "word",
-              "text": "报纸",
+              "text": "嫌",
               "py": [
-                "bào",
-                "zhǐ"
+                "xián"
               ],
-              "gloss": "newspaper"
+              "gloss": "find fault with"
             },
             {
               "kind": "word",
-              "text": "可以",
+              "text": "这",
               "py": [
-                "kě",
-                "yǐ"
+                "zhè"
               ],
-              "gloss": "can, may"
+              "gloss": "this"
             },
             {
               "kind": "word",
-              "text": "扔",
+              "text": "件",
               "py": [
-                "rēng"
+                "jiàn"
               ],
-              "gloss": "throw"
+              "gloss": "measure word for clothes or matters"
             },
             {
               "kind": "word",
-              "text": "了",
+              "text": "衣服",
               "py": [
-                "le"
+                "yī",
+                "fu"
               ],
-              "gloss": "marks a completed action or a change"
+              "gloss": "clothes"
+            },
+            {
+              "kind": "word",
+              "text": "太",
+              "py": [
+                "tài"
+              ],
+              "gloss": "too, so"
+            },
+            {
+              "kind": "word",
+              "text": "大",
+              "py": [
+                "dà"
+              ],
+              "gloss": "big"
             },
             {
               "kind": "punct",
