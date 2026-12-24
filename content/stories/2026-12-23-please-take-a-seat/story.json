@@ -4,11 +4,36 @@
   "title": [
     {
       "kind": "word",
-      "text": "请",
+      "text": "这",
       "py": [
-        "qǐng"
+        "zhè"
       ],
-      "gloss": "please; invite"
+      "gloss": "this"
+    },
+    {
+      "kind": "word",
+      "text": "把",
+      "py": [
+        "bǎ"
+      ],
+      "gloss": "measure word for chairs"
+    },
+    {
+      "kind": "word",
+      "text": "椅子",
+      "py": [
+        "yǐ",
+        "zi"
+      ],
+      "gloss": "chair"
+    },
+    {
+      "kind": "word",
+      "text": "能",
+      "py": [
+        "néng"
+      ],
+      "gloss": "may, can"
     },
     {
       "kind": "word",
@@ -16,7 +41,21 @@
       "py": [
         "zuò"
       ],
-      "gloss": "sit; ride in"
+      "gloss": "sit on"
+    },
+    {
+      "kind": "word",
+      "text": "吗",
+      "py": [
+        "ma"
+      ],
+      "gloss": "marks a yes-or-no question"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
     }
   ],
   "date": "2026-12-23",
@@ -27,11 +66,36 @@
       "title": [
         {
           "kind": "word",
-          "text": "请",
+          "text": "这",
           "py": [
-            "qǐng"
+            "zhè"
           ],
-          "gloss": "please; invite"
+          "gloss": "this"
+        },
+        {
+          "kind": "word",
+          "text": "把",
+          "py": [
+            "bǎ"
+          ],
+          "gloss": "measure word for chairs"
+        },
+        {
+          "kind": "word",
+          "text": "椅子",
+          "py": [
+            "yǐ",
+            "zi"
+          ],
+          "gloss": "chair"
+        },
+        {
+          "kind": "word",
+          "text": "能",
+          "py": [
+            "néng"
+          ],
+          "gloss": "may, can"
         },
         {
           "kind": "word",
@@ -39,7 +103,21 @@
           "py": [
             "zuò"
           ],
-          "gloss": "sit; ride in"
+          "gloss": "sit on"
+        },
+        {
+          "kind": "word",
+          "text": "吗",
+          "py": [
+            "ma"
+          ],
+          "gloss": "marks a yes-or-no question"
+        },
+        {
+          "kind": "punct",
+          "text": "？",
+          "py": [],
+          "gloss": ""
         }
       ],
       "image": "01.webp",
