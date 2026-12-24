@@ -61,7 +61,7 @@
                         @endphp
                     @endif
                     
-                    <x-chinese-passage-article :story="$story" :definitions="$definitions" :chinese="$chinese" :english="$english" :textId="$textId" :savedWords="$savedWords" :is-owner="$isOwner ?? false"/>
+                    <x-chinese-passage-article :story="$story" :definitions="$definitions" :chinese="$chinese" :english="$english" :textId="$textId" :savedWords="$savedWords" :is-owner="$isOwner ?? false" :marks-new="$marksNew ?? false"/>
 
                     @auth
                     {{-- Footer / actions — one shape for free and premium. The
@@ -109,9 +109,12 @@
                     </div>
 
                     <div class="relative flex flex-col items-center gap-3">
+                        @if (session('status'))
+                            <p class="rounded-lg bg-white px-4 py-2 text-sm font-medium text-gray-900" role="alert">{{ session('status') }}</p>
+                        @endif
                         <p class="text-lg font-semibold">读一个故事 · Ready to read?</p>
                         <p class="max-w-sm text-sm text-white/80">
-                            We'll write you a text using only the characters you know.
+                            We'll write you a text from the words you know, with a couple of new ones.
                         </p>
 
                         <form method="POST" action="{{ url('/generate') }}"

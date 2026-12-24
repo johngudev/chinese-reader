@@ -6,6 +6,9 @@ use App\Http\Controllers\NewspaperArticleController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\SavedWordController;
 use App\Models\GeneratedText;
+use App\Services\HskVocabularyService;
+use App\Services\Texts\TextPrompt;
+use App\Services\Texts\TextWriter;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Str;
@@ -71,29 +74,24 @@ Route::post('/generate', function () {
             // -- End daily generation cap logic --------------------
 
 
-    $characters = $user->charactersList?->characters_list ?? [];
+    // The reader's words: word => 'known' or 'learning'. A reader with no list
+    // yet starts with HSK 1 (see TextPrompt).
+    $words = $user->hskWordStatuses();
 
-    //if there was a request, instead use characters from characters sent in request
-    if(request('characters')) {
-        // Extract only Han characters — ignores spaces, punctuation, English, numbers
-        preg_match_all('/\p{Han}/u', request('characters', ''), $matches);
+    // The Characters page sends the characters in its box. When they are not
+    // the saved ones (a preset, or not saved yet), this one text is written
+    // with the words those characters can make.
+    preg_match_all(TextPrompt::HAN, request('characters', ''), $matches);
+    $characters = array_unique($matches[0]);
+    $saved      = preg_grep(TextPrompt::HAN, $user->charactersList?->characters_list ?? []);
+    sort($characters);
+    sort($saved);
 
-        // Dedupe and re-index so it stays a clean JSON array
-        $characters = array_values(array_unique($matches[0]));
-    }
-
-    if (empty($characters)) {
-        // No characters list yet — send them to set one up. (Was
-        // redirect('generate'), which pointed at the URL /generate — a
-        // POST-only path — and threw MethodNotAllowedHttpException.)
-        return redirect('/characters')
-            ->with('status', 'Add the characters you know first — then we can write you a text.');
+    if ($characters && $characters !== $saved) {
+        $words = array_fill_keys(app(HskVocabularyService::class)->eligibleWords($characters), 'known');
     }
 
     $variety = $user->isPremium() ? request('variety') : null;
-
-    // Theme chip (premium, curated list in config/topics.php).
-    $theme = $user->isPremium() ? request('theme') : null;
 
     // Create topic
     // ── Topic (free for everyone). Single line; collapse whitespace; cap 160.
@@ -131,28 +129,27 @@ Route::post('/generate', function () {
     ]);
 
 
-    $response = getStoryFromAnthropic($user->id, $characters, $variety, $focusWords, $theme, $topic);
+    $prompt = new TextPrompt($words, $topic, $variety, $focusWords);
 
+    set_time_limit(90);   // TextWriter stops by itself after 55 seconds
 
-    $charList = implode(' ', $characters);
+    try {
+        $result = app(TextWriter::class)->write($prompt);
+    } catch (RuntimeException $e) {
+        // Nothing is saved, so this try does not count toward the daily cap.
+        report($e);
 
-    $story = $response['story'];
-    $generated = $response['generated'];
-    $apiDuration = $response['api_duration'] ?? null;
+        return redirect()->route('generate')
+            ->with('status', 'We couldn’t write your text this time. Please try again.');
+    }
 
-    //split story into english and chinese by <hr>
-    [$chinese, $english] = array_pad(explode('<hr>', $story ?? ''), 2, '');
-
-    $chinese = trim($chinese);
-
-    // Remove markdown bold (** **) from the English text
-    $english = str_replace('**', '', $english);
-
-    $definitions = getDefinitions($chinese, $characters);
-
-    // These definitions carry new_character_flag data (built against the
-    // user's characters list). Not consumed by the UI yet.
-    $definitionsFlagged = !empty($characters);
+    // Only the finished text is saved. The word-by-word JSON is used for this
+    // page view; opened again later, the dictionary splits the text.
+    $story     = TextWriter::compile($result['reply']);
+    $generated = $user->generatedTexts()->create([
+        'prompt'         => $prompt->message(),
+        'generated_text' => $story,
+    ]);
 
     // ── Remaining generations for the day ───────────────────
     $cap  = freeDailyGenerationCap();
@@ -160,16 +157,17 @@ Route::post('/generate', function () {
 
 
     return view('story', [
-        'story' => ($story),
-        'chinese' => trim($chinese),
-        'english' => trim($english),
-        'definitions' => $definitions,
+        'story' => $story,
+        'chinese' => trim($result['reply']['chinese']),
+        'english' => trim($result['reply']['english']),
+        'definitions' => TextWriter::definitions($prompt, $result['reply']),
+        'marksNew' => true,
         'textId' => $generated->id,
         'isOwner' => true,
         'savedWords' => [],
         'locked' => false,
         'remaining' => $remaining,
-        'apiDuration' => $apiDuration,
+        'apiDuration' => $result['seconds'],
         ]);
 
 
@@ -227,7 +225,13 @@ Route::get('/texts/{text}', function (GeneratedText $text) {
 
     $definitions = getDefinitions($chinese);
 
+    // A signed-in reader sees which words are new to them. Visitors have no list.
+    if (auth()->check()) {
+        $definitions = (new TextPrompt(auth()->user()->hskWordStatuses()))->markNew($definitions);
+    }
+
     return view('story', [
+        'marksNew' => auth()->check(),
         'story' => $text->generated_text,
         'chinese' => trim(strip_tags($chinese)),
         'english' => trim($english),

@@ -1,4 +1,8 @@
-@props(['story','definitions','chinese','english','savedWords' => [], 'textId' => null, 'isOwner' => false])
+@props(['story','definitions','chinese','english','savedWords' => [], 'textId' => null, 'isOwner' => false, 'marksNew' => false])
+
+{{-- $marksNew: the words carry new_character_flag for this reader's own list
+     of known words. Then new words are red and the pinyin switch has three
+     parts, as in the stories. --}}
 
 @if(!empty($definitions))
 <script>
@@ -7,20 +11,32 @@
 @endif
 
 {{-- Reading area --}}
-<article class="pinyin-off px-8 py-10 sm:px-12 sm:py-14 bg-white relative">
+<article data-pinyin="{{ $marksNew ? 'new' : 'none' }}" class="px-8 py-10 sm:px-12 sm:py-14 bg-white relative">
 
-    @if(auth()->check() && auth()->user()->isPremium())
-    {{-- Pinyin toggle + Print (top right) --}}
+    {{-- Pinyin switch, and Print for premium (top right) --}}
     <div class="absolute top-8 right-4 sm:right-8 flex items-center gap-4">
-        <label class="inline-flex cursor-pointer select-none items-center gap-3">
-            <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-500">Pinyin</span>
-            <span class="relative inline-block h-6 w-11">
-                <input type="checkbox" id="pinyin-toggle" class="peer sr-only">
-                <span class="absolute inset-0 rounded-full bg-gray-300 transition-colors duration-200 peer-checked:bg-seal"></span>
-                <span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 peer-checked:translate-x-5"></span>
-            </span>
-        </label>
+        @if($marksNew)
+            <div class="pinyin-control pinyin-pick" role="radiogroup" aria-labelledby="pinyin-pick-label">
+                <span id="pinyin-pick-label">Pinyin</span>
+                <div class="pinyin-pick-track">
+                    @foreach (['none' => ['Off', 'No pinyin'], 'new' => ['New', 'Pinyin on words you don’t know yet'], 'all' => ['All', 'Pinyin on every word']] as $value => [$label, $title])
+                        <label title="{{ $title }}"><input type="radio" name="pinyin" value="{{ $value }}" @checked($value === 'new')><span>{{ $label }}</span></label>
+                    @endforeach
+                </div>
+            </div>
+        @else
+            {{-- No list of known words here, so only on or off. --}}
+            <label class="pinyin-control inline-flex cursor-pointer select-none items-center gap-3">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-500">Pinyin</span>
+                <span class="relative inline-block h-6 w-11">
+                    <input type="checkbox" id="pinyin-toggle" class="peer sr-only">
+                    <span class="absolute inset-0 rounded-full bg-gray-300 transition-colors duration-200 peer-checked:bg-seal"></span>
+                    <span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 peer-checked:translate-x-5"></span>
+                </span>
+            </label>
+        @endif
 
+        @if(auth()->check() && auth()->user()->isPremium())
         {{-- Print / Download --}}
         <button type="button" onclick="window.print()" aria-label="Print or download"
             class="no-print inline-flex h-8 w-8 items-center justify-center rounded-full text-gray-500 transition hover:bg-gray-100 hover:text-seal">
@@ -37,7 +53,7 @@
 
             /* hide chrome + interactive bits */
             nav, header, .no-print,
-            #pinyin-toggle, label:has(#pinyin-toggle),   /* pinyin switch */
+            .pinyin-control,
             #word-tooltip { display: none !important; }
 
             /* the passage itself */
@@ -48,18 +64,8 @@
                 line-height: 2.1;
             }
         </style>
+        @endif
     </div>
-    @else
-    {{-- Pinyin toggle (top right) --}}
-    <label class="absolute top-8 right-4 sm:top-8 sm:right-8 inline-flex cursor-pointer select-none items-center gap-3">
-        <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-500">Pinyin</span>
-        <span class="relative inline-block h-6 w-11">
-            <input type="checkbox" id="pinyin-toggle" class="peer sr-only">
-            <span class="absolute inset-0 rounded-full bg-gray-300 transition-colors duration-200 peer-checked:bg-seal"></span>
-            <span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 peer-checked:translate-x-5"></span>
-        </span>
-    </label>
-    @endif
 
     <p id="generated-chinese-passage" class="whitespace-pre-line text-3xl leading-loose tracking-wide text-gray-900 mt-4 mb-8"
         style="font-family: 'Noto Serif SC', 'Songti SC', serif;">
@@ -74,12 +80,30 @@
 
     <script>
     document.addEventListener('DOMContentLoaded', () => {
-        const checkbox = document.getElementById('pinyin-toggle');
-        const article  = checkbox.closest('article');
+        const article = document.getElementById('generated-chinese-passage').closest('article');
+        const toggle  = document.getElementById('pinyin-toggle');
 
-        checkbox.addEventListener('change', () => {
-            article.classList.toggle('pinyin-off', !checkbox.checked);
+        // On / off
+        toggle?.addEventListener('change', () => {
+            article.dataset.pinyin = toggle.checked ? 'all' : 'none';
         });
+
+        // Off / New / All. The choice is shared with the stories and kept in
+        // the browser; storage can be blocked (private windows).
+        const KEY   = 'stories.pinyin';
+        const parts = [...article.querySelectorAll('input[name="pinyin"]')];
+        if (!parts.length) return;
+
+        let kept = null;
+        try { kept = localStorage.getItem(KEY); } catch (e) { /* not kept */ }
+        const start = parts.find(part => part.value === kept) ?? parts.find(part => part.value === 'new');
+        start.checked = true;
+        article.dataset.pinyin = start.value;
+
+        parts.forEach(part => part.addEventListener('change', () => {
+            article.dataset.pinyin = part.value;
+            try { localStorage.setItem(KEY, part.value); } catch (e) { /* not kept */ }
+        }));
     });
     </script>
 </article>
@@ -93,11 +117,11 @@
         padding: 0 1px;
         transition: background-color 0.12s ease;
     }
-    /* words containing a character new to the user's list — soft honey wash
-       with a faint underline accent; sits before :hover so the seal-red
-       hover still takes over */
-    #generated-chinese-passage .word.highlight-new-character {
-        background-color: rgba(201, 151, 26, 0.13);
+    /* words the reader does not know: red, as in the stories. Plain while
+       pinyin is off. */
+    article:not([data-pinyin="none"]) #generated-chinese-passage .word.is-new,
+    article:not([data-pinyin="none"]) #generated-chinese-passage .word.is-new::before {
+        color: #b6201b;
     }
     #generated-chinese-passage .word:hover {
         background-color: rgba(192, 57, 43, 0.12);
@@ -137,7 +161,7 @@
         line-height: 1.4;
     }
 
-    /* word-level pinyin, shown/hidden by the .pinyin-off class on <article> */
+    /* word-level pinyin, shown by data-pinyin on <article>: none, new or all */
     #generated-chinese-passage .word::before {
         content: attr(data-pinyin);
         position: absolute;
@@ -153,8 +177,27 @@
         -webkit-user-select: none;
         pointer-events: none;
     }
-    .pinyin-off #generated-chinese-passage .word::before {
+    article[data-pinyin="none"] #generated-chinese-passage .word::before,
+    article[data-pinyin="new"] #generated-chinese-passage .word:not(.is-new)::before {
         display: none;
+    }
+
+    /* Off / New / All, the same switch as in the stories (story-library/_styles) */
+    .pinyin-pick { display: flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #6b7280; }
+    .pinyin-pick-track { position: relative; display: grid; grid-template-columns: repeat(3, 46px); height: 30px; padding: 3px; border-radius: 15px; background: #e9eaec; }
+    .pinyin-pick-track::before { content: ""; position: absolute; top: 3px; left: 3px; width: 46px; height: 24px; border-radius: 12px; background: #c0392b; transition: transform .2s, background-color .2s; }
+    article[data-pinyin="none"] .pinyin-pick-track::before { background: #6b7280; }
+    article[data-pinyin="new"] .pinyin-pick-track::before { transform: translateX(46px); }
+    article[data-pinyin="all"] .pinyin-pick-track::before { transform: translateX(92px); }
+    .pinyin-pick-track label { position: relative; display: block; cursor: pointer; }
+    .pinyin-pick-track input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .pinyin-pick-track span { display: grid; place-items: center; height: 24px; border-radius: 12px; font-size: 12.5px; letter-spacing: 0; text-transform: none; color: #4b5563; transition: color .2s; }
+    .pinyin-pick-track input:checked + span { color: #fff; }
+    .pinyin-pick-track input:focus-visible + span { outline: 2px solid #29665c; outline-offset: 3px; }
+
+    /* room between the switch and the pinyin of the first line */
+    @media screen {
+        article:has(.pinyin-pick) #generated-chinese-passage { margin-top: 2.25rem; }
     }
 
 </style>
@@ -177,7 +220,7 @@ document.addEventListener('DOMContentLoaded', () => {
             unit.style.cssText = 'display:inline-block;white-space:nowrap';
             const span = document.createElement('span');
             span.className = 'word';
-            if (token.new_character_flag) span.classList.add('highlight-new-character');
+            if (token.new_character_flag) span.classList.add('is-new');
             span.dataset.i = i;
             span.dataset.pinyin = token.entries[0].pinyin;
             span.textContent = token.word;
@@ -232,7 +275,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (token.new_character_flag) {
             const note = document.createElement('div');
             note.className = 'tip-note';
-            note.textContent = 'Highlighted words come from outside of your characters list.';
+            note.textContent = 'This word is not on your list of known words.';
             tip.appendChild(note);
         }
 

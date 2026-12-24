@@ -88,7 +88,7 @@
                 <div class="relative flex flex-col items-center gap-3">
                     <p class="text-lg font-semibold">读一个故事 · Ready to read?</p>
                     <p class="max-w-sm text-sm text-white/80">
-                        We'll write you a text using only the characters you know.
+                        We'll write you a text from the words these characters make, with a couple of new ones.
                     </p>
                     <form method="POST" action="{{ url('/generate') }}" class="w-full" onsubmit="document.getElementById('characters_hidden').value = document.getElementById('characters').value">
                         @csrf
