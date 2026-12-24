@@ -16,7 +16,7 @@
       "py": [
         "de"
       ],
-      "gloss": "links a description to a noun"
+      "gloss": "links a modifier or owner to a noun"
     },
     {
       "kind": "word",
@@ -30,18 +30,19 @@
   ],
   "hsk_level": 4,
   "date": "2026-05-08",
-  "teaser": "The translator in her phone doesn’t translate what people say. It translates what they mean.",
+  "teaser": "A translation app reveals what people mean, even when they’d rather keep it to themselves.",
   "chapters": [
     {
+      "english_title": "The Honest Translator",
       "title": [
         {
           "kind": "word",
-          "text": "真正",
+          "text": "诚实",
           "py": [
-            "zhēn",
-            "zhèng"
+            "chéng",
+            "shí"
           ],
-          "gloss": "real, true"
+          "gloss": "honest"
         },
         {
           "kind": "word",
@@ -49,19 +50,18 @@
           "py": [
             "de"
           ],
-          "gloss": "links a description to a noun"
+          "gloss": "links a modifier or owner to a noun"
         },
         {
           "kind": "word",
-          "text": "意思",
+          "text": "翻译",
           "py": [
-            "yì",
-            "si"
+            "fān",
+            "yì"
           ],
-          "gloss": "meaning"
+          "gloss": "translate; translator"
         }
       ],
-      "english_title": "What Do They Mean?",
       "image": "01.webp",
       "lines": [
         [
@@ -79,7 +79,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -108,14 +108,6 @@
           },
           {
             "kind": "word",
-            "text": "一",
-            "py": [
-              "yí"
-            ],
-            "gloss": "one, a"
-          },
-          {
-            "kind": "word",
             "text": "个",
             "py": [
               "ge"
@@ -124,70 +116,35 @@
           },
           {
             "kind": "word",
-            "text": "特别",
-            "py": [
-              "tè",
-              "bié"
-            ],
-            "gloss": "especially, very"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
             "text": "翻译",
             "py": [
               "fān",
               "yì"
             ],
             "gloss": "translate; translator"
+          },
+          {
+            "kind": "word",
+            "text": "软件",
+            "py": [
+              "ruǎn",
+              "jiàn"
+            ],
+            "gloss": "software, app"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "它",
-            "py": [
-              "tā"
-            ],
-            "gloss": "it"
           },
           {
             "kind": "word",
-            "text": "不",
+            "text": "只",
             "py": [
-              "bù"
+              "zhǐ"
             ],
-            "gloss": "not"
-          },
-          {
-            "kind": "word",
-            "text": "翻译",
-            "py": [
-              "fān",
-              "yì"
-            ],
-            "gloss": "translate; translator"
-          },
-          {
-            "kind": "word",
-            "text": "你",
-            "py": [
-              "nǐ"
-            ],
-            "gloss": "you"
+            "gloss": "only"
           },
           {
             "kind": "word",
@@ -199,78 +156,12 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "实话",
             "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "话",
-            "py": [
+              "shí",
               "huà"
             ],
-            "gloss": "words, talk"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "只",
-            "py": [
-              "zhǐ"
-            ],
-            "gloss": "only"
-          },
-          {
-            "kind": "word",
-            "text": "翻译",
-            "py": [
-              "fān",
-              "yì"
-            ],
-            "gloss": "translate; translator"
-          },
-          {
-            "kind": "word",
-            "text": "你",
-            "py": [
-              "nǐ"
-            ],
-            "gloss": "you"
-          },
-          {
-            "kind": "word",
-            "text": "真正",
-            "py": [
-              "zhēn",
-              "zhèng"
-            ],
-            "gloss": "real, true"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "意思",
-            "py": [
-              "yì",
-              "si"
-            ],
-            "gloss": "meaning"
+            "gloss": "the truth"
           },
           {
             "kind": "punct",
@@ -319,28 +210,12 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "今天",
             "py": [
-              "de"
+              "jīn",
+              "tiān"
             ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "新",
-            "py": [
-              "xīn"
-            ],
-            "gloss": "new"
-          },
-          {
-            "kind": "word",
-            "text": "衣服",
-            "py": [
-              "yī",
-              "fu"
-            ],
-            "gloss": "clothes"
+            "gloss": "today"
           },
           {
             "kind": "word",
@@ -375,12 +250,11 @@
         [
           {
             "kind": "word",
-            "text": "手机",
+            "text": "它",
             "py": [
-              "shǒu",
-              "jī"
+              "tā"
             ],
-            "gloss": "cell phone"
+            "gloss": "it"
           },
           {
             "kind": "word",
@@ -444,6 +318,15 @@
             "gloss": "help out, lend a hand"
           },
           {
+            "kind": "word",
+            "text": "加班",
+            "py": [
+              "jiā",
+              "bān"
+            ],
+            "gloss": "work overtime"
+          },
+          {
             "kind": "punct",
             "text": "。",
             "py": [],
@@ -468,19 +351,30 @@
           },
           {
             "kind": "word",
-            "text": "脸",
+            "text": "不好意思",
             "py": [
-              "liǎn"
+              "bù",
+              "hǎo",
+              "yì",
+              "si"
             ],
-            "gloss": "face"
+            "gloss": "embarrassed"
           },
           {
             "kind": "word",
-            "text": "红",
+            "text": "地",
             "py": [
-              "hóng"
+              "de"
             ],
-            "gloss": "red"
+            "gloss": "makes a word describe an action"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
           },
           {
             "kind": "word",
@@ -492,277 +386,11 @@
           },
           {
             "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "其实",
-            "py": [
-              "qí",
-              "shí"
-            ],
-            "gloss": "actually, in fact"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "想",
-            "py": [
-              "xiǎng"
-            ],
-            "gloss": "want to"
-          },
-          {
-            "kind": "word",
-            "text": "请",
-            "py": [
-              "qǐng"
-            ],
-            "gloss": "please; invite"
-          },
-          {
-            "kind": "word",
-            "text": "你",
-            "py": [
-              "nǐ"
-            ],
-            "gloss": "you"
-          },
-          {
-            "kind": "word",
-            "text": "帮",
-            "py": [
-              "bāng"
-            ],
-            "gloss": "help"
-          },
-          {
-            "kind": "word",
-            "text": "我",
-            "py": [
-              "wǒ"
-            ],
-            "gloss": "I, me"
-          },
-          {
-            "kind": "word",
-            "text": "加班",
-            "py": [
-              "jiā",
-              "bān"
-            ],
-            "gloss": "work overtime"
-          },
-          {
-            "kind": "punct",
             "text": "。",
             "py": [],
             "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
-            "py": [],
-            "gloss": ""
           }
-        ]
-      ],
-      "translation": "There’s a special translator in my phone.\nIt doesn’t translate the words you say.\nIt only translates what you really mean.\n“Your new top looks great!” said a colleague.\n“He wants to ask you a favor,” said the phone.\nHe turned red. “Actually, I’d like you to work late for me.”",
-      "focus": [
-        {
-          "term": "翻译",
-          "pinyin": [
-            "fān",
-            "yì"
-          ],
-          "meaning": "translate; translator",
-          "example": [
-            {
-              "kind": "word",
-              "text": "请",
-              "py": [
-                "qǐng"
-              ],
-              "gloss": "please; invite"
-            },
-            {
-              "kind": "word",
-              "text": "帮",
-              "py": [
-                "bāng"
-              ],
-              "gloss": "help"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "翻译",
-              "py": [
-                "fān",
-                "yì"
-              ],
-              "gloss": "translate; translator"
-            },
-            {
-              "kind": "word",
-              "text": "这",
-              "py": [
-                "zhè"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "句",
-              "py": [
-                "jù"
-              ],
-              "gloss": "measure word for sentences"
-            },
-            {
-              "kind": "word",
-              "text": "话",
-              "py": [
-                "huà"
-              ],
-              "gloss": "words, talk"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "真正",
-          "pinyin": [
-            "zhēn",
-            "zhèng"
-          ],
-          "meaning": "real, true",
-          "example": [
-            {
-              "kind": "word",
-              "text": "他",
-              "py": [
-                "tā"
-              ],
-              "gloss": "he, him"
-            },
-            {
-              "kind": "word",
-              "text": "是",
-              "py": [
-                "shì"
-              ],
-              "gloss": "be"
-            },
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "真正",
-              "py": [
-                "zhēn",
-                "zhèng"
-              ],
-              "gloss": "real, true"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "朋友",
-              "py": [
-                "péng",
-                "you"
-              ],
-              "gloss": "friend"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "妈妈",
-          "py": [
-            "mā",
-            "ma"
-          ],
-          "gloss": "mom"
-        },
-        {
-          "kind": "word",
-          "text": "的",
-          "py": [
-            "de"
-          ],
-          "gloss": "links a description to a noun"
-        },
-        {
-          "kind": "word",
-          "text": "电话",
-          "py": [
-            "diàn",
-            "huà"
-          ],
-          "gloss": "phone call"
-        }
-      ],
-      "english_title": "Mom Calls",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
@@ -772,12 +400,6 @@
               "shang"
             ],
             "gloss": "evening, night"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
           },
           {
             "kind": "word",
@@ -794,7 +416,7 @@
             "py": [
               "dǎ"
             ],
-            "gloss": "make (a phone call)"
+            "gloss": "make a phone call"
           },
           {
             "kind": "word",
@@ -849,15 +471,7 @@
             "py": [
               "dōu"
             ],
-            "gloss": "all"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
+            "gloss": "all, in every case"
           },
           {
             "kind": "word",
@@ -903,7 +517,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -913,12 +527,19 @@
           },
           {
             "kind": "word",
-            "text": "不用",
+            "text": "不",
             "py": [
-              "bú",
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
               "yòng"
             ],
-            "gloss": "no need to"
+            "gloss": "use, with"
           },
           {
             "kind": "word",
@@ -945,12 +566,11 @@
         [
           {
             "kind": "word",
-            "text": "手机",
+            "text": "它",
             "py": [
-              "shǒu",
-              "jī"
+              "tā"
             ],
-            "gloss": "cell phone"
+            "gloss": "it"
           },
           {
             "kind": "word",
@@ -974,11 +594,11 @@
           },
           {
             "kind": "word",
-            "text": "我",
+            "text": "她",
             "py": [
-              "wǒ"
+              "tā"
             ],
-            "gloss": "I, me"
+            "gloss": "she, her"
           },
           {
             "kind": "word",
@@ -994,7 +614,7 @@
             "py": [
               "xiǎng"
             ],
-            "gloss": "miss (someone)"
+            "gloss": "want to"
           },
           {
             "kind": "word",
@@ -1053,23 +673,6 @@
           },
           {
             "kind": "word",
-            "text": "回家",
-            "py": [
-              "huí",
-              "jiā"
-            ],
-            "gloss": "go home"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
             "text": "票",
             "py": [
               "piào"
@@ -1088,7 +691,7 @@
             "py": [
               "jiàn"
             ],
-            "gloss": "see, meet"
+            "gloss": "meet, see"
           },
           {
             "kind": "word",
@@ -1096,7 +699,7 @@
             "py": [
               "dào"
             ],
-            "gloss": "shows an action succeeded"
+            "gloss": "arrive, reach"
           },
           {
             "kind": "word",
@@ -1112,7 +715,9 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "word",
             "text": "我",
@@ -1134,9 +739,7 @@
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
@@ -1162,45 +765,12 @@
           },
           {
             "kind": "word",
-            "text": "没事",
+            "text": "路过",
             "py": [
-              "méi",
-              "shì"
+              "lù",
+              "guò"
             ],
-            "gloss": "it’s fine, never mind"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "顺便",
-            "py": [
-              "shùn",
-              "biàn"
-            ],
-            "gloss": "while one is at it, on the way"
-          },
-          {
-            "kind": "word",
-            "text": "回来",
-            "py": [
-              "huí",
-              "lái"
-            ],
-            "gloss": "come back"
-          },
-          {
-            "kind": "word",
-            "text": "看看",
-            "py": [
-              "kàn",
-              "kan"
-            ],
-            "gloss": "take a look"
+            "gloss": "pass by"
           },
           {
             "kind": "punct",
@@ -1271,12 +841,19 @@
           },
           {
             "kind": "word",
-            "text": "不用",
+            "text": "不",
             "py": [
-              "bú",
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "用",
+            "py": [
               "yòng"
             ],
-            "gloss": "no need to"
+            "gloss": "use, with"
           },
           {
             "kind": "word",
@@ -1307,7 +884,7 @@
             "py": [
               "tīng"
             ],
-            "gloss": "listen"
+            "gloss": "listen to"
           },
           {
             "kind": "word",
@@ -1315,7 +892,7 @@
             "py": [
               "de"
             ],
-            "gloss": "(听得懂) shows that one is able to"
+            "gloss": "links a verb to how it is done"
           },
           {
             "kind": "word",
@@ -1339,81 +916,89 @@
           }
         ]
       ],
-      "translation": "In the evening, Mom called.\n“Everything’s fine at home. You’re busy. No need to come back.”\n“I miss you,” said the phone.\nI bought a ticket home at once. When I saw Mom, I said,\n“I happened to be free, so I thought I’d drop by.”\nMom smiled. “No need to translate that one. I understand.”",
+      "translation": "I have a translation app that tells nothing but the truth.\n“You look lovely today!” my coworker said.\n“He wants you to work late for him,” it said.\nMy coworker gave an embarrassed smile.\nThat evening Mom called.\n“We’re fine here. You’ve got work to do. Don’t worry about coming home.”\n“She misses you,” it said.\nI bought a ticket right away. When I saw Mom,\nI told her, “I just happened to be passing by.”\nMom smiled. “No need to translate that one. I understand.”",
       "focus": [
         {
-          "term": "赶紧",
+          "term": "软件",
           "pinyin": [
-            "gǎn",
-            "jǐn"
+            "ruǎn",
+            "jiàn"
           ],
-          "meaning": "at once, quickly",
+          "meaning": "software, app",
           "example": [
             {
               "kind": "word",
-              "text": "要",
+              "text": "我",
               "py": [
-                "yào"
+                "wǒ"
               ],
-              "gloss": "be going to"
+              "gloss": "I, me"
             },
             {
               "kind": "word",
-              "text": "下雨",
+              "text": "在",
               "py": [
-                "xià",
-                "yǔ"
+                "zài"
               ],
-              "gloss": "rain (fall)"
+              "gloss": "be at, be in"
             },
             {
               "kind": "word",
-              "text": "了",
+              "text": "用",
               "py": [
-                "le"
+                "yòng"
               ],
-              "gloss": "marks a completed action or a change"
+              "gloss": "use, with"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "个",
+              "py": [
+                "ge"
+              ],
+              "gloss": "general measure word"
+            },
+            {
+              "kind": "word",
+              "text": "软件",
+              "py": [
+                "ruǎn",
+                "jiàn"
+              ],
+              "gloss": "software, app"
             },
             {
               "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
-            {
-              "kind": "word",
-              "text": "赶紧",
-              "py": [
-                "gǎn",
-                "jǐn"
-              ],
-              "gloss": "at once, quickly"
-            },
-            {
-              "kind": "word",
-              "text": "回家",
-              "py": [
-                "huí",
-                "jiā"
-              ],
-              "gloss": "go home"
-            },
-            {
-              "kind": "punct",
-              "text": "！",
+              "text": "。",
               "py": [],
               "gloss": ""
             }
           ]
         },
         {
-          "term": "顺便",
+          "term": "实话",
           "pinyin": [
-            "shùn",
-            "biàn"
+            "shí",
+            "huà"
           ],
-          "meaning": "while one is at it, on the way",
+          "meaning": "the truth",
           "example": [
+            {
+              "kind": "word",
+              "text": "请",
+              "py": [
+                "qǐng"
+              ],
+              "gloss": "please; invite"
+            },
             {
               "kind": "word",
               "text": "你",
@@ -1424,61 +1009,36 @@
             },
             {
               "kind": "word",
-              "text": "去",
+              "text": "跟",
               "py": [
-                "qù"
+                "gēn"
               ],
-              "gloss": "go"
+              "gloss": "with"
             },
             {
               "kind": "word",
-              "text": "超市",
+              "text": "我",
               "py": [
-                "chāo",
-                "shì"
+                "wǒ"
               ],
-              "gloss": "supermarket"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
+              "gloss": "I, me"
             },
             {
               "kind": "word",
-              "text": "顺便",
+              "text": "说",
               "py": [
-                "shùn",
-                "biàn"
+                "shuō"
               ],
-              "gloss": "while one is at it, on the way"
+              "gloss": "say, speak"
             },
             {
               "kind": "word",
-              "text": "买",
+              "text": "实话",
               "py": [
-                "mǎi"
+                "shí",
+                "huà"
               ],
-              "gloss": "buy"
-            },
-            {
-              "kind": "word",
-              "text": "点儿",
-              "py": [
-                "diǎn",
-                "r"
-              ],
-              "gloss": "a little, some"
-            },
-            {
-              "kind": "word",
-              "text": "牛奶",
-              "py": [
-                "niú",
-                "nǎi"
-              ],
-              "gloss": "milk"
+              "gloss": "the truth"
             },
             {
               "kind": "punct",
