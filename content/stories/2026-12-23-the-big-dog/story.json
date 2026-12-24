@@ -1,0 +1,676 @@
+{
+  "english_title": "The Big Dog",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I, me"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "links a description to a noun"
+    },
+    {
+      "kind": "word",
+      "text": "大",
+      "py": [
+        "dà"
+      ],
+      "gloss": "big"
+    },
+    {
+      "kind": "word",
+      "text": "狗",
+      "py": [
+        "gǒu"
+      ],
+      "gloss": "dog"
+    }
+  ],
+  "hsk_level": 2,
+  "date": "2026-12-23",
+  "teaser": "I thought a big dog would make me feel safe at night.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "links a description to a noun"
+        },
+        {
+          "kind": "word",
+          "text": "大",
+          "py": [
+            "dà"
+          ],
+          "gloss": "big"
+        },
+        {
+          "kind": "word",
+          "text": "狗",
+          "py": [
+            "gǒu"
+          ],
+          "gloss": "dog"
+        }
+      ],
+      "english_title": "The Big Dog",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "有点儿",
+            "py": [
+              "yǒu",
+              "diǎn",
+              "r"
+            ],
+            "gloss": "a little, somewhat"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "所以",
+            "py": [
+              "suǒ",
+              "yǐ"
+            ],
+            "gloss": "so, therefore"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "买",
+            "py": [
+              "mǎi"
+            ],
+            "gloss": "buy"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure word for animals"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "昨天",
+            "py": [
+              "zuó",
+              "tiān"
+            ],
+            "gloss": "yesterday"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "听见",
+            "py": [
+              "tīng",
+              "jiàn"
+            ],
+            "gloss": "hear"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door, gate"
+          },
+          {
+            "kind": "word",
+            "text": "外面",
+            "py": [
+              "wài",
+              "miàn"
+            ],
+            "gloss": "outside"
+          },
+          {
+            "kind": "word",
+            "text": "走路",
+            "py": [
+              "zǒu",
+              "lù"
+            ],
+            "gloss": "walk"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "快",
+            "py": [
+              "kuài"
+            ],
+            "gloss": "fast, quickly; hurry"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "狗",
+            "py": [
+              "gǒu"
+            ],
+            "gloss": "dog"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "哪儿",
+            "py": [
+              "nǎ",
+              "r"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "asks where something is"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "躲",
+            "py": [
+              "duǒ"
+            ],
+            "gloss": "hide"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, be in"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "后面",
+            "py": [
+              "hòu",
+              "miàn"
+            ],
+            "gloss": "behind, at the back"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "比",
+            "py": [
+              "bǐ"
+            ],
+            "gloss": "than, compared with"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "even"
+          },
+          {
+            "kind": "word",
+            "text": "怕",
+            "py": [
+              "pà"
+            ],
+            "gloss": "be afraid of"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I live alone, and I get a little scared at night.\nSo I bought a big dog.\nLast night I heard someone walking outside my door.\nI said, “Quick, go look!”\nWhere was my dog?\nHe was hiding behind me. He was even more scared than I was!",
+      "focus": [
+        {
+          "term": "怕",
+          "pinyin": [
+            "pà"
+          ],
+          "meaning": "to be afraid",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I, me"
+            },
+            {
+              "kind": "word",
+              "text": "不",
+              "py": [
+                "bú"
+              ],
+              "gloss": "not"
+            },
+            {
+              "kind": "word",
+              "text": "怕",
+              "py": [
+                "pà"
+              ],
+              "gloss": "be afraid of"
+            },
+            {
+              "kind": "word",
+              "text": "狗",
+              "py": [
+                "gǒu"
+              ],
+              "gloss": "dog"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "躲",
+          "pinyin": [
+            "duǒ"
+          ],
+          "meaning": "to hide",
+          "example": [
+            {
+              "kind": "word",
+              "text": "小",
+              "py": [
+                "xiǎo"
+              ],
+              "gloss": "small"
+            },
+            {
+              "kind": "word",
+              "text": "猫",
+              "py": [
+                "māo"
+              ],
+              "gloss": "cat"
+            },
+            {
+              "kind": "word",
+              "text": "躲",
+              "py": [
+                "duǒ"
+              ],
+              "gloss": "hide"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "be at, be in"
+            },
+            {
+              "kind": "word",
+              "text": "椅子",
+              "py": [
+                "yǐ",
+                "zi"
+              ],
+              "gloss": "chair"
+            },
+            {
+              "kind": "word",
+              "text": "下面",
+              "py": [
+                "xià",
+                "miàn"
+              ],
+              "gloss": "below, under"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
