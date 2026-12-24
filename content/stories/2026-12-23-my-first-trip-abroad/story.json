@@ -1,0 +1,959 @@
+{
+  "hsk_level": 4,
+  "english_title": "My First Trip Abroad",
+  "title": [
+    {
+      "kind": "word",
+      "text": "第",
+      "py": [
+        "dì"
+      ],
+      "gloss": "ordinal prefix"
+    },
+    {
+      "kind": "word",
+      "text": "一",
+      "py": [
+        "yī"
+      ],
+      "gloss": "one (in an ordinal)"
+    },
+    {
+      "kind": "word",
+      "text": "次",
+      "py": [
+        "cì"
+      ],
+      "gloss": "time, occasion"
+    },
+    {
+      "kind": "word",
+      "text": "出国",
+      "py": [
+        "chū",
+        "guó"
+      ],
+      "gloss": "go abroad"
+    }
+  ],
+  "date": "2026-12-23",
+  "teaser": "A traveler explains why he is grinning at passport control.",
+  "chapters": [
+    {
+      "english_title": "My First Trip Abroad",
+      "title": [
+        {
+          "kind": "word",
+          "text": "第",
+          "py": [
+            "dì"
+          ],
+          "gloss": "ordinal prefix"
+        },
+        {
+          "kind": "word",
+          "text": "一",
+          "py": [
+            "yī"
+          ],
+          "gloss": "one (in an ordinal)"
+        },
+        {
+          "kind": "word",
+          "text": "次",
+          "py": [
+            "cì"
+          ],
+          "gloss": "time, occasion"
+        },
+        {
+          "kind": "word",
+          "text": "出国",
+          "py": [
+            "chū",
+            "guó"
+          ],
+          "gloss": "go abroad"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one (in an ordinal)"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occasion"
+          },
+          {
+            "kind": "word",
+            "text": "出国",
+            "py": [
+              "chū",
+              "guó"
+            ],
+            "gloss": "go abroad"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "海关",
+            "py": [
+              "hǎi",
+              "guān"
+            ],
+            "gloss": "customs"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "introduces the object of an action"
+          },
+          {
+            "kind": "word",
+            "text": "护照",
+            "py": [
+              "hù",
+              "zhào"
+            ],
+            "gloss": "passport"
+          },
+          {
+            "kind": "word",
+            "text": "交",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "hand over"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "工作",
+            "py": [
+              "gōng",
+              "zuò"
+            ],
+            "gloss": "work, job"
+          },
+          {
+            "kind": "word",
+            "text": "人员",
+            "py": [
+              "rén",
+              "yuán"
+            ],
+            "gloss": "personnel"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "紧张",
+            "py": [
+              "jǐn",
+              "zhāng"
+            ],
+            "gloss": "nervous"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links an action with its result or manner"
+          },
+          {
+            "kind": "word",
+            "text": "连",
+            "py": [
+              "lián"
+            ],
+            "gloss": "even"
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "名字",
+            "py": [
+              "míng",
+              "zi"
+            ],
+            "gloss": "name"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "word",
+            "text": "错",
+            "py": [
+              "cuò"
+            ],
+            "gloss": "wrong, mistaken"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "为什么",
+            "py": [
+              "wèi",
+              "shén",
+              "me"
+            ],
+            "gloss": "why"
+          },
+          {
+            "kind": "word",
+            "text": "一直",
+            "py": [
+              "yì",
+              "zhí"
+            ],
+            "gloss": "all the time, continuously"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "laugh, smile"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home, family"
+          },
+          {
+            "kind": "word",
+            "text": "练习",
+            "py": [
+              "liàn",
+              "xí"
+            ],
+            "gloss": "practice"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "月",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "month"
+          },
+          {
+            "kind": "word",
+            "text": "外语",
+            "py": [
+              "wài",
+              "yǔ"
+            ],
+            "gloss": "foreign language"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "准备",
+            "py": [
+              "zhǔn",
+              "bèi"
+            ],
+            "gloss": "prepare"
+          },
+          {
+            "kind": "word",
+            "text": "回答",
+            "py": [
+              "huí",
+              "dá"
+            ],
+            "gloss": "answer"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "问题",
+            "py": [
+              "wèn",
+              "tí"
+            ],
+            "gloss": "question"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "想",
+            "py": [
+              "xiǎng"
+            ],
+            "gloss": "think, want to"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "会",
+            "py": [
+              "huì"
+            ],
+            "gloss": "can, will"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "那",
+            "py": [
+              "nà"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "again, later"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "mom"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "到",
+            "py": [
+              "dào"
+            ],
+            "gloss": "arrive at, reach"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or change"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "一边",
+            "py": [
+              "yì",
+              "biān"
+            ],
+            "gloss": "while, at the same time"
+          },
+          {
+            "kind": "word",
+            "text": "盖章",
+            "py": [
+              "gài",
+              "zhāng"
+            ],
+            "gloss": "stamp a document"
+          },
+          {
+            "kind": "word",
+            "text": "一边",
+            "py": [
+              "yì",
+              "biān"
+            ],
+            "gloss": "while, at the same time"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "word",
+            "text": "先",
+            "py": [
+              "xiān"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "打",
+            "py": [
+              "dǎ"
+            ],
+            "gloss": "hit, make a call"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "电话",
+            "py": [
+              "diàn",
+              "huà"
+            ],
+            "gloss": "phone call"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "softens a suggestion"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "gloss": "",
+            "py": []
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "gloss": "",
+            "py": []
+          }
+        ]
+      ],
+      "translation": "On my first trip abroad I handed over my passport and was so nervous I got my own name wrong.\nHe asked why I kept smiling. “I spent three months practicing answers in a foreign language. I didn’t expect you to speak Chinese!”\n“Then let me ask one more. Does your mother know you’ve arrived?”\nAs he stamped my passport he said, “Call her first.”",
+      "focus": [
+        {
+          "term": "海关",
+          "pinyin": [
+            "hǎi",
+            "guān"
+          ],
+          "meaning": "customs",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我们",
+              "py": [
+                "wǒ",
+                "men"
+              ],
+              "gloss": "we, us"
+            },
+            {
+              "kind": "word",
+              "text": "正在",
+              "py": [
+                "zhèng",
+                "zài"
+              ],
+              "gloss": "in the middle of doing something"
+            },
+            {
+              "kind": "word",
+              "text": "海关",
+              "py": [
+                "hǎi",
+                "guān"
+              ],
+              "gloss": "customs"
+            },
+            {
+              "kind": "word",
+              "text": "排队",
+              "py": [
+                "pái",
+                "duì"
+              ],
+              "gloss": "stand in line"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        },
+        {
+          "term": "盖章",
+          "pinyin": [
+            "gài",
+            "zhāng"
+          ],
+          "meaning": "stamp a document",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "张",
+              "py": [
+                "zhāng"
+              ],
+              "gloss": "measure word for flat objects"
+            },
+            {
+              "kind": "word",
+              "text": "表",
+              "py": [
+                "biǎo"
+              ],
+              "gloss": "form"
+            },
+            {
+              "kind": "word",
+              "text": "要",
+              "py": [
+                "yào"
+              ],
+              "gloss": "want to, need to"
+            },
+            {
+              "kind": "word",
+              "text": "盖章",
+              "py": [
+                "gài",
+                "zhāng"
+              ],
+              "gloss": "stamp a document"
+            },
+            {
+              "kind": "word",
+              "text": "吗",
+              "py": [
+                "ma"
+              ],
+              "gloss": "makes a yes-or-no question"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "gloss": "",
+              "py": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
