@@ -355,12 +355,19 @@
           },
           {
             "kind": "word",
-            "text": "不见",
+            "text": "不",
             "py": [
-              "bú",
+              "bu"
+            ],
+            "gloss": "cannot, in a potential complement"
+          },
+          {
+            "kind": "word",
+            "text": "见",
+            "py": [
               "jiàn"
             ],
-            "gloss": "disappear, be gone"
+            "gloss": "perceive, hear successfully"
           },
           {
             "kind": "word",
@@ -376,7 +383,7 @@
             "py": [
               "shēng"
             ],
-            "gloss": "measure word for a spoken sound"
+            "gloss": "sound"
           },
           {
             "kind": "punct",
@@ -701,7 +708,7 @@
             "py": [
               "zhù"
             ],
-            "gloss": "live"
+            "gloss": "firmly, in place"
           },
           {
             "kind": "word",
@@ -769,7 +776,7 @@
             "py": [
               "shàng"
             ],
-            "gloss": "on, up"
+            "gloss": "work a shift"
           },
           {
             "kind": "word",
@@ -929,7 +936,7 @@
               "py": [
                 "shàng"
               ],
-              "gloss": "on, up"
+              "gloss": "work a shift"
             },
             {
               "kind": "word",
