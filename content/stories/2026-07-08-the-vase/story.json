@@ -7,7 +7,7 @@
       "py": [
         "jiǎ"
       ],
-      "gloss": "fake"
+      "gloss": "imitation, fake"
     },
     {
       "kind": "word",
@@ -21,30 +21,29 @@
   ],
   "hsk_level": 4,
   "date": "2026-07-08",
-  "teaser": "He breaks his wife’s precious vase and quietly buys another one.",
+  "teaser": "A husband finally confesses what happened to a family heirloom.",
   "chapters": [
     {
+      "english_title": "The Vase",
       "title": [
         {
           "kind": "word",
-          "text": "完全",
+          "text": "假",
           "py": [
-            "wán",
-            "quán"
+            "jiǎ"
           ],
-          "gloss": "completely"
+          "gloss": "imitation, fake"
         },
         {
           "kind": "word",
-          "text": "一样",
+          "text": "花瓶",
           "py": [
-            "yí",
-            "yàng"
+            "huā",
+            "píng"
           ],
-          "gloss": "the same"
+          "gloss": "vase"
         }
       ],
-      "english_title": "Exactly the Same",
       "image": "01.webp",
       "lines": [
         [
@@ -77,20 +76,11 @@
           },
           {
             "kind": "word",
-            "text": "的",
+            "text": "时",
             "py": [
-              "de"
+              "shí"
             ],
-            "gloss": "links a description to a noun"
-          },
-          {
-            "kind": "word",
-            "text": "时候",
-            "py": [
-              "shí",
-              "hou"
-            ],
-            "gloss": "time, moment"
+            "gloss": "time"
           },
           {
             "kind": "punct",
@@ -100,19 +90,29 @@
           },
           {
             "kind": "word",
-            "text": "打",
+            "text": "不",
             "py": [
-              "dǎ"
+              "bù"
             ],
-            "gloss": "(打破) break by hitting"
+            "gloss": "not"
           },
           {
             "kind": "word",
-            "text": "破",
+            "text": "小心",
             "py": [
+              "xiǎo",
+              "xīn"
+            ],
+            "gloss": "be careful"
+          },
+          {
+            "kind": "word",
+            "text": "打破",
+            "py": [
+              "dǎ",
               "pò"
             ],
-            "gloss": "broken, torn"
+            "gloss": "break, shatter"
           },
           {
             "kind": "word",
@@ -128,7 +128,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -186,7 +186,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -211,7 +211,7 @@
             "py": [
               "gěi"
             ],
-            "gloss": "for, to"
+            "gloss": "to, for"
           },
           {
             "kind": "word",
@@ -227,7 +227,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -247,35 +247,11 @@
           },
           {
             "kind": "word",
-            "text": "非常",
-            "py": [
-              "fēi",
-              "cháng"
-            ],
-            "gloss": "very, extremely"
-          },
-          {
-            "kind": "word",
-            "text": "紧张",
-            "py": [
-              "jǐn",
-              "zhāng"
-            ],
-            "gloss": "nervous"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "跑",
             "py": [
               "pǎo"
             ],
-            "gloss": "run"
+            "gloss": "go from place to place"
           },
           {
             "kind": "word",
@@ -299,7 +275,7 @@
             "py": [
               "jiā"
             ],
-            "gloss": "measure word for shops and businesses"
+            "gloss": "measure word for shops"
           },
           {
             "kind": "word",
@@ -320,12 +296,11 @@
         [
           {
             "kind": "word",
-            "text": "终于",
+            "text": "才",
             "py": [
-              "zhōng",
-              "yú"
+              "cái"
             ],
-            "gloss": "finally, at last"
+            "gloss": "only then, not until"
           },
           {
             "kind": "word",
@@ -341,7 +316,7 @@
             "py": [
               "dào"
             ],
-            "gloss": "shows an action succeeded"
+            "gloss": "to, reach"
           },
           {
             "kind": "word",
@@ -349,7 +324,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -383,11 +358,11 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
-            "text": "。",
+            "text": "，",
             "py": [],
             "gloss": ""
           }
@@ -395,28 +370,11 @@
         [
           {
             "kind": "word",
-            "text": "他",
+            "text": "又",
             "py": [
-              "tā"
+              "yòu"
             ],
-            "gloss": "he, him"
-          },
-          {
-            "kind": "word",
-            "text": "把",
-            "py": [
-              "bǎ"
-            ],
-            "gloss": "shows what the action is done to"
-          },
-          {
-            "kind": "word",
-            "text": "花瓶",
-            "py": [
-              "huā",
-              "píng"
-            ],
-            "gloss": "vase"
+            "gloss": "again, in turn"
           },
           {
             "kind": "word",
@@ -428,11 +386,19 @@
           },
           {
             "kind": "word",
-            "text": "在",
+            "text": "回",
             "py": [
-              "zài"
+              "huí"
             ],
-            "gloss": "be at, be in"
+            "gloss": "back, return"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action or a change"
           },
           {
             "kind": "word",
@@ -441,7 +407,7 @@
               "yuán",
               "lái"
             ],
-            "gloss": "original, originally"
+            "gloss": "original"
           },
           {
             "kind": "word",
@@ -449,7 +415,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -462,224 +428,11 @@
           },
           {
             "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "什么",
-            "py": [
-              "shén",
-              "me"
-            ],
-            "gloss": "what"
-          },
-          {
-            "kind": "word",
-            "text": "也",
-            "py": [
-              "yě"
-            ],
-            "gloss": "also, too"
-          },
-          {
-            "kind": "word",
-            "text": "没",
-            "py": [
-              "méi"
-            ],
-            "gloss": "did not, have not"
-          },
-          {
-            "kind": "word",
-            "text": "说",
-            "py": [
-              "shuō"
-            ],
-            "gloss": "say, speak"
-          },
-          {
-            "kind": "punct",
             "text": "。",
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "While cleaning the room, the husband broke a vase.\nIt had been left to his wife by her grandmother.\nHe was terribly nervous. He ran to five shops\nand finally managed to buy one that was exactly the same.\nHe put the vase where the old one had been and said nothing.",
-      "focus": [
-        {
-          "term": "花瓶",
-          "pinyin": [
-            "huā",
-            "píng"
-          ],
-          "meaning": "vase",
-          "example": [
-            {
-              "kind": "word",
-              "text": "桌子",
-              "py": [
-                "zhuō",
-                "zi"
-              ],
-              "gloss": "table, desk"
-            },
-            {
-              "kind": "word",
-              "text": "上",
-              "py": [
-                "shang"
-              ],
-              "gloss": "on, in"
-            },
-            {
-              "kind": "word",
-              "text": "有",
-              "py": [
-                "yǒu"
-              ],
-              "gloss": "have, there is"
-            },
-            {
-              "kind": "word",
-              "text": "一",
-              "py": [
-                "yí"
-              ],
-              "gloss": "one, a"
-            },
-            {
-              "kind": "word",
-              "text": "个",
-              "py": [
-                "ge"
-              ],
-              "gloss": "general measure word"
-            },
-            {
-              "kind": "word",
-              "text": "漂亮",
-              "py": [
-                "piào",
-                "liang"
-              ],
-              "gloss": "pretty"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "花瓶",
-              "py": [
-                "huā",
-                "píng"
-              ],
-              "gloss": "vase"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "破",
-          "pinyin": [
-            "pò"
-          ],
-          "meaning": "broken, torn",
-          "example": [
-            {
-              "kind": "word",
-              "text": "我",
-              "py": [
-                "wǒ"
-              ],
-              "gloss": "I, me"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "鞋",
-              "py": [
-                "xié"
-              ],
-              "gloss": "shoe"
-            },
-            {
-              "kind": "word",
-              "text": "破",
-              "py": [
-                "pò"
-              ],
-              "gloss": "broken, torn"
-            },
-            {
-              "kind": "word",
-              "text": "了",
-              "py": [
-                "le"
-              ],
-              "gloss": "marks a completed action or a change"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "真",
-          "py": [
-            "zhēn"
-          ],
-          "gloss": "really"
-        },
-        {
-          "kind": "word",
-          "text": "的",
-          "py": [
-            "de"
-          ],
-          "gloss": "links a description to a noun"
-        },
-        {
-          "kind": "word",
-          "text": "花瓶",
-          "py": [
-            "huā",
-            "píng"
-          ],
-          "gloss": "vase"
-        }
-      ],
-      "english_title": "The Real One",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
           {
             "kind": "word",
@@ -687,7 +440,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -699,9 +452,8 @@
           },
           {
             "kind": "word",
-            "text": "以后",
+            "text": "后",
             "py": [
-              "yǐ",
               "hòu"
             ],
             "gloss": "after, later"
@@ -714,64 +466,28 @@
           },
           {
             "kind": "word",
-            "text": "丈夫",
+            "text": "他",
             "py": [
-              "zhàng",
-              "fu"
+              "tā"
             ],
-            "gloss": "husband"
+            "gloss": "he, him"
           },
           {
             "kind": "word",
-            "text": "实在",
+            "text": "终于",
             "py": [
-              "shí",
-              "zài"
+              "zhōng",
+              "yú"
             ],
-            "gloss": "really, truly"
+            "gloss": "finally, at last"
           },
           {
             "kind": "word",
-            "text": "受不了",
+            "text": "对",
             "py": [
-              "shòu",
-              "bu",
-              "liǎo"
+              "duì"
             ],
-            "gloss": "can’t stand it"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          }
-        ],
-        [
-          {
-            "kind": "word",
-            "text": "就",
-            "py": [
-              "jiù"
-            ],
-            "gloss": "then, right away"
-          },
-          {
-            "kind": "word",
-            "text": "告诉",
-            "py": [
-              "gào",
-              "su"
-            ],
-            "gloss": "tell"
+            "gloss": "to"
           },
           {
             "kind": "word",
@@ -783,11 +499,21 @@
             "gloss": "wife"
           },
           {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, tell"
+          },
+          {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          },
+          }
+        ],
+        [
           {
             "kind": "punct",
             "text": "“",
@@ -842,7 +568,7 @@
             "py": [
               "jiǎ"
             ],
-            "gloss": "fake"
+            "gloss": "imitation, fake"
           },
           {
             "kind": "word",
@@ -850,7 +576,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -877,47 +603,6 @@
           },
           {
             "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "吃惊",
-            "py": [
-              "chī",
-              "jīng"
-            ],
-            "gloss": "surprised"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "然后",
-            "py": [
-              "rán",
-              "hòu"
-            ],
-            "gloss": "then, after that"
-          },
-          {
-            "kind": "word",
-            "text": "大声",
-            "py": [
-              "dà",
-              "shēng"
-            ],
-            "gloss": "loudly"
-          },
-          {
-            "kind": "word",
             "text": "笑",
             "py": [
               "xiào"
@@ -933,41 +618,14 @@
             "gloss": "marks a completed action or a change"
           },
           {
-            "kind": "word",
-            "text": "起来",
-            "py": [
-              "qǐ",
-              "lái"
-            ],
-            "gloss": "begin to (after a verb)"
-          },
-          {
             "kind": "punct",
             "text": "：",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "punct",
             "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "没关系",
-            "py": [
-              "méi",
-              "guān",
-              "xi"
-            ],
-            "gloss": "it doesn’t matter"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -981,19 +639,12 @@
           },
           {
             "kind": "word",
-            "text": "打",
+            "text": "打破",
             "py": [
-              "dǎ"
-            ],
-            "gloss": "(打破) break by hitting"
-          },
-          {
-            "kind": "word",
-            "text": "破",
-            "py": [
+              "dǎ",
               "pò"
             ],
-            "gloss": "broken, torn"
+            "gloss": "break, shatter"
           },
           {
             "kind": "word",
@@ -1001,7 +652,7 @@
             "py": [
               "de"
             ],
-            "gloss": "links a description to a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "word",
@@ -1034,7 +685,7 @@
             "py": [
               "jiǎ"
             ],
-            "gloss": "fake"
+            "gloss": "imitation, fake"
           },
           {
             "kind": "word",
@@ -1042,7 +693,7 @@
             "py": [
               "de"
             ],
-            "gloss": "turns a description into a noun"
+            "gloss": "links a modifier or owner to a noun"
           },
           {
             "kind": "punct",
@@ -1052,6 +703,37 @@
           }
         ],
         [
+          {
+            "kind": "word",
+            "text": "真",
+            "py": [
+              "zhēn"
+            ],
+            "gloss": "authentic, real"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a modifier or owner to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "那个",
+            "py": [
+              "nà",
+              "ge"
+            ],
+            "gloss": "that"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
           {
             "kind": "word",
             "text": "十",
@@ -1077,54 +759,6 @@
             "gloss": "front, ahead"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "真",
-            "py": [
-              "zhēn"
-            ],
-            "gloss": "really"
-          },
-          {
-            "kind": "word",
-            "text": "的",
-            "py": [
-              "de"
-            ],
-            "gloss": "turns a description into a noun"
-          },
-          {
-            "kind": "word",
-            "text": "那个",
-            "py": [
-              "nà",
-              "ge"
-            ],
-            "gloss": "that"
-          },
-          {
-            "kind": "word",
-            "text": "已经",
-            "py": [
-              "yǐ",
-              "jīng"
-            ],
-            "gloss": "already"
-          },
-          {
-            "kind": "word",
-            "text": "被",
-            "py": [
-              "bèi"
-            ],
-            "gloss": "by (marks who did the action)"
-          },
-          {
             "kind": "word",
             "text": "我",
             "py": [
@@ -1134,19 +768,20 @@
           },
           {
             "kind": "word",
-            "text": "打",
+            "text": "就",
             "py": [
-              "dǎ"
+              "jiù"
             ],
-            "gloss": "(打破) break by hitting"
+            "gloss": "then, right away"
           },
           {
             "kind": "word",
-            "text": "破",
+            "text": "打破",
             "py": [
+              "dǎ",
               "pò"
             ],
-            "gloss": "broken, torn"
+            "gloss": "break, shatter"
           },
           {
             "kind": "word",
@@ -1158,7 +793,7 @@
           },
           {
             "kind": "punct",
-            "text": "！",
+            "text": "。",
             "py": [],
             "gloss": ""
           },
@@ -1170,30 +805,40 @@
           }
         ]
       ],
-      "translation": "A year later, he couldn’t bear it any more,\nso he told her, “I’m sorry. This vase is a fake.”\nHis wife was astonished. Then she burst out laughing.\n“That’s all right. The one you broke was a fake, too.\nI broke the real one ten years ago!”",
+      "translation": "While cleaning, a man accidentally broke a vase.\nHis wife’s grandmother had left it to her.\nHe went to five shops\nbefore finding an identical one\nto put in its place.\nA year later he finally told his wife,\n“I’m sorry. This vase is a copy.”\nShe laughed. “The one you broke was a copy too.\nI broke the original ten years ago.”",
       "focus": [
         {
-          "term": "假",
+          "term": "花瓶",
           "pinyin": [
-            "jiǎ"
+            "huā",
+            "píng"
           ],
-          "meaning": "fake",
+          "meaning": "vase",
           "example": [
             {
               "kind": "word",
-              "text": "这",
+              "text": "花瓶",
               "py": [
-                "zhè"
+                "huā",
+                "píng"
               ],
-              "gloss": "this"
+              "gloss": "vase"
             },
             {
               "kind": "word",
-              "text": "些",
+              "text": "里",
               "py": [
-                "xiē"
+                "lǐ"
               ],
-              "gloss": "some, a few"
+              "gloss": "in, inside"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
             },
             {
               "kind": "word",
@@ -1204,30 +849,6 @@
               "gloss": "flower"
             },
             {
-              "kind": "word",
-              "text": "是",
-              "py": [
-                "shì"
-              ],
-              "gloss": "be"
-            },
-            {
-              "kind": "word",
-              "text": "假",
-              "py": [
-                "jiǎ"
-              ],
-              "gloss": "fake"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "turns a description into a noun"
-            },
-            {
               "kind": "punct",
               "text": "。",
               "py": [],
@@ -1236,45 +857,13 @@
           ]
         },
         {
-          "term": "受不了",
+          "term": "打破",
           "pinyin": [
-            "shòu",
-            "bu",
-            "liǎo"
+            "dǎ",
+            "pò"
           ],
-          "meaning": "can’t stand it",
+          "meaning": "to break",
           "example": [
-            {
-              "kind": "word",
-              "text": "天气",
-              "py": [
-                "tiān",
-                "qì"
-              ],
-              "gloss": "weather"
-            },
-            {
-              "kind": "word",
-              "text": "太",
-              "py": [
-                "tài"
-              ],
-              "gloss": "too, so"
-            },
-            {
-              "kind": "word",
-              "text": "热",
-              "py": [
-                "rè"
-              ],
-              "gloss": "hot"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
             {
               "kind": "word",
               "text": "我",
@@ -1285,13 +874,29 @@
             },
             {
               "kind": "word",
-              "text": "受不了",
+              "text": "不",
               "py": [
-                "shòu",
-                "bu",
-                "liǎo"
+                "bù"
               ],
-              "gloss": "can’t stand it"
+              "gloss": "not"
+            },
+            {
+              "kind": "word",
+              "text": "小心",
+              "py": [
+                "xiǎo",
+                "xīn"
+              ],
+              "gloss": "be careful"
+            },
+            {
+              "kind": "word",
+              "text": "打破",
+              "py": [
+                "dǎ",
+                "pò"
+              ],
+              "gloss": "break, shatter"
             },
             {
               "kind": "word",
@@ -1300,6 +905,15 @@
                 "le"
               ],
               "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "杯子",
+              "py": [
+                "bēi",
+                "zi"
+              ],
+              "gloss": "cup"
             },
             {
               "kind": "punct",
