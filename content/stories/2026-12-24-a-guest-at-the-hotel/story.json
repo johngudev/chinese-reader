@@ -1,0 +1,806 @@
+{
+  "english_title": "A Guest at the Hotel",
+  "title": [
+    {
+      "kind": "word",
+      "text": "酒店",
+      "py": [
+        "jiǔ",
+        "diàn"
+      ],
+      "gloss": "hotel"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "particle marking possession or attributes"
+    },
+    {
+      "kind": "word",
+      "text": "小",
+      "py": [
+        "xiǎo"
+      ],
+      "gloss": "small"
+    },
+    {
+      "kind": "word",
+      "text": "客人",
+      "py": [
+        "kè",
+        "rén"
+      ],
+      "gloss": "guest"
+    }
+  ],
+  "date": "2026-12-24",
+  "hsk_level": 3,
+  "teaser": "A familiar yellow face greets a traveler on her monthly business trip.",
+  "chapters": [
+    {
+      "english_title": "A Guest at the Hotel",
+      "title": [
+        {
+          "kind": "word",
+          "text": "酒店",
+          "py": [
+            "jiǔ",
+            "diàn"
+          ],
+          "gloss": "hotel"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "particle marking possession or attributes"
+        },
+        {
+          "kind": "word",
+          "text": "小",
+          "py": [
+            "xiǎo"
+          ],
+          "gloss": "small"
+        },
+        {
+          "kind": "word",
+          "text": "客人",
+          "py": [
+            "kè",
+            "rén"
+          ],
+          "gloss": "guest"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "月",
+            "py": [
+              "yuè"
+            ],
+            "gloss": "month"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home"
+          },
+          {
+            "kind": "word",
+            "text": "酒店",
+            "py": [
+              "jiǔ",
+              "diàn"
+            ],
+            "gloss": "hotel"
+          },
+          {
+            "kind": "word",
+            "text": "开会",
+            "py": [
+              "kāi",
+              "huì"
+            ],
+            "gloss": "hold a meeting"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "as soon as"
+          },
+          {
+            "kind": "word",
+            "text": "进",
+            "py": [
+              "jìn"
+            ],
+            "gloss": "enter"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
+              "mén"
+            ],
+            "gloss": "door"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "then"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "call"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "名字",
+            "py": [
+              "míng",
+              "zi"
+            ],
+            "gloss": "name"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "服务员",
+            "py": [
+              "fú",
+              "wù",
+              "yuán"
+            ],
+            "gloss": "attendant"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "smile"
+          },
+          {
+            "kind": "word",
+            "text": "着",
+            "py": [
+              "zhe"
+            ],
+            "gloss": "particle marking continuing state or manner"
+          },
+          {
+            "kind": "word",
+            "text": "拿",
+            "py": [
+              "ná"
+            ],
+            "gloss": "take"
+          },
+          {
+            "kind": "word",
+            "text": "出",
+            "py": [
+              "chū"
+            ],
+            "gloss": "go out"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhī"
+            ],
+            "gloss": "measure for one of a pair or an animal"
+          },
+          {
+            "kind": "word",
+            "text": "黄色",
+            "py": [
+              "huáng",
+              "sè"
+            ],
+            "gloss": "yellow (color)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "小",
+            "py": [
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "鸭子",
+            "py": [
+              "yā",
+              "zi"
+            ],
+            "gloss": "duck"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occurrence (measure)"
+          },
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "把",
+            "py": [
+              "bǎ"
+            ],
+            "gloss": "marks the object"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it (for things and animals)"
+          },
+          {
+            "kind": "word",
+            "text": "丢",
+            "py": [
+              "diū"
+            ],
+            "gloss": "lose"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "这里",
+            "py": [
+              "zhè",
+              "lǐ"
+            ],
+            "gloss": "here"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give"
+          },
+          {
+            "kind": "word",
+            "text": "女儿",
+            "py": [
+              "nǚ",
+              "ér"
+            ],
+            "gloss": "daughter"
+          },
+          {
+            "kind": "word",
+            "text": "打电话",
+            "py": [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            "gloss": "make a phone call"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "先",
+            "py": [
+              "xiān"
+            ],
+            "gloss": "first"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it (for things and animals)"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "stay"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "这么",
+            "py": [
+              "zhè",
+              "me"
+            ],
+            "gloss": "so"
+          },
+          {
+            "kind": "word",
+            "text": "久",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "long (in time)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give"
+          },
+          {
+            "kind": "word",
+            "text": "多少",
+            "py": [
+              "duō",
+              "shǎo"
+            ],
+            "gloss": "how many"
+          },
+          {
+            "kind": "word",
+            "text": "钱",
+            "py": [
+              "qián"
+            ],
+            "gloss": "money"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I come to this hotel for a meeting every month. Today someone called my name as soon as I walked in. A hotel attendant smiled and brought out a little yellow duck. My daughter had left it here last time. I called her. Her first question was, “Mom, it stayed there all by itself for so long. How much do we owe?”",
+      "focus": [
+        {
+          "term": "服务员",
+          "pinyin": [
+            "fú",
+            "wù",
+            "yuán"
+          ],
+          "meaning": "attendant",
+          "example": [
+            {
+              "kind": "word",
+              "text": "服务员",
+              "py": [
+                "fú",
+                "wù",
+                "yuán"
+              ],
+              "gloss": "attendant"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "at"
+            },
+            {
+              "kind": "word",
+              "text": "哪儿",
+              "py": [
+                "nǎ",
+                "r"
+              ],
+              "gloss": "where"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "鸭子",
+          "pinyin": [
+            "yā",
+            "zi"
+          ],
+          "meaning": "duck",
+          "example": [
+            {
+              "kind": "word",
+              "text": "河",
+              "py": [
+                "hé"
+              ],
+              "gloss": "river"
+            },
+            {
+              "kind": "word",
+              "text": "里",
+              "py": [
+                "lǐ"
+              ],
+              "gloss": "in"
+            },
+            {
+              "kind": "word",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "py": [
+                "liǎng"
+              ],
+              "gloss": "two (for quantities)"
+            },
+            {
+              "kind": "word",
+              "text": "只",
+              "py": [
+                "zhī"
+              ],
+              "gloss": "measure for one of a pair or an animal"
+            },
+            {
+              "kind": "word",
+              "text": "鸭子",
+              "py": [
+                "yā",
+                "zi"
+              ],
+              "gloss": "duck"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
