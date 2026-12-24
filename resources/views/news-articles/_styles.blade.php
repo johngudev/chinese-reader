@@ -91,7 +91,8 @@
     .na .na-pun { vertical-align: baseline; line-height: 1.2; }
     .na ruby { ruby-align: center; }
     .na rt { display: none; font: normal .43em/1.25 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #596a66; letter-spacing: 0; white-space: nowrap; padding: 0 .07em; }
-    .na[data-pinyin="all"] rt, .na [data-pinyin="all"] rt { display: ruby-text; }
+    /* "revert" = as the browser normally shows <rt>. Not "ruby-text": Safari does not know it and keeps the pinyin hidden. */
+    .na[data-pinyin="all"] rt, .na [data-pinyin="all"] rt { display: revert; }
 
     /* ───────────── reader ───────────── */
     .na .na-spread { display: grid; grid-template-columns: 46% 1fr; gap: 5%; }

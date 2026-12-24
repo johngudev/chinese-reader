@@ -87,7 +87,8 @@
     .sl .sl-pun { vertical-align: baseline; line-height: 1.2; }
     .sl ruby { ruby-align: center; }
     .sl rt { display: none; font: normal .43em/1.25 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #596a66; letter-spacing: 0; white-space: nowrap; padding: 0 .07em; }
-    .sl[data-pinyin="all"] rt, .sl [data-pinyin="all"] rt, .sl[data-pinyin="new"] .sl-new rt { display: ruby-text; }
+    /* "revert" = as the browser normally shows <rt>. Not "ruby-text": Safari does not know it and keeps the pinyin hidden. */
+    .sl[data-pinyin="all"] rt, .sl [data-pinyin="all"] rt, .sl[data-pinyin="new"] .sl-new rt { display: revert; }
     .sl[data-pinyin="all"] .sl-new, .sl[data-pinyin="new"] .sl-new,
     .sl[data-pinyin="all"] .sl-new rt, .sl[data-pinyin="new"] .sl-new rt { color: var(--sl-red); }
 
