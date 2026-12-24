@@ -16,7 +16,7 @@
       "py": [
         "yí"
       ],
-      "gloss": "one, a"
+      "gloss": "one"
     },
     {
       "kind": "word",
@@ -38,29 +38,46 @@
   ],
   "hsk_level": 4,
   "date": "2026-12-08",
-  "teaser": "After forty years, a barber is about to close his shop for good.",
+  "teaser": "On the last evening at his barbershop, a barber recognizes a face in an old photograph.",
   "chapters": [
     {
       "title": [
         {
           "kind": "word",
-          "text": "四十",
+          "text": "最后",
           "py": [
-            "sì",
-            "shí"
+            "zuì",
+            "hòu"
           ],
-          "gloss": "forty"
+          "gloss": "last, finally"
         },
         {
           "kind": "word",
-          "text": "年",
+          "text": "一",
           "py": [
-            "nián"
+            "yí"
           ],
-          "gloss": "year"
+          "gloss": "one"
+        },
+        {
+          "kind": "word",
+          "text": "位",
+          "py": [
+            "wèi"
+          ],
+          "gloss": "measure word for people (polite)"
+        },
+        {
+          "kind": "word",
+          "text": "顾客",
+          "py": [
+            "gù",
+            "kè"
+          ],
+          "gloss": "customer"
         }
       ],
-      "english_title": "Forty Years",
+      "english_title": "The Last Haircut",
       "image": "01.webp",
       "lines": [
         [
@@ -89,7 +106,7 @@
               "fà",
               "diàn"
             ],
-            "gloss": "barber shop"
+            "gloss": "barbershop"
           },
           {
             "kind": "word",
@@ -109,12 +126,19 @@
           },
           {
             "kind": "word",
-            "text": "四十",
+            "text": "四",
             "py": [
-              "sì",
+              "sì"
+            ],
+            "gloss": "four"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
               "shí"
             ],
-            "gloss": "forty"
+            "gloss": "ten"
           },
           {
             "kind": "word",
@@ -129,9 +153,7 @@
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "今天",
@@ -164,7 +186,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -184,37 +206,6 @@
         [
           {
             "kind": "word",
-            "text": "晚上",
-            "py": [
-              "wǎn",
-              "shang"
-            ],
-            "gloss": "evening, night"
-          },
-          {
-            "kind": "word",
-            "text": "八",
-            "py": [
-              "bā"
-            ],
-            "gloss": "eight"
-          },
-          {
-            "kind": "word",
-            "text": "点",
-            "py": [
-              "diǎn"
-            ],
-            "gloss": "o’clock"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
             "text": "他",
             "py": [
               "tā"
@@ -227,58 +218,53 @@
             "py": [
               "zhèng"
             ],
-            "gloss": "just, right in the middle of"
+            "gloss": "just then"
           },
           {
             "kind": "word",
-            "text": "打算",
+            "text": "要",
             "py": [
-              "dǎ",
-              "suàn"
+              "yào"
             ],
-            "gloss": "plan to"
+            "gloss": "be about to"
           },
           {
             "kind": "word",
-            "text": "关门",
+            "text": "关",
             "py": [
-              "guān",
+              "guān"
+            ],
+            "gloss": "close"
+          },
+          {
+            "kind": "word",
+            "text": "门",
+            "py": [
               "mén"
             ],
-            "gloss": "close the door; close (a shop)"
+            "gloss": "door, gate"
           },
           {
             "kind": "punct",
             "text": "，",
             "py": [],
             "gloss": ""
-          }
-        ],
-        [
+          },
           {
             "kind": "word",
             "text": "一",
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
-            "text": "个",
+            "text": "位",
             "py": [
-              "ge"
+              "wèi"
             ],
-            "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
-            "text": "中年",
-            "py": [
-              "zhōng",
-              "nián"
-            ],
-            "gloss": "middle-aged"
+            "gloss": "measure word for people (polite)"
           },
           {
             "kind": "word",
@@ -308,102 +294,12 @@
           },
           {
             "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "师傅",
-            "py": [
-              "shī",
-              "fu"
-            ],
-            "gloss": "a polite name for a skilled worker"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "还",
-            "py": [
-              "hái"
-            ],
-            "gloss": "still, also"
-          },
-          {
-            "kind": "word",
-            "text": "来得及",
-            "py": [
-              "lái",
-              "de",
-              "jí"
-            ],
-            "gloss": "there is still time"
-          },
-          {
-            "kind": "word",
-            "text": "吗",
-            "py": [
-              "ma"
-            ],
-            "gloss": "makes a yes-or-no question"
-          },
-          {
-            "kind": "punct",
-            "text": "？",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "punct",
-            "text": "”",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
         ],
         [
-          {
-            "kind": "word",
-            "text": "父亲",
-            "py": [
-              "fù",
-              "qīn"
-            ],
-            "gloss": "father"
-          },
-          {
-            "kind": "word",
-            "text": "笑",
-            "py": [
-              "xiào"
-            ],
-            "gloss": "laugh, smile"
-          },
-          {
-            "kind": "word",
-            "text": "了",
-            "py": [
-              "le"
-            ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "punct",
-            "text": "：",
-            "py": [],
-            "gloss": ""
-          },
           {
             "kind": "punct",
             "text": "“",
@@ -463,7 +359,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -494,206 +390,8 @@
             "py": [],
             "gloss": ""
           }
-        ]
-      ],
-      "translation": "My father’s barber shop had been open for forty years,\nand today was its last day.\nAt eight in the evening, just as he was about to close,\na middle-aged man walked in. “Am I still in time, sir?”\nMy father smiled. “Have a seat. You’re my last customer.”",
-      "focus": [
-        {
-          "term": "来得及",
-          "pinyin": [
-            "lái",
-            "de",
-            "jí"
-          ],
-          "meaning": "there is still time",
-          "example": [
-            {
-              "kind": "word",
-              "text": "别",
-              "py": [
-                "bié"
-              ],
-              "gloss": "don’t"
-            },
-            {
-              "kind": "word",
-              "text": "着急",
-              "py": [
-                "zháo",
-                "jí"
-              ],
-              "gloss": "worried, anxious"
-            },
-            {
-              "kind": "punct",
-              "text": "，",
-              "py": [],
-              "gloss": ""
-            },
-            {
-              "kind": "word",
-              "text": "还",
-              "py": [
-                "hái"
-              ],
-              "gloss": "still, also"
-            },
-            {
-              "kind": "word",
-              "text": "来得及",
-              "py": [
-                "lái",
-                "de",
-                "jí"
-              ],
-              "gloss": "there is still time"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "term": "顾客",
-          "pinyin": [
-            "gù",
-            "kè"
-          ],
-          "meaning": "customer",
-          "example": [
-            {
-              "kind": "word",
-              "text": "这",
-              "py": [
-                "zhè"
-              ],
-              "gloss": "this"
-            },
-            {
-              "kind": "word",
-              "text": "家",
-              "py": [
-                "jiā"
-              ],
-              "gloss": "measure word for shops and businesses"
-            },
-            {
-              "kind": "word",
-              "text": "店",
-              "py": [
-                "diàn"
-              ],
-              "gloss": "shop"
-            },
-            {
-              "kind": "word",
-              "text": "的",
-              "py": [
-                "de"
-              ],
-              "gloss": "links a description to a noun"
-            },
-            {
-              "kind": "word",
-              "text": "顾客",
-              "py": [
-                "gù",
-                "kè"
-              ],
-              "gloss": "customer"
-            },
-            {
-              "kind": "word",
-              "text": "很",
-              "py": [
-                "hěn"
-              ],
-              "gloss": "very"
-            },
-            {
-              "kind": "word",
-              "text": "多",
-              "py": [
-                "duō"
-              ],
-              "gloss": "many, much"
-            },
-            {
-              "kind": "punct",
-              "text": "。",
-              "py": [],
-              "gloss": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": [
-        {
-          "kind": "word",
-          "text": "第一",
-          "py": [
-            "dì",
-            "yī"
-          ],
-          "gloss": "first"
-        },
-        {
-          "kind": "word",
-          "text": "位",
-          "py": [
-            "wèi"
-          ],
-          "gloss": "measure word for people (polite)"
-        },
-        {
-          "kind": "word",
-          "text": "顾客",
-          "py": [
-            "gù",
-            "kè"
-          ],
-          "gloss": "customer"
-        }
-      ],
-      "english_title": "The First Customer",
-      "image": "02.webp",
-      "lines": [
+        ],
         [
-          {
-            "kind": "word",
-            "text": "理",
-            "py": [
-              "lǐ"
-            ],
-            "gloss": "(理发) cut (hair)"
-          },
-          {
-            "kind": "word",
-            "text": "完",
-            "py": [
-              "wán"
-            ],
-            "gloss": "finish"
-          },
-          {
-            "kind": "word",
-            "text": "发",
-            "py": [
-              "fà"
-            ],
-            "gloss": "hair"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
           {
             "kind": "word",
             "text": "男人",
@@ -725,7 +423,7 @@
             "py": [
               "yì"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -733,7 +431,7 @@
             "py": [
               "zhāng"
             ],
-            "gloss": "measure word for flat things like paper"
+            "gloss": "measure for flat things"
           },
           {
             "kind": "word",
@@ -750,7 +448,7 @@
               "zhào",
               "piàn"
             ],
-            "gloss": "photo"
+            "gloss": "photograph"
           },
           {
             "kind": "punct",
@@ -767,15 +465,15 @@
               "zhào",
               "piàn"
             ],
-            "gloss": "photo"
+            "gloss": "photograph"
           },
           {
             "kind": "word",
             "text": "上",
             "py": [
-              "shang"
+              "shàng"
             ],
-            "gloss": "on, in"
+            "gloss": "on, above"
           },
           {
             "kind": "punct",
@@ -794,11 +492,12 @@
           },
           {
             "kind": "word",
-            "text": "在",
+            "text": "正在",
             "py": [
+              "zhèng",
               "zài"
             ],
-            "gloss": "in the middle of doing"
+            "gloss": "in the middle of doing something"
           },
           {
             "kind": "word",
@@ -814,7 +513,7 @@
             "py": [
               "yí"
             ],
-            "gloss": "one, a"
+            "gloss": "one"
           },
           {
             "kind": "word",
@@ -823,14 +522,6 @@
               "ge"
             ],
             "gloss": "general measure word"
-          },
-          {
-            "kind": "word",
-            "text": "小",
-            "py": [
-              "xiǎo"
-            ],
-            "gloss": "small"
           },
           {
             "kind": "word",
@@ -849,11 +540,11 @@
               "lǐ",
               "fà"
             ],
-            "gloss": "get a haircut, cut hair"
+            "gloss": "cut hair"
           },
           {
             "kind": "punct",
-            "text": "，",
+            "text": "。",
             "py": [],
             "gloss": ""
           }
@@ -861,13 +552,12 @@
         [
           {
             "kind": "word",
-            "text": "男孩儿",
+            "text": "孩子",
             "py": [
-              "nán",
               "hái",
-              "r"
+              "zi"
             ],
-            "gloss": "boy"
+            "gloss": "child"
           },
           {
             "kind": "word",
@@ -900,7 +590,7 @@
               "lì",
               "hai"
             ],
-            "gloss": "amazing, very good; severe"
+            "gloss": "intensely"
           },
           {
             "kind": "punct",
@@ -913,37 +603,6 @@
           {
             "kind": "punct",
             "text": "“",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "四十",
-            "py": [
-              "sì",
-              "shí"
-            ],
-            "gloss": "forty"
-          },
-          {
-            "kind": "word",
-            "text": "年",
-            "py": [
-              "nián"
-            ],
-            "gloss": "year"
-          },
-          {
-            "kind": "word",
-            "text": "前",
-            "py": [
-              "qián"
-            ],
-            "gloss": "front, ahead"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
             "py": [],
             "gloss": ""
           },
@@ -981,12 +640,19 @@
           },
           {
             "kind": "word",
-            "text": "第一",
+            "text": "第",
             "py": [
-              "dì",
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
               "yī"
             ],
-            "gloss": "first"
+            "gloss": "one in an ordinal"
           },
           {
             "kind": "word",
@@ -1030,41 +696,19 @@
           },
           {
             "kind": "word",
-            "text": "看",
+            "text": "笑",
             "py": [
-              "kàn"
+              "xiào"
             ],
-            "gloss": "look at"
+            "gloss": "laugh, smile"
           },
           {
             "kind": "word",
-            "text": "了",
+            "text": "着",
             "py": [
-              "le"
+              "zhe"
             ],
-            "gloss": "marks a completed action or a change"
-          },
-          {
-            "kind": "word",
-            "text": "很",
-            "py": [
-              "hěn"
-            ],
-            "gloss": "very"
-          },
-          {
-            "kind": "word",
-            "text": "久",
-            "py": [
-              "jiǔ"
-            ],
-            "gloss": "long (time)"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
+            "gloss": "marks an ongoing state or action"
           },
           {
             "kind": "word",
@@ -1103,12 +747,6 @@
             "gloss": "time, occasion"
           },
           {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
             "kind": "word",
             "text": "你",
             "py": [
@@ -1123,7 +761,7 @@
               "méi",
               "yǒu"
             ],
-            "gloss": "did not, have not"
+            "gloss": "not have, there is no"
           },
           {
             "kind": "word",
@@ -1149,27 +787,11 @@
         [
           {
             "kind": "word",
-            "text": "可是",
+            "text": "他",
             "py": [
-              "kě",
-              "shì"
+              "tā"
             ],
-            "gloss": "but"
-          },
-          {
-            "kind": "punct",
-            "text": "，",
-            "py": [],
-            "gloss": ""
-          },
-          {
-            "kind": "word",
-            "text": "父亲",
-            "py": [
-              "fù",
-              "qīn"
-            ],
-            "gloss": "father"
+            "gloss": "he, him"
           },
           {
             "kind": "word",
@@ -1190,11 +812,19 @@
           },
           {
             "kind": "word",
-            "text": "哭",
+            "text": "流",
             "py": [
-              "kū"
+              "liú"
             ],
-            "gloss": "cry"
+            "gloss": "flow"
+          },
+          {
+            "kind": "word",
+            "text": "下",
+            "py": [
+              "xià"
+            ],
+            "gloss": "downward"
           },
           {
             "kind": "word",
@@ -1205,6 +835,15 @@
             "gloss": "marks a completed action or a change"
           },
           {
+            "kind": "word",
+            "text": "眼泪",
+            "py": [
+              "yǎn",
+              "lèi"
+            ],
+            "gloss": "tears"
+          },
+          {
             "kind": "punct",
             "text": "。",
             "py": [],
@@ -1212,15 +851,16 @@
           }
         ]
       ],
-      "translation": "After the haircut, the man took out an old photo.\nIn it, my father was cutting a little boy’s hair,\nand the boy was crying hard.\n“Forty years ago,” he said, “I was your first customer.”\nMy father looked at it for a long time. “This time,” he said, “you didn’t cry.”\nBut then he cried himself.",
+      "translation": "After forty years, it was the last day at Dad’s barbershop.\nJust as he was closing, a man walked in.\n“Have a seat. You’re my last customer.”\nThe man took out an old photograph.\nIn it Dad was cutting a little boy’s hair.\nThe boy was crying his eyes out.\n“I was your first customer.”\nDad smiled. “You didn’t cry this time.”\nBut tears ran down his own cheeks.",
       "focus": [
         {
-          "term": "理发",
+          "term": "理发店",
           "pinyin": [
             "lǐ",
-            "fà"
+            "fà",
+            "diàn"
           ],
-          "meaning": "get a haircut, cut hair",
+          "meaning": "barbershop",
           "example": [
             {
               "kind": "word",
@@ -1232,28 +872,46 @@
             },
             {
               "kind": "word",
-              "text": "想",
+              "text": "家",
               "py": [
-                "xiǎng"
+                "jiā"
               ],
-              "gloss": "want to"
+              "gloss": "home, family"
             },
             {
               "kind": "word",
-              "text": "去",
+              "text": "旁边",
               "py": [
-                "qù"
+                "páng",
+                "biān"
               ],
-              "gloss": "go"
+              "gloss": "beside, next to"
             },
             {
               "kind": "word",
-              "text": "理发",
+              "text": "有",
+              "py": [
+                "yǒu"
+              ],
+              "gloss": "have, there is"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "measure word for shops"
+            },
+            {
+              "kind": "word",
+              "text": "理发店",
               "py": [
                 "lǐ",
-                "fà"
+                "fà",
+                "diàn"
               ],
-              "gloss": "get a haircut, cut hair"
+              "gloss": "barbershop"
             },
             {
               "kind": "punct",
@@ -1264,36 +922,53 @@
           ]
         },
         {
-          "term": "哭",
+          "term": "眼泪",
           "pinyin": [
-            "kū"
+            "yǎn",
+            "lèi"
           ],
-          "meaning": "cry",
+          "meaning": "tears",
           "example": [
             {
               "kind": "word",
-              "text": "弟弟",
+              "text": "她",
               "py": [
-                "dì",
-                "di"
+                "tā"
               ],
-              "gloss": "younger brother"
+              "gloss": "she, her"
             },
             {
               "kind": "word",
-              "text": "在",
+              "text": "擦",
               "py": [
-                "zài"
+                "cā"
               ],
-              "gloss": "in the middle of doing"
+              "gloss": "wipe"
             },
             {
               "kind": "word",
-              "text": "哭",
+              "text": "了",
               "py": [
-                "kū"
+                "le"
               ],
-              "gloss": "cry"
+              "gloss": "marks a completed action or a change"
+            },
+            {
+              "kind": "word",
+              "text": "擦",
+              "py": [
+                "cā"
+              ],
+              "gloss": "wipe"
+            },
+            {
+              "kind": "word",
+              "text": "眼泪",
+              "py": [
+                "yǎn",
+                "lèi"
+              ],
+              "gloss": "tears"
             },
             {
               "kind": "punct",
