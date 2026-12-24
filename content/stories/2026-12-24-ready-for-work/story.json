@@ -1,0 +1,544 @@
+{
+  "english_title": "Ready for Work",
+  "title": [
+    {
+      "kind": "word",
+      "text": "上班",
+      "py": [
+        "shàng",
+        "bān"
+      ],
+      "gloss": "go to work"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "particle marking possession or attributes"
+    },
+    {
+      "kind": "word",
+      "text": "衣服",
+      "py": [
+        "yī",
+        "fu"
+      ],
+      "gloss": "clothes"
+    }
+  ],
+  "date": "2026-12-24",
+  "hsk_level": 1,
+  "teaser": "A man gets dressed for work from home, at least as far as the camera can see.",
+  "chapters": [
+    {
+      "english_title": "Ready for Work",
+      "title": [
+        {
+          "kind": "word",
+          "text": "上班",
+          "py": [
+            "shàng",
+            "bān"
+          ],
+          "gloss": "go to work"
+        },
+        {
+          "kind": "word",
+          "text": "的",
+          "py": [
+            "de"
+          ],
+          "gloss": "particle marking possession or attributes"
+        },
+        {
+          "kind": "word",
+          "text": "衣服",
+          "py": [
+            "yī",
+            "fu"
+          ],
+          "gloss": "clothes"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home"
+          },
+          {
+            "kind": "word",
+            "text": "上班",
+            "py": [
+              "shàng",
+              "bān"
+            ],
+            "gloss": "go to work"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "particle marking completion or a new situation"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "件",
+            "py": [
+              "jiàn"
+            ],
+            "gloss": "measure for clothes and matters"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "西装",
+            "py": [
+              "xī",
+              "zhuāng"
+            ],
+            "gloss": "suit jacket"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "name",
+            "text": "Anna",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "space",
+            "text": " ",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "怎么",
+            "py": [
+              "zěn",
+              "me"
+            ],
+            "gloss": "how"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not (negation)"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "裤子",
+            "py": [
+              "kù",
+              "zi"
+            ],
+            "gloss": "trousers"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "电脑",
+            "py": [
+              "diàn",
+              "nǎo"
+            ],
+            "gloss": "computer"
+          },
+          {
+            "kind": "word",
+            "text": "前",
+            "py": [
+              "qián"
+            ],
+            "gloss": "in front of"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
+            "kind": "word",
+            "text": "西装",
+            "py": [
+              "xī",
+              "zhuāng"
+            ],
+            "gloss": "suit jacket"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "I’m working from home today. I put on a new suit jacket. Anna asked me, “Why aren’t you wearing your new trousers?” I said, “I sit in front of the computer. They only see my jacket.”",
+      "focus": [
+        {
+          "term": "西装",
+          "pinyin": [
+            "xī",
+            "zhuāng"
+          ],
+          "meaning": "suit jacket",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I"
+            },
+            {
+              "kind": "word",
+              "text": "喜欢",
+              "py": [
+                "xǐ",
+                "huan"
+              ],
+              "gloss": "like"
+            },
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "件",
+              "py": [
+                "jiàn"
+              ],
+              "gloss": "measure for clothes and matters"
+            },
+            {
+              "kind": "word",
+              "text": "西装",
+              "py": [
+                "xī",
+                "zhuāng"
+              ],
+              "gloss": "suit jacket"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "裤子",
+          "pinyin": [
+            "kù",
+            "zi"
+          ],
+          "meaning": "trousers",
+          "example": [
+            {
+              "kind": "word",
+              "text": "这",
+              "py": [
+                "zhè"
+              ],
+              "gloss": "this"
+            },
+            {
+              "kind": "word",
+              "text": "是",
+              "py": [
+                "shì"
+              ],
+              "gloss": "be"
+            },
+            {
+              "kind": "word",
+              "text": "谁",
+              "py": [
+                "shéi"
+              ],
+              "gloss": "who"
+            },
+            {
+              "kind": "word",
+              "text": "的",
+              "py": [
+                "de"
+              ],
+              "gloss": "particle marking possession or attributes"
+            },
+            {
+              "kind": "word",
+              "text": "裤子",
+              "py": [
+                "kù",
+                "zi"
+              ],
+              "gloss": "trousers"
+            },
+            {
+              "kind": "punct",
+              "text": "？",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
