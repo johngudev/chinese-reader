@@ -422,6 +422,22 @@
             "gloss": "I"
           },
           {
+            "kind": "word",
+            "text": "放",
+            "py": [
+              "fàng"
+            ],
+            "gloss": "put"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "particle marking possession or attributes"
+          },
+          {
             "kind": "punct",
             "text": "。",
             "py": [],
