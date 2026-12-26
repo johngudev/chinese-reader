@@ -232,7 +232,7 @@
                                             <button type="button" class="hw-link" style="margin: 0" x-show="! all && related(c.character).length > 12" @click="all = true"
                                                     x-text="'+' + (related(c.character).length - 12) + ' more'"></button>
                                         </div>
-                                        <p class="hw-soft" x-show="! related(c.character).length">No other HSK 1–4 words use it.</p>
+                                        <p class="hw-soft" x-show="! related(c.character).length">No other words in this list use it.</p>
                                     </div>
                                 </div>
                             </template>

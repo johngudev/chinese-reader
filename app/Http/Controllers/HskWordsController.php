@@ -7,13 +7,13 @@ use App\Services\HskVocabularyService;
 use Illuminate\Http\Request;
 
 /**
- * The reader's HSK words page: every HSK 3.0 word in levels 1-4, each one
+ * The reader's HSK words page: every HSK 3.0 word in levels 1-6, each one
  * known, learning or unknown.
  */
 class HskWordsController extends Controller
 {
-    /** Levels on the page. The stories stop at HSK 4, so the list does too. */
-    private const LEVELS = [1, 2, 3, 4];
+    /** The word list and status updates share these levels, independent of the story library. */
+    private const LEVELS = [1, 2, 3, 4, 5, 6];
 
     public function __construct()
     {

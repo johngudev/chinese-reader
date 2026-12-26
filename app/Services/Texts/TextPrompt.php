@@ -22,7 +22,7 @@ final class TextPrompt
     /** Different words a text may use that the reader does not know. */
     public const MAX_OTHER_WORDS = 3;
 
-    /** The HSK page and the stories stop at HSK 4. */
+    /** The generator estimates reading level using HSK 1-4. */
     private const LEVELS = [1, 2, 3, 4];
 
     /** How many words to learn the AI may choose from. */
