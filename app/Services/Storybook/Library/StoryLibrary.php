@@ -27,7 +27,7 @@ use Throwable;
 final class StoryLibrary
 {
     /** Bump when the shape of a cached shelf entry changes. */
-    private const PARSER_VERSION = 3;
+    private const PARSER_VERSION = 4;
 
     /** A file changed this recently is re-read even if it looks the same. */
     private const RACY_SECONDS = 2;
@@ -50,7 +50,7 @@ final class StoryLibrary
     /**
      * One shelf entry per valid story, keyed by slug, in slug order:
      * english_title, title (tokens), date, teaser, hsk_level (or null),
-     * count, cover, search.
+     * collection, lesson_number, count, cover, search.
      *
      * @return array<string, array<string, mixed>>
      *
@@ -317,6 +317,8 @@ final class StoryLibrary
             'date'          => $story['date'],
             'teaser'        => $story['teaser'],
             'hsk_level'     => $story['hsk_level'],
+            'collection'    => $story['collection'],
+            'lesson_number' => $story['lesson_number'],
             'count'         => count($story['chapters']),
             'cover'         => $story['chapters'][0]['image'],
             'search'        => implode(' ', $chapters),

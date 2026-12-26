@@ -110,14 +110,29 @@ final class StoryValidator
      */
     private function story($data): ?array
     {
-        if (! $this->closedObject($data, ['english_title', 'title', 'date', 'teaser', 'chapters'], '', ['hsk_level'])) {
+        if (! $this->closedObject($data, ['english_title', 'title', 'date', 'teaser', 'chapters'], '', ['hsk_level', 'collection', 'lesson_number'])) {
             return null;
+        }
+
+        // A numbered textbook lesson belongs to its collection alone.
+        if (property_exists($data, 'collection') || property_exists($data, 'lesson_number')) {
+            if (! is_string($data->collection ?? null) || ! self::isValidSlug($data->collection)) {
+                $this->fail('collection', 'Expected a collection slug.');
+            }
+            if (! is_int($data->lesson_number ?? null) || $data->lesson_number < 1) {
+                $this->fail('lesson_number', 'Expected a positive whole number.');
+            }
+            if (isset($data->hsk_level)) {
+                $this->fail('hsk_level', 'A collection lesson cannot also have an HSK level.');
+            }
         }
 
         $story = [
             'english_title' => $this->text($data->english_title, 'english_title'),
             'title'         => $this->sequence($data->title, 'title'),
             'hsk_level'     => $this->hskLevel($data->hsk_level ?? null, 'hsk_level'),
+            'collection'    => $data->collection ?? null,
+            'lesson_number' => $data->lesson_number ?? null,
             'date'          => $this->date($data->date, 'date'),
             'teaser'        => $this->text($data->teaser, 'teaser'),
             'chapters'      => [],

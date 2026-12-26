@@ -162,6 +162,8 @@
     .sl .sl-def div { margin-top: 6px; }
 
     /* ───────────── shelf ───────────── */
+    .sl .sl-shelves { display: grid; gap: 12px; min-width: 0; }
+    .sl .sl-shelves .sl-k { margin-right: 4px; }
     .sl .sl-levels { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 14px; }
     .sl .sl-levels a, .sl .sl-levels button { font-size: inherit; line-height: normal; white-space: nowrap; padding: 8px 12px; border: 1px solid var(--sl-line); border-radius: 6px; }
     .sl .sl-levels nav { display: contents; }
@@ -219,6 +221,7 @@
         .sl .sl-h1-zh, .sl .sl-h1-zh.sl-cn { display: none; }
         .sl .sl-navhead { padding: 16px 0; }
         .sl .sl-navhead .sl-k { display: none; }
+        .sl .sl-shelves .sl-k { display: block; flex-basis: 100%; }
         .sl .sl-voc { margin: 14px 0; }
         .sl .sl-vocbody { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 6px; }
         .sl .sl-vrow { display: block; border: none; padding-bottom: 0; }
