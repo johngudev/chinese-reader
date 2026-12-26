@@ -1,0 +1,1771 @@
+{
+  "english_title": "lesson 23",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "I, me"
+    },
+    {
+      "kind": "word",
+      "text": "正在",
+      "py": [
+        "zhèng",
+        "zài"
+      ],
+      "gloss": "in the middle of (doing something)"
+    },
+    {
+      "kind": "word",
+      "text": "看",
+      "py": [
+        "kàn"
+      ],
+      "gloss": "look at, read or watch"
+    },
+    {
+      "kind": "word",
+      "text": "电视",
+      "py": [
+        "diàn",
+        "shì"
+      ],
+      "gloss": "television"
+    },
+    {
+      "kind": "word",
+      "text": "呢",
+      "py": [
+        "ne"
+      ],
+      "gloss": "marks an ongoing action or a follow-up question"
+    }
+  ],
+  "date": "2026-12-26",
+  "teaser": "A phone call to the dorm turns into plans for a trip out of town.",
+  "chapters": [
+    {
+      "english_title": "lesson 23",
+      "title": [
+        {
+          "kind": "word",
+          "text": "我",
+          "py": [
+            "wǒ"
+          ],
+          "gloss": "I, me"
+        },
+        {
+          "kind": "word",
+          "text": "正在",
+          "py": [
+            "zhèng",
+            "zài"
+          ],
+          "gloss": "in the middle of (doing something)"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "py": [
+            "kàn"
+          ],
+          "gloss": "look at, read or watch"
+        },
+        {
+          "kind": "word",
+          "text": "电视",
+          "py": [
+            "diàn",
+            "shì"
+          ],
+          "gloss": "television"
+        },
+        {
+          "kind": "word",
+          "text": "呢",
+          "py": [
+            "ne"
+          ],
+          "gloss": "marks an ongoing action or a follow-up question"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "喂",
+            "py": [
+              "wéi"
+            ],
+            "gloss": "hello (on the phone)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "学生",
+            "py": [
+              "xué",
+              "sheng"
+            ],
+            "gloss": "student"
+          },
+          {
+            "kind": "word",
+            "text": "宿舍",
+            "py": [
+              "sù",
+              "shè"
+            ],
+            "gloss": "dormitory"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "工人",
+            "py": [
+              "gōng",
+              "rén"
+            ],
+            "gloss": "worker"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "找",
+            "py": [
+              "zhǎo"
+            ],
+            "gloss": "look for"
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "找",
+            "py": [
+              "zhǎo"
+            ],
+            "gloss": "look for"
+          },
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please, invite"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "接",
+            "py": [
+              "jiē"
+            ],
+            "gloss": "answer the phone"
+          },
+          {
+            "kind": "word",
+            "text": "电话",
+            "py": [
+              "diàn",
+              "huà"
+            ],
+            "gloss": "phone call"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "工人",
+            "py": [
+              "gōng",
+              "rén"
+            ],
+            "gloss": "worker"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please, invite"
+          },
+          {
+            "kind": "word",
+            "text": "等一等",
+            "py": [
+              "děng",
+              "yi",
+              "deng"
+            ],
+            "gloss": "wait a moment"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "喂",
+            "py": [
+              "wéi"
+            ],
+            "gloss": "hello (on the phone)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "word",
+            "text": "吧",
+            "py": [
+              "ba"
+            ],
+            "gloss": "asks for confirmation"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "right, correct"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "marks an action in progress"
+          },
+          {
+            "kind": "word",
+            "text": "休息",
+            "py": [
+              "xiū",
+              "xi"
+            ],
+            "gloss": "rest"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "no, did not"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "marks an action in progress"
+          },
+          {
+            "kind": "word",
+            "text": "复习",
+            "py": [
+              "fù",
+              "xí"
+            ],
+            "gloss": "review, revise"
+          },
+          {
+            "kind": "word",
+            "text": "课文",
+            "py": [
+              "kè",
+              "wén"
+            ],
+            "gloss": "lesson text"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "家里",
+            "py": [
+              "jiā",
+              "li"
+            ],
+            "gloss": "at home"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "正在",
+            "py": [
+              "zhèng",
+              "zài"
+            ],
+            "gloss": "in the middle of (doing something)"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "电视",
+            "py": [
+              "diàn",
+              "shì"
+            ],
+            "gloss": "television"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "新闻",
+            "py": [
+              "xīn",
+              "wén"
+            ],
+            "gloss": "news"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "友好",
+            "py": [
+              "yǒu",
+              "hǎo"
+            ],
+            "gloss": "friendly, goodwill"
+          },
+          {
+            "kind": "word",
+            "text": "代表团",
+            "py": [
+              "dài",
+              "biǎo",
+              "tuán"
+            ],
+            "gloss": "delegation"
+          },
+          {
+            "kind": "word",
+            "text": "正在",
+            "py": [
+              "zhèng",
+              "zài"
+            ],
+            "gloss": "in the middle of (doing something)"
+          },
+          {
+            "kind": "word",
+            "text": "参观",
+            "py": [
+              "cān",
+              "guān"
+            ],
+            "gloss": "visit, tour"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "工厂",
+            "py": [
+              "gōng",
+              "chǎng"
+            ],
+            "gloss": "factory"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "工人们",
+            "py": [
+              "gōng",
+              "rén",
+              "men"
+            ],
+            "gloss": "workers"
+          },
+          {
+            "kind": "word",
+            "text": "正",
+            "py": [
+              "zhèng"
+            ],
+            "gloss": "just then"
+          },
+          {
+            "kind": "word",
+            "text": "欢迎",
+            "py": [
+              "huān",
+              "yíng"
+            ],
+            "gloss": "welcome"
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "代表团",
+            "py": [
+              "dài",
+              "biǎo",
+              "tuán"
+            ],
+            "gloss": "delegation"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "访问",
+            "py": [
+              "fǎng",
+              "wèn"
+            ],
+            "gloss": "pay a visit"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "报",
+            "py": [
+              "bào"
+            ],
+            "gloss": "newspaper"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on, up"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "他们",
+            "py": [
+              "tā",
+              "men"
+            ],
+            "gloss": "they, them"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "照片",
+            "py": [
+              "zhào",
+              "piàn"
+            ],
+            "gloss": "photograph"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "怎么样",
+            "py": [
+              "zěn",
+              "me",
+              "yàng"
+            ],
+            "gloss": "how is it?"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "总是",
+            "py": [
+              "zǒng",
+              "shì"
+            ],
+            "gloss": "always"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "忙",
+            "py": [
+              "máng"
+            ],
+            "gloss": "busy"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "下午",
+            "py": [
+              "xià",
+              "wǔ"
+            ],
+            "gloss": "afternoon"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to or for"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "打电话",
+            "py": [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            "gloss": "make a phone call"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "时候",
+            "py": [
+              "shí",
+              "hou"
+            ],
+            "gloss": "time, moment"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "正",
+            "py": [
+              "zhèng"
+            ],
+            "gloss": "just then"
+          },
+          {
+            "kind": "word",
+            "text": "上课",
+            "py": [
+              "shàng",
+              "kè"
+            ],
+            "gloss": "have class"
+          },
+          {
+            "kind": "word",
+            "text": "呢",
+            "py": [
+              "ne"
+            ],
+            "gloss": "marks an ongoing action or a follow-up question"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "喂",
+            "py": [
+              "wéi"
+            ],
+            "gloss": "hello (on the phone)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "空儿",
+            "py": [
+              "kòng",
+              "r"
+            ],
+            "gloss": "free time"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "word",
+            "text": "事儿",
+            "py": [
+              "shì",
+              "r"
+            ],
+            "gloss": "something to do"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "城外",
+            "py": [
+              "chéng",
+              "wài"
+            ],
+            "gloss": "outside the city"
+          },
+          {
+            "kind": "word",
+            "text": "玩儿玩儿",
+            "py": [
+              "wán",
+              "r",
+              "wan",
+              "r"
+            ],
+            "gloss": "have a little fun"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "明天",
+            "py": [
+              "míng",
+              "tiān"
+            ],
+            "gloss": "tomorrow"
+          },
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "how many"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "出发",
+            "py": [
+              "chū",
+              "fā"
+            ],
+            "gloss": "to set out"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "七",
+            "py": [
+              "qī"
+            ],
+            "gloss": "seven"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "半",
+            "py": [
+              "bàn"
+            ],
+            "gloss": "half"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "开车",
+            "py": [
+              "kāi",
+              "chē"
+            ],
+            "gloss": "drive a car"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "接",
+            "py": [
+              "jiē"
+            ],
+            "gloss": "pick someone up"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "再见",
+            "py": [
+              "zài",
+              "jiàn"
+            ],
+            "gloss": "goodbye"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "帕兰卡: Hello, is this the student dorm?\n工人: Yes. Who are you calling for?\n帕兰卡: I’m calling for 丁云. Could you put her on?\n工人: Of course. One moment, please.\n丁云: Hello, this is 丁云. Is that 帕兰卡?\n帕兰卡: That’s right. Are you resting?\n丁云: No, I’m reviewing the lesson. How about you?\n帕兰卡: I’m at home watching TV.\n丁云: What’s in the news?\n帕兰卡: A Chinese friendship delegation is visiting a factory. The workers are welcoming them.\n丁云: Your delegation is visiting China too. There’s a photo of them in the paper. What about 古波? How’s he doing?\n帕兰卡: He’s out. He’s always so busy. When I called this afternoon he was in class. Say, are you free tomorrow?\n丁云: What’s up?\n帕兰卡: Shall we go out of town for a bit of fun?\n丁云: Sure. What time do we leave tomorrow?\n帕兰卡: We’ll drive over to pick you up at seven thirty.\n丁云: Great, goodbye!",
+      "focus": []
+    }
+  ]
+}
