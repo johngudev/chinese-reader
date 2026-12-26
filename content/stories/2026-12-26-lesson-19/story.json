@@ -1,0 +1,1660 @@
+{
+  "english_title": "lesson 19",
+  "title": [
+    {
+      "kind": "word",
+      "text": "您",
+      "py": [
+        "nín"
+      ],
+      "gloss": "you (polite)"
+    },
+    {
+      "kind": "word",
+      "text": "要",
+      "py": [
+        "yào"
+      ],
+      "gloss": "want, would like"
+    },
+    {
+      "kind": "word",
+      "text": "什么",
+      "py": [
+        "shén",
+        "me"
+      ],
+      "gloss": "what"
+    }
+  ],
+  "date": "2026-12-26",
+  "teaser": "Over drinks, three friends hear a familiar folk song.",
+  "chapters": [
+    {
+      "english_title": "lesson 19",
+      "title": [
+        {
+          "kind": "word",
+          "text": "您",
+          "py": [
+            "nín"
+          ],
+          "gloss": "you (polite)"
+        },
+        {
+          "kind": "word",
+          "text": "要",
+          "py": [
+            "yào"
+          ],
+          "gloss": "want, would like"
+        },
+        {
+          "kind": "word",
+          "text": "什么",
+          "py": [
+            "shén",
+            "me"
+          ],
+          "gloss": "what"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "punct",
+            "text": "（",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡馆",
+            "py": [
+              "kā",
+              "fēi",
+              "guǎn"
+            ],
+            "gloss": "café"
+          },
+          {
+            "kind": "punct",
+            "text": "）",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "服务员",
+            "py": [
+              "fú",
+              "wù",
+              "yuán"
+            ],
+            "gloss": "waiter"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "什么",
+            "py": [
+              "shén",
+              "me"
+            ],
+            "gloss": "what"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "杯",
+            "py": [
+              "bēi"
+            ],
+            "gloss": "cup, glass (measure word)"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡",
+            "py": [
+              "kā",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "服务员",
+            "py": [
+              "fú",
+              "wù",
+              "yuán"
+            ],
+            "gloss": "waiter"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "小姐",
+            "py": [
+              "xiǎo",
+              "jie"
+            ],
+            "gloss": "Miss, young lady"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡",
+            "py": [
+              "kā",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "喝",
+            "py": [
+              "hē"
+            ],
+            "gloss": "drink"
+          },
+          {
+            "kind": "word",
+            "text": "茶",
+            "py": [
+              "chá"
+            ],
+            "gloss": "tea"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "花茶",
+            "py": [
+              "huā",
+              "chá"
+            ],
+            "gloss": "scented tea"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "服务员",
+            "py": [
+              "fú",
+              "wù",
+              "yuán"
+            ],
+            "gloss": "waiter"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "花茶",
+            "py": [
+              "huā",
+              "chá"
+            ],
+            "gloss": "scented tea"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "红茶",
+            "py": [
+              "hóng",
+              "chá"
+            ],
+            "gloss": "black tea"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "您",
+            "py": [
+              "nín"
+            ],
+            "gloss": "you (polite)"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "红茶",
+            "py": [
+              "hóng",
+              "chá"
+            ],
+            "gloss": "black tea"
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "or (in a question)"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡",
+            "py": [
+              "kā",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "no, not"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "杯",
+            "py": [
+              "bēi"
+            ],
+            "gloss": "cup, glass (measure word)"
+          },
+          {
+            "kind": "word",
+            "text": "桔子水",
+            "py": [
+              "jú",
+              "zi",
+              "shuǐ"
+            ],
+            "gloss": "orange juice"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "要",
+            "py": [
+              "yào"
+            ],
+            "gloss": "want, would like"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "瓶",
+            "py": [
+              "píng"
+            ],
+            "gloss": "bottle"
+          },
+          {
+            "kind": "word",
+            "text": "啤酒",
+            "py": [
+              "pí",
+              "jiǔ"
+            ],
+            "gloss": "beer"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "服务员",
+            "py": [
+              "fú",
+              "wù",
+              "yuán"
+            ],
+            "gloss": "waiter"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "杯",
+            "py": [
+              "bēi"
+            ],
+            "gloss": "cup, glass (measure word)"
+          },
+          {
+            "kind": "word",
+            "text": "咖啡",
+            "py": [
+              "kā",
+              "fēi"
+            ],
+            "gloss": "coffee"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "杯",
+            "py": [
+              "bēi"
+            ],
+            "gloss": "cup, glass (measure word)"
+          },
+          {
+            "kind": "word",
+            "text": "桔子水",
+            "py": [
+              "jú",
+              "zi",
+              "shuǐ"
+            ],
+            "gloss": "orange juice"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "瓶",
+            "py": [
+              "píng"
+            ],
+            "gloss": "bottle"
+          },
+          {
+            "kind": "word",
+            "text": "啤酒",
+            "py": [
+              "pí",
+              "jiǔ"
+            ],
+            "gloss": "beer"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "听",
+            "py": [
+              "tīng"
+            ],
+            "gloss": "listen"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "民歌",
+            "py": [
+              "mín",
+              "gē"
+            ],
+            "gloss": "folk song"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "古典",
+            "py": [
+              "gǔ",
+              "diǎn"
+            ],
+            "gloss": "classical"
+          },
+          {
+            "kind": "word",
+            "text": "音乐",
+            "py": [
+              "yīn",
+              "yuè"
+            ],
+            "gloss": "music"
+          },
+          {
+            "kind": "word",
+            "text": "还是",
+            "py": [
+              "hái",
+              "shi"
+            ],
+            "gloss": "or (in a question)"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "现代",
+            "py": [
+              "xiàn",
+              "dài"
+            ],
+            "gloss": "modern"
+          },
+          {
+            "kind": "word",
+            "text": "音乐",
+            "py": [
+              "yīn",
+              "yuè"
+            ],
+            "gloss": "music"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "古典",
+            "py": [
+              "gǔ",
+              "diǎn"
+            ],
+            "gloss": "classical"
+          },
+          {
+            "kind": "word",
+            "text": "音乐",
+            "py": [
+              "yīn",
+              "yuè"
+            ],
+            "gloss": "music"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "听",
+            "py": [
+              "tīng"
+            ],
+            "gloss": "listen"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "音乐",
+            "py": [
+              "yīn",
+              "yuè"
+            ],
+            "gloss": "music"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "word",
+            "text": "请",
+            "py": [
+              "qǐng"
+            ],
+            "gloss": "please, invite"
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "给",
+            "py": [
+              "gěi"
+            ],
+            "gloss": "give, to or for"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "介绍",
+            "py": [
+              "jiè",
+              "shào"
+            ],
+            "gloss": "introduce"
+          },
+          {
+            "kind": "word",
+            "text": "一下儿",
+            "py": [
+              "yí",
+              "xià",
+              "r"
+            ],
+            "gloss": "briefly, a little"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "音乐",
+            "py": [
+              "yīn",
+              "yuè"
+            ],
+            "gloss": "music"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "歌儿",
+            "py": [
+              "gē",
+              "r"
+            ],
+            "gloss": "song"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "let, ask someone to"
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "唱",
+            "py": [
+              "chàng"
+            ],
+            "gloss": "sing"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "歌儿",
+            "py": [
+              "gē",
+              "r"
+            ],
+            "gloss": "song"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "别",
+            "py": [
+              "bié"
+            ],
+            "gloss": "don’t"
+          },
+          {
+            "kind": "word",
+            "text": "听",
+            "py": [
+              "tīng"
+            ],
+            "gloss": "listen"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "歌儿",
+            "py": [
+              "gē",
+              "r"
+            ],
+            "gloss": "song"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "八",
+            "py": [
+              "bā"
+            ],
+            "gloss": "eight"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "常常",
+            "py": [
+              "cháng",
+              "cháng"
+            ],
+            "gloss": "often"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "宿舍",
+            "py": [
+              "sù",
+              "shè"
+            ],
+            "gloss": "dormitory"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "欢迎",
+            "py": [
+              "huān",
+              "yíng"
+            ],
+            "gloss": "welcome"
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "(At the café)\n服务员: What would you like?\n帕兰卡: A cup of coffee, please.\n服务员: Miss, would you like coffee too?\n古波: Chinese people like drinking tea, right?\n丁云: Yes. Do you have scented tea?\n服务员: We don’t have scented tea, but we have black tea. Would you like black tea or coffee?\n丁云: Neither. I’d like a glass of orange juice.\n古波: I’d like a bottle of beer.\n服务员: All right. One coffee, one orange juice and one bottle of beer.\n帕兰卡: Listen, that’s one of our folk songs. Do you like classical or modern music?\n丁云: I like your classical music.\n帕兰卡: I really enjoy listening to Chinese music too. Please tell us a little about it sometime.\n古波: 帕兰卡 also likes to sing. 丁云, ask her to sing a song.\n帕兰卡: Don’t listen to him. Will you teach us some Chinese songs?\n丁云: Sure. I’m often in the dorm after eight in the evening. You’re welcome to come by.",
+      "focus": []
+    }
+  ]
+}
