@@ -1,0 +1,3000 @@
+{
+  "english_title": "Practical Chinese Reader — Lesson 49",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我们",
+      "py": [
+        "wǒ",
+        "men"
+      ],
+      "gloss": "we, us"
+    },
+    {
+      "kind": "word",
+      "text": "都",
+      "py": [
+        "dōu"
+      ],
+      "gloss": "all, in every case"
+    },
+    {
+      "kind": "word",
+      "text": "被",
+      "py": [
+        "bèi"
+      ],
+      "gloss": "by (passive marker)"
+    },
+    {
+      "kind": "word",
+      "text": "这",
+      "py": [
+        "zhè"
+      ],
+      "gloss": "this"
+    },
+    {
+      "kind": "word",
+      "text": "个",
+      "py": [
+        "ge"
+      ],
+      "gloss": "general measure word"
+    },
+    {
+      "kind": "word",
+      "text": "话剧",
+      "py": [
+        "huà",
+        "jù"
+      ],
+      "gloss": "spoken drama, play"
+    },
+    {
+      "kind": "word",
+      "text": "感动",
+      "py": [
+        "gǎn",
+        "dòng"
+      ],
+      "gloss": "move emotionally"
+    },
+    {
+      "kind": "word",
+      "text": "了",
+      "py": [
+        "le"
+      ],
+      "gloss": "marks completion, a change or emphasis"
+    }
+  ],
+  "date": "2026-12-26",
+  "hsk_level": 4,
+  "teaser": "In his diary, 古波 recalls the night his class saw 老舍’s play 茶馆.",
+  "chapters": [
+    {
+      "english_title": "Practical Chinese Reader — Lesson 49",
+      "title": [
+        {
+          "kind": "word",
+          "text": "我们",
+          "py": [
+            "wǒ",
+            "men"
+          ],
+          "gloss": "we, us"
+        },
+        {
+          "kind": "word",
+          "text": "都",
+          "py": [
+            "dōu"
+          ],
+          "gloss": "all, in every case"
+        },
+        {
+          "kind": "word",
+          "text": "被",
+          "py": [
+            "bèi"
+          ],
+          "gloss": "by (passive marker)"
+        },
+        {
+          "kind": "word",
+          "text": "这",
+          "py": [
+            "zhè"
+          ],
+          "gloss": "this"
+        },
+        {
+          "kind": "word",
+          "text": "个",
+          "py": [
+            "ge"
+          ],
+          "gloss": "general measure word"
+        },
+        {
+          "kind": "word",
+          "text": "话剧",
+          "py": [
+            "huà",
+            "jù"
+          ],
+          "gloss": "spoken drama, play"
+        },
+        {
+          "kind": "word",
+          "text": "感动",
+          "py": [
+            "gǎn",
+            "dòng"
+          ],
+          "gloss": "move emotionally"
+        },
+        {
+          "kind": "word",
+          "text": "了",
+          "py": [
+            "le"
+          ],
+          "gloss": "marks completion, a change or emphasis"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "punct",
+            "text": "—",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "—",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "日记",
+            "py": [
+              "rì",
+              "jì"
+            ],
+            "gloss": "diary"
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "四月",
+            "py": [
+              "sì",
+              "yuè"
+            ],
+            "gloss": "April"
+          },
+          {
+            "kind": "word",
+            "text": "七",
+            "py": [
+              "qī"
+            ],
+            "gloss": "seven"
+          },
+          {
+            "kind": "word",
+            "text": "日",
+            "py": [
+              "rì"
+            ],
+            "gloss": "day of the month"
+          },
+          {
+            "kind": "word",
+            "text": "星期六",
+            "py": [
+              "xīng",
+              "qī",
+              "liù"
+            ],
+            "gloss": "Saturday"
+          },
+          {
+            "kind": "punct",
+            "text": "（",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晴",
+            "py": [
+              "qíng"
+            ],
+            "gloss": "clear, sunny"
+          },
+          {
+            "kind": "punct",
+            "text": "）",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening, night"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "全班",
+            "py": [
+              "quán",
+              "bān"
+            ],
+            "gloss": "entire class"
+          },
+          {
+            "kind": "word",
+            "text": "同学",
+            "py": [
+              "tóng",
+              "xué"
+            ],
+            "gloss": "classmate"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "word",
+            "text": "话剧",
+            "py": [
+              "huà",
+              "jù"
+            ],
+            "gloss": "spoken drama, play"
+          },
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "自行车",
+            "py": [
+              "zì",
+              "xíng",
+              "chē"
+            ],
+            "gloss": "bicycle"
+          },
+          {
+            "kind": "word",
+            "text": "让",
+            "py": [
+              "ràng"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "小张",
+            "py": [
+              "Xiǎo",
+              "Zhāng"
+            ],
+            "gloss": "Xiao Zhang (familiar address)"
+          },
+          {
+            "kind": "word",
+            "text": "借走",
+            "py": [
+              "jiè",
+              "zǒu"
+            ],
+            "gloss": "borrow and take away"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit or ride in"
+          },
+          {
+            "kind": "word",
+            "text": "公共汽车",
+            "py": [
+              "gōng",
+              "gòng",
+              "qì",
+              "chē"
+            ],
+            "gloss": "bus"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go"
+          },
+          {
+            "kind": "word",
+            "text": "首都剧场",
+            "py": [
+              "Shǒu",
+              "dū",
+              "Jù",
+              "chǎng"
+            ],
+            "gloss": "Capital Theatre"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "解放",
+            "py": [
+              "jiě",
+              "fàng"
+            ],
+            "gloss": "liberation"
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "先生",
+            "py": [
+              "xiān",
+              "sheng"
+            ],
+            "gloss": "gentleman, Mr."
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "最",
+            "py": [
+              "zuì"
+            ],
+            "gloss": "most"
+          },
+          {
+            "kind": "word",
+            "text": "有名",
+            "py": [
+              "yǒu",
+              "míng"
+            ],
+            "gloss": "famous"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "作品",
+            "py": [
+              "zuò",
+              "pǐn"
+            ],
+            "gloss": "literary work"
+          },
+          {
+            "kind": "word",
+            "text": "之一",
+            "py": [
+              "zhī",
+              "yī"
+            ],
+            "gloss": "one of"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "演出",
+            "py": [
+              "yǎn",
+              "chū"
+            ],
+            "gloss": "performance, perform"
+          },
+          {
+            "kind": "word",
+            "text": "非常",
+            "py": [
+              "fēi",
+              "cháng"
+            ],
+            "gloss": "very, extremely"
+          },
+          {
+            "kind": "word",
+            "text": "成功",
+            "py": [
+              "chéng",
+              "gōng"
+            ],
+            "gloss": "successful; succeed"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "它",
+            "py": [
+              "tā"
+            ],
+            "gloss": "it"
+          },
+          {
+            "kind": "word",
+            "text": "感动",
+            "py": [
+              "gǎn",
+              "dòng"
+            ],
+            "gloss": "move emotionally"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "话剧",
+            "py": [
+              "huà",
+              "jù"
+            ],
+            "gloss": "spoken drama, play"
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "演",
+            "py": [
+              "yǎn"
+            ],
+            "gloss": "perform, act"
+          },
+          {
+            "kind": "word",
+            "text": "完",
+            "py": [
+              "wán"
+            ],
+            "gloss": "finish"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "观众",
+            "py": [
+              "guān",
+              "zhòng"
+            ],
+            "gloss": "audience member"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "marks an action in progress"
+          },
+          {
+            "kind": "word",
+            "text": "不停",
+            "py": [
+              "bù",
+              "tíng"
+            ],
+            "gloss": "without stopping"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "links an adverbial to a verb"
+          },
+          {
+            "kind": "word",
+            "text": "鼓掌",
+            "py": [
+              "gǔ",
+              "zhǎng"
+            ],
+            "gloss": "applaud"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "激动",
+            "py": [
+              "jī",
+              "dòng"
+            ],
+            "gloss": "excited, moved"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not, no"
+          },
+          {
+            "kind": "word",
+            "text": "愿意",
+            "py": [
+              "yuàn",
+              "yì"
+            ],
+            "gloss": "be willing"
+          },
+          {
+            "kind": "word",
+            "text": "离开",
+            "py": [
+              "lí",
+              "kāi"
+            ],
+            "gloss": "leave"
+          },
+          {
+            "kind": "word",
+            "text": "那儿",
+            "py": [
+              "nà",
+              "r"
+            ],
+            "gloss": "there"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "观众",
+            "py": [
+              "guān",
+              "zhòng"
+            ],
+            "gloss": "audience member"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "多么",
+            "py": [
+              "duō",
+              "me"
+            ],
+            "gloss": "how (exclamatory); what"
+          },
+          {
+            "kind": "word",
+            "text": "喜欢",
+            "py": [
+              "xǐ",
+              "huan"
+            ],
+            "gloss": "like"
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "作品",
+            "py": [
+              "zuò",
+              "pǐn"
+            ],
+            "gloss": "literary work"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "先生",
+            "py": [
+              "xiān",
+              "sheng"
+            ],
+            "gloss": "gentleman, Mr."
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "叫作",
+            "py": [
+              "jiào",
+              "zuò"
+            ],
+            "gloss": "be called"
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "人民艺术家",
+            "py": [
+              "Rén",
+              "mín",
+              "Yì",
+              "shù",
+              "jiā"
+            ],
+            "gloss": "People’s Artist"
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "多么",
+            "py": [
+              "duō",
+              "me"
+            ],
+            "gloss": "how (exclamatory); what"
+          },
+          {
+            "kind": "word",
+            "text": "正确",
+            "py": [
+              "zhèng",
+              "què"
+            ],
+            "gloss": "correct; right; proper"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "不但",
+            "py": [
+              "bù",
+              "dàn"
+            ],
+            "gloss": "not only"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at, in, be located at"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "有名",
+            "py": [
+              "yǒu",
+              "míng"
+            ],
+            "gloss": "famous"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "而且",
+            "py": [
+              "ér",
+              "qiě"
+            ],
+            "gloss": "moreover; and also"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at, in, be located at"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "国家",
+            "py": [
+              "guó",
+              "jiā"
+            ],
+            "gloss": "country"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "多",
+            "py": [
+              "duō"
+            ],
+            "gloss": "many, more than, how much"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person, people"
+          },
+          {
+            "kind": "word",
+            "text": "知道",
+            "py": [
+              "zhī",
+              "dào"
+            ],
+            "gloss": "know"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "小说",
+            "py": [
+              "xiǎo",
+              "shuō"
+            ],
+            "gloss": "novel"
+          },
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "骆驼祥子",
+            "py": [
+              "Luò",
+              "tuo",
+              "Xiáng",
+              "zi"
+            ],
+            "gloss": "Rickshaw Boy (novel)"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "翻译",
+            "py": [
+              "fān",
+              "yì"
+            ],
+            "gloss": "translate"
+          },
+          {
+            "kind": "word",
+            "text": "成",
+            "py": [
+              "chéng"
+            ],
+            "gloss": "into, become"
+          },
+          {
+            "kind": "word",
+            "text": "英文",
+            "py": [
+              "Yīng",
+              "wén"
+            ],
+            "gloss": "English language"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "法文",
+            "py": [
+              "Fǎ",
+              "wén"
+            ],
+            "gloss": "French language"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "来",
+            "py": [
+              "lái"
+            ],
+            "gloss": "come"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "as early as, then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "indicates past experience"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "但是",
+            "py": [
+              "dàn",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "话剧",
+            "py": [
+              "huà",
+              "jù"
+            ],
+            "gloss": "spoken drama, play"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "第",
+            "py": [
+              "dì"
+            ],
+            "gloss": "ordinal prefix"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yī"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "time, occurrence"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "旧社会",
+            "py": [
+              "jiù",
+              "shè",
+              "huì"
+            ],
+            "gloss": "old society"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "情况",
+            "py": [
+              "qíng",
+              "kuàng"
+            ],
+            "gloss": "situation"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "从",
+            "py": [
+              "cóng"
+            ],
+            "gloss": "from"
+          },
+          {
+            "kind": "word",
+            "text": "一八九八",
+            "py": [
+              "yī",
+              "bā",
+              "jiǔ",
+              "bā"
+            ],
+            "gloss": "eighteen ninety-eight"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "开始",
+            "py": [
+              "kāi",
+              "shǐ"
+            ],
+            "gloss": "start, begin"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一共",
+            "py": [
+              "yí",
+              "gòng"
+            ],
+            "gloss": "in all"
+          },
+          {
+            "kind": "word",
+            "text": "写",
+            "py": [
+              "xiě"
+            ],
+            "gloss": "write"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "word",
+            "text": "五十",
+            "py": [
+              "wǔ",
+              "shí"
+            ],
+            "gloss": "fifty"
+          },
+          {
+            "kind": "word",
+            "text": "年",
+            "py": [
+              "nián"
+            ],
+            "gloss": "year"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "历史",
+            "py": [
+              "lì",
+              "shǐ"
+            ],
+            "gloss": "history"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "先生",
+            "py": [
+              "xiān",
+              "sheng"
+            ],
+            "gloss": "gentleman, Mr."
+          },
+          {
+            "kind": "word",
+            "text": "自己",
+            "py": [
+              "zì",
+              "jǐ"
+            ],
+            "gloss": "oneself, by oneself"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "indicates past experience"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "as early as, then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "小",
+            "py": [
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "社会",
+            "py": [
+              "shè",
+              "huì"
+            ],
+            "gloss": "society"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at, in, be located at"
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "话剧",
+            "py": [
+              "huà",
+              "jù"
+            ],
+            "gloss": "spoken drama, play"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "可以",
+            "py": [
+              "kě",
+              "yǐ"
+            ],
+            "gloss": "can, may"
+          },
+          {
+            "kind": "word",
+            "text": "看到",
+            "py": [
+              "kàn",
+              "dào"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爱国",
+            "py": [
+              "ài",
+              "guó"
+            ],
+            "gloss": "patriotic"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "抓",
+            "py": [
+              "zhuā"
+            ],
+            "gloss": "arrest"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "杀",
+            "py": [
+              "shā"
+            ],
+            "gloss": "kill"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "劳动",
+            "py": [
+              "láo",
+              "dòng"
+            ],
+            "gloss": "work, labor"
+          },
+          {
+            "kind": "word",
+            "text": "人民",
+            "py": [
+              "rén",
+              "mín"
+            ],
+            "gloss": "people"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "吃",
+            "py": [
+              "chī"
+            ],
+            "gloss": "eat"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "not have, there is no"
+          },
+          {
+            "kind": "word",
+            "text": "穿",
+            "py": [
+              "chuān"
+            ],
+            "gloss": "wear, put on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "逼",
+            "py": [
+              "bī"
+            ],
+            "gloss": "force, compel"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to a complement"
+          },
+          {
+            "kind": "word",
+            "text": "卖儿卖女",
+            "py": [
+              "mài",
+              "ér",
+              "mài",
+              "nǚ"
+            ],
+            "gloss": "sell one’s children"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "连",
+            "py": [
+              "lián"
+            ],
+            "gloss": "even"
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "王",
+            "py": [
+              "Wáng"
+            ],
+            "gloss": "Wang (surname)"
+          },
+          {
+            "kind": "word",
+            "text": "掌柜",
+            "py": [
+              "zhǎng",
+              "guì"
+            ],
+            "gloss": "shopkeeper, proprietor"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "叫",
+            "py": [
+              "jiào"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "坏人",
+            "py": [
+              "huài",
+              "rén"
+            ],
+            "gloss": "bad person"
+          },
+          {
+            "kind": "word",
+            "text": "逼",
+            "py": [
+              "bī"
+            ],
+            "gloss": "force, compel"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to a complement"
+          },
+          {
+            "kind": "word",
+            "text": "吊死",
+            "py": [
+              "diào",
+              "sǐ"
+            ],
+            "gloss": "die by hanging"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at, in, be located at"
+          },
+          {
+            "kind": "word",
+            "text": "家里",
+            "py": [
+              "jiā",
+              "li"
+            ],
+            "gloss": "family, at home"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "多么",
+            "py": [
+              "duō",
+              "me"
+            ],
+            "gloss": "how (exclamatory); what"
+          },
+          {
+            "kind": "word",
+            "text": "黑暗",
+            "py": [
+              "hēi",
+              "àn"
+            ],
+            "gloss": "dark"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "社会",
+            "py": [
+              "shè",
+              "huì"
+            ],
+            "gloss": "society"
+          },
+          {
+            "kind": "word",
+            "text": "啊",
+            "py": [
+              "a"
+            ],
+            "gloss": "adds emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "《",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "茶馆",
+            "py": [
+              "chá",
+              "guǎn"
+            ],
+            "gloss": "teahouse"
+          },
+          {
+            "kind": "punct",
+            "text": "》",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不但",
+            "py": [
+              "bù",
+              "dàn"
+            ],
+            "gloss": "not only"
+          },
+          {
+            "kind": "word",
+            "text": "丰富",
+            "py": [
+              "fēng",
+              "fù"
+            ],
+            "gloss": "enrich, abundant"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "历史",
+            "py": [
+              "lì",
+              "shǐ"
+            ],
+            "gloss": "history"
+          },
+          {
+            "kind": "word",
+            "text": "知识",
+            "py": [
+              "zhī",
+              "shi"
+            ],
+            "gloss": "knowledge; intellectual work; know-how"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "而且",
+            "py": [
+              "ér",
+              "qiě"
+            ],
+            "gloss": "moreover; and also"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "also, too"
+          },
+          {
+            "kind": "word",
+            "text": "加深",
+            "py": [
+              "jiā",
+              "shēn"
+            ],
+            "gloss": "deepen"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "对",
+            "py": [
+              "duì"
+            ],
+            "gloss": "toward, for"
+          },
+          {
+            "kind": "word",
+            "text": "新中国",
+            "py": [
+              "Xīn",
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "New China"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "了解",
+            "py": [
+              "liǎo",
+              "jiě"
+            ],
+            "gloss": "understanding, understand"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "以前",
+            "py": [
+              "yǐ",
+              "qián"
+            ],
+            "gloss": "before, in the past"
+          },
+          {
+            "kind": "word",
+            "text": "李",
+            "py": [
+              "Lǐ"
+            ],
+            "gloss": "Li (surname)"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say, speak"
+          },
+          {
+            "kind": "word",
+            "text": "过",
+            "py": [
+              "guo"
+            ],
+            "gloss": "indicates past experience"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not, no"
+          },
+          {
+            "kind": "word",
+            "text": "了解",
+            "py": [
+              "liǎo",
+              "jiě"
+            ],
+            "gloss": "understanding, understand"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "昨天",
+            "py": [
+              "zuó",
+              "tiān"
+            ],
+            "gloss": "yesterday"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "就",
+            "py": [
+              "jiù"
+            ],
+            "gloss": "as early as, then, right away"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bù"
+            ],
+            "gloss": "not, no"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "good, well"
+          },
+          {
+            "kind": "word",
+            "text": "地",
+            "py": [
+              "de"
+            ],
+            "gloss": "links an adverbial to a verb"
+          },
+          {
+            "kind": "word",
+            "text": "了解",
+            "py": [
+              "liǎo",
+              "jiě"
+            ],
+            "gloss": "understanding, understand"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he, him"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "话",
+            "py": [
+              "huà"
+            ],
+            "gloss": "words, talk"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "很",
+            "py": [
+              "hěn"
+            ],
+            "gloss": "very"
+          },
+          {
+            "kind": "word",
+            "text": "正确",
+            "py": [
+              "zhèng",
+              "què"
+            ],
+            "gloss": "correct; right; proper"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "话剧",
+            "py": [
+              "huà",
+              "jù"
+            ],
+            "gloss": "spoken drama, play"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "all, in every case"
+          },
+          {
+            "kind": "word",
+            "text": "被",
+            "py": [
+              "bèi"
+            ],
+            "gloss": "by (passive marker)"
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "作品",
+            "py": [
+              "zuò",
+              "pǐn"
+            ],
+            "gloss": "literary work"
+          },
+          {
+            "kind": "word",
+            "text": "里",
+            "py": [
+              "lǐ"
+            ],
+            "gloss": "in, inside"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "语言",
+            "py": [
+              "yǔ",
+              "yán"
+            ],
+            "gloss": "language"
+          },
+          {
+            "kind": "word",
+            "text": "吸引",
+            "py": [
+              "xī",
+              "yǐn"
+            ],
+            "gloss": "attract, captivate"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks completion, a change or emphasis"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "希望",
+            "py": [
+              "xī",
+              "wàng"
+            ],
+            "gloss": "hope"
+          },
+          {
+            "kind": "word",
+            "text": "以后",
+            "py": [
+              "yǐ",
+              "hòu"
+            ],
+            "gloss": "after, later"
+          },
+          {
+            "kind": "word",
+            "text": "能",
+            "py": [
+              "néng"
+            ],
+            "gloss": "can, be able to"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "机会",
+            "py": [
+              "jī",
+              "huì"
+            ],
+            "gloss": "opportunity; chance"
+          },
+          {
+            "kind": "word",
+            "text": "研究",
+            "py": [
+              "yán",
+              "jiū"
+            ],
+            "gloss": "study, research"
+          },
+          {
+            "kind": "word",
+            "text": "老舍",
+            "py": [
+              "Lǎo",
+              "Shě"
+            ],
+            "gloss": "Lao She (writer)"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or attribution"
+          },
+          {
+            "kind": "word",
+            "text": "语言",
+            "py": [
+              "yǔ",
+              "yán"
+            ],
+            "gloss": "language"
+          },
+          {
+            "kind": "word",
+            "text": "艺术",
+            "py": [
+              "yì",
+              "shù"
+            ],
+            "gloss": "art"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "—From 古波’s diary\nSaturday, April 7 (clear)\nTonight our whole class went to see the play Teahouse. 小张 had borrowed my bicycle, so I took the bus to the Capital Theatre.\nTeahouse is one of the best-known works 老舍 wrote after Liberation. Tonight’s performance was a great success. It moved us all. The play was over, but the audience kept applauding. Everyone was so stirred that nobody wanted to leave. How the audience loves the work of 老舍, and how right people are to call him a “People’s Artist”!\n老舍 is famous in China and well known in my country too. His novel Rickshaw Boy has been translated into English and French. I read it before coming to China. This was my first time seeing one of his plays.\nTeahouse portrays the old society in China, covering fifty years of history starting in 1898. 老舍 himself once said, “A large teahouse is a small society.” In the play we see patriots arrested and killed, working people without food or clothes forced to sell their children, and even the proprietor 王 driven by cruel men to hang himself at home. What a dark society it was!\nTeahouse enriched our knowledge of history and deepened my understanding of New China. Teacher 李 once said, “Without understanding China’s past, you can’t understand China today.” He was quite right.\nAfter tonight’s play, we were all captivated by the language of 老舍’s work. I hope I’ll get a chance to study his art with words.",
+      "focus": []
+    }
+  ]
+}
