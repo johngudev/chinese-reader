@@ -1,0 +1,1319 @@
+{
+  "english_title": "lesson 15",
+  "title": [
+    {
+      "kind": "word",
+      "text": "中文",
+      "py": [
+        "Zhōng",
+        "wén"
+      ],
+      "gloss": "Chinese language"
+    },
+    {
+      "kind": "word",
+      "text": "系",
+      "py": [
+        "xì"
+      ],
+      "gloss": "academic department"
+    },
+    {
+      "kind": "word",
+      "text": "有",
+      "py": [
+        "yǒu"
+      ],
+      "gloss": "have, there is"
+    },
+    {
+      "kind": "word",
+      "text": "多少",
+      "py": [
+        "duō",
+        "shao"
+      ],
+      "gloss": "how much, how many"
+    },
+    {
+      "kind": "word",
+      "text": "学生",
+      "py": [
+        "xué",
+        "sheng"
+      ],
+      "gloss": "student"
+    }
+  ],
+  "date": "2026-12-26",
+  "teaser": "丁云 visits the Chinese department and discovers who teaches whom.",
+  "chapters": [
+    {
+      "english_title": "lesson 15",
+      "title": [
+        {
+          "kind": "word",
+          "text": "中文",
+          "py": [
+            "Zhōng",
+            "wén"
+          ],
+          "gloss": "Chinese language"
+        },
+        {
+          "kind": "word",
+          "text": "系",
+          "py": [
+            "xì"
+          ],
+          "gloss": "academic department"
+        },
+        {
+          "kind": "word",
+          "text": "有",
+          "py": [
+            "yǒu"
+          ],
+          "gloss": "have, there is"
+        },
+        {
+          "kind": "word",
+          "text": "多少",
+          "py": [
+            "duō",
+            "shao"
+          ],
+          "gloss": "how much, how many"
+        },
+        {
+          "kind": "word",
+          "text": "学生",
+          "py": [
+            "xué",
+            "sheng"
+          ],
+          "gloss": "student"
+        }
+      ],
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "Zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "系",
+            "py": [
+              "xì"
+            ],
+            "gloss": "academic department"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "Zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "系",
+            "py": [
+              "xì"
+            ],
+            "gloss": "academic department"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "多少",
+            "py": [
+              "duō",
+              "shao"
+            ],
+            "gloss": "how much, how many"
+          },
+          {
+            "kind": "word",
+            "text": "学生",
+            "py": [
+              "xué",
+              "sheng"
+            ],
+            "gloss": "student"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "系",
+            "py": [
+              "xì"
+            ],
+            "gloss": "academic department"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "九十八",
+            "py": [
+              "jiǔ",
+              "shí",
+              "bā"
+            ],
+            "gloss": "ninety-eight"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "学生",
+            "py": [
+              "xué",
+              "sheng"
+            ],
+            "gloss": "student"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "几",
+            "py": [
+              "jǐ"
+            ],
+            "gloss": "how many"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "王",
+            "py": [
+              "Wáng"
+            ],
+            "gloss": "Wang (surname)"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "语法",
+            "py": [
+              "yǔ",
+              "fǎ"
+            ],
+            "gloss": "grammar"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "汉字",
+            "py": [
+              "hàn",
+              "zì"
+            ],
+            "gloss": "Chinese character"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one, a"
+          },
+          {
+            "kind": "word",
+            "text": "个",
+            "py": [
+              "ge"
+            ],
+            "gloss": "general measure word"
+          },
+          {
+            "kind": "word",
+            "text": "中国",
+            "py": [
+              "Zhōng",
+              "guó"
+            ],
+            "gloss": "China, Chinese"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "丁",
+            "py": [
+              "Dīng"
+            ],
+            "gloss": "Ding (surname)"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she, her"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "口语",
+            "py": [
+              "kǒu",
+              "yǔ"
+            ],
+            "gloss": "spoken language"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "不敢当",
+            "py": [
+              "bù",
+              "gǎn",
+              "dāng"
+            ],
+            "gloss": "you flatter me"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你们",
+            "py": [
+              "nǐ",
+              "men"
+            ],
+            "gloss": "you (plural)"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I, me"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "英语",
+            "py": [
+              "Yīng",
+              "yǔ"
+            ],
+            "gloss": "English language"
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "互相",
+            "py": [
+              "hù",
+              "xiāng"
+            ],
+            "gloss": "each other"
+          },
+          {
+            "kind": "word",
+            "text": "学习",
+            "py": [
+              "xué",
+              "xí"
+            ],
+            "gloss": "study"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "be"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession or links a description to a noun"
+          },
+          {
+            "kind": "word",
+            "text": "新",
+            "py": [
+              "xīn"
+            ],
+            "gloss": "new"
+          },
+          {
+            "kind": "word",
+            "text": "阅览室",
+            "py": [
+              "yuè",
+              "lǎn",
+              "shì"
+            ],
+            "gloss": "reading room"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we, us"
+          },
+          {
+            "kind": "word",
+            "text": "常",
+            "py": [
+              "cháng"
+            ],
+            "gloss": "often"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "阅览室",
+            "py": [
+              "yuè",
+              "lǎn",
+              "shì"
+            ],
+            "gloss": "reading room"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look at, read or watch"
+          },
+          {
+            "kind": "word",
+            "text": "画报",
+            "py": [
+              "huà",
+              "bào"
+            ],
+            "gloss": "illustrated magazine"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "杂志",
+            "py": [
+              "zá",
+              "zhì"
+            ],
+            "gloss": "magazine"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "阅览室",
+            "py": [
+              "yuè",
+              "lǎn",
+              "shì"
+            ],
+            "gloss": "reading room"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "Zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "杂志",
+            "py": [
+              "zá",
+              "zhì"
+            ],
+            "gloss": "magazine"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "makes a yes-or-no question"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "帕兰卡",
+            "py": [
+              "Pà",
+              "lán",
+              "kǎ"
+            ],
+            "gloss": "Palanka (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "阅览室",
+            "py": [
+              "yuè",
+              "lǎn",
+              "shì"
+            ],
+            "gloss": "reading room"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "Zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "杂志",
+            "py": [
+              "zá",
+              "zhì"
+            ],
+            "gloss": "magazine"
+          },
+          {
+            "kind": "punct",
+            "text": "、",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "Zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "报",
+            "py": [
+              "bào"
+            ],
+            "gloss": "newspaper"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "还",
+            "py": [
+              "hái"
+            ],
+            "gloss": "still, also"
+          },
+          {
+            "kind": "word",
+            "text": "有",
+            "py": [
+              "yǒu"
+            ],
+            "gloss": "have, there is"
+          },
+          {
+            "kind": "word",
+            "text": "七",
+            "py": [
+              "qī"
+            ],
+            "gloss": "seven"
+          },
+          {
+            "kind": "word",
+            "text": "本",
+            "py": [
+              "běn"
+            ],
+            "gloss": "measure word for books"
+          },
+          {
+            "kind": "word",
+            "text": "汉语",
+            "py": [
+              "Hàn",
+              "yǔ"
+            ],
+            "gloss": "Chinese language"
+          },
+          {
+            "kind": "word",
+            "text": "词典",
+            "py": [
+              "cí",
+              "diǎn"
+            ],
+            "gloss": "dictionary"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "丁云",
+            "py": [
+              "Dīng",
+              "Yún"
+            ],
+            "gloss": "Ding Yun (name)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "图书馆",
+            "py": [
+              "tú",
+              "shū",
+              "guǎn"
+            ],
+            "gloss": "library"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "哪儿",
+            "py": [
+              "nǎ",
+              "r"
+            ],
+            "gloss": "where"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "古波",
+            "py": [
+              "Gǔ",
+              "bō"
+            ],
+            "gloss": "Gubo (student)"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "be at, in or on"
+          },
+          {
+            "kind": "word",
+            "text": "那儿",
+            "py": [
+              "nà",
+              "r"
+            ],
+            "gloss": "there"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "帕兰卡: This is our Chinese department.\n丁云: How many students are in the Chinese department?\n古波: Our department has ninety-eight students.\n丁云: How many Chinese teachers are there?\n帕兰卡: There are three Chinese teachers. Teacher Wang teaches us grammar and Chinese characters.\n古波: 帕兰卡 and I have another Chinese teacher.\n丁云: Who?\n古波: Teacher Ding. She teaches us spoken Chinese.\n丁云: You flatter me. You’re my English teachers.\n帕兰卡: We learn from each other.\n古波: This is our new reading room. We often read pictorials and magazines here.\n丁云: Does the reading room have Chinese magazines?\n帕兰卡: Yes. It has Chinese magazines, Chinese newspapers and seven Chinese dictionaries.\n丁云: Where’s the library?\n古波: Over there.",
+      "focus": []
+    }
+  ]
+}
