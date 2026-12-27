@@ -23,8 +23,7 @@ document.addEventListener('alpine:init', () => {
         showTranslation: false,
         def: null,                  // the word in the definition panel: { text, py, gloss, known, learning }
         opener: null,               // the word to go back to, when the panel was opened with the keyboard
-        marking: false,             // a word is being saved to the reader's list
-        markedAt: 0,                // when the last one was saved
+        markedAt: 0,                // when a word was last put on a list, see mark()
         announcement: '',
         read: cfg.read,             // marked as read by this reader
         readFailed: false,
@@ -125,35 +124,17 @@ document.addEventListener('alpine:init', () => {
          * Put the word in the panel on the reader's known or learning list,
          * the same list as on the HSK Words page.
          *
-         * The page changes only once the word is saved. A save that fails
-         * changes nothing and says nothing (John, 2026-12-27).
+         * The page changes at once and the save runs in the background. What
+         * comes back is ignored (John, 2026-12-27): if a save fails, the word
+         * has its old color again the next time the page is loaded.
          */
-        async mark(status) {
+        mark(status) {
             // The button for the other list can appear right where this one
             // was, so a double click must not press both.
-            if (this.marking || Date.now() - this.markedAt < 500) return;
+            if (Date.now() - this.markedAt < 250) return;
+            this.markedAt = Date.now();
 
             const text = this.def.text;
-            let saved = false;
-
-            this.marking = true;
-            try {
-                const response = await fetch('/hsk-words', {
-                    method: 'POST',
-                    keepalive: true,
-                    headers: {
-                        'Content-Type': 'application/json',
-                        'Accept': 'application/json',
-                        'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
-                    },
-                    body: JSON.stringify({ changes: { [text]: status } }),
-                });
-                saved = response.ok;
-            } catch (e) { /* offline */ }
-            this.marking = false;
-
-            if (! saved) return;
-
             const known = status === 'known';
 
             // Every copy of the word, in all chapters. The print sheets
@@ -161,10 +142,6 @@ document.addEventListener('alpine:init', () => {
             this.$root.querySelectorAll('[data-sl-word]').forEach((el) => {
                 if (el.dataset.text === text) el.classList.toggle('sl-new', ! known);
             });
-            this.announcement = text + ' is now ' + status;
-
-            // The reader may have closed the panel or opened another word.
-            if (! this.def || this.def.text !== text) return;
 
             // The pressed button is about to be hidden; keep the focus here.
             const panel = this.$refs.def;
@@ -172,7 +149,18 @@ document.addEventListener('alpine:init', () => {
 
             this.def.known = known;
             this.def.learning = ! known;
-            this.markedAt = Date.now();
+            this.announcement = text + ' is now ' + status;
+
+            fetch('/hsk-words', {
+                method: 'POST',
+                keepalive: true,   // finishes even when a click leaves the page
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json',
+                    'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
+                },
+                body: JSON.stringify({ changes: { [text]: status } }),
+            }).catch(() => {});
         },
 
         onClick(event) {

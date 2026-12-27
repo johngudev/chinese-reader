@@ -20,7 +20,7 @@
     </div>
 
     @if ($known !== null)
-        <div class="sl-mark" :aria-busy="marking">
+        <div class="sl-mark">
             <span class="sl-mark-known" x-show="def && def.known"><i aria-hidden="true"><svg fill="none" viewBox="0 0 24 24" stroke-width="4" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg></i>Known</span>
             <span class="sl-mark-learning" x-show="def && def.learning"><i aria-hidden="true"></i>Learning</span>
             @foreach (['learning' => 'Learning', 'known' => 'Known'] as $status => $label)

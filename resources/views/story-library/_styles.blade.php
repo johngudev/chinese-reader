@@ -185,7 +185,6 @@
     }
     .sl .sl-mark button::after { content: ""; position: absolute; inset: -8px -3px; }   /* easier to tap than it looks */
     .sl .sl-mark button svg { width: 16px; height: 16px; }
-    .sl .sl-mark[aria-busy="true"] button { opacity: .5; transition: opacity .2s .3s; }   /* only when a save is slow */
 
     /* ───────────── shelf ───────────── */
     .sl .sl-shelves { display: grid; gap: 12px; min-width: 0; }
