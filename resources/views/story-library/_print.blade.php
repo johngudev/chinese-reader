@@ -6,19 +6,13 @@
       Pinyin and English  the passage with full pinyin, then the translation
 
     For a signed-in reader ($known is set) the words that are new to them are
-    red on both, and have pinyin on the Reading sheet too. The second sheet
-    ends with a list of those words; fitSheets() in _script leaves the list
-    out when there is no room for it. With pinyin off, the Reading sheet
-    prints plain (also fitSheets()).
+    red on both, and have pinyin on the Reading sheet too. With pinyin off,
+    the Reading sheet prints plain (fitSheets() in _script).
 
     Always in the page (hidden on screen), so the browser's own Print
     command works as well as the button. Printing never changes what the
     reader has open.
 --}}
-@php
-    // More new words than this is most of the chapter: no list then.
-    $longestList = 24;
-@endphp
 <div class="sl sl-print" aria-hidden="true">
     @foreach ($book['chapters'] as $chapter)
         @foreach (['read', 'all'] as $sheet)
@@ -44,27 +38,6 @@
                 @if ($sheet === 'all')
                     <div class="sl-trans" lang="en"><strong>{{ $chapter['english_title'] }}</strong>
 {{ $chapter['translation'] }}</div>
-
-                    @php
-                        $newWords = [];
-                        foreach ($known === null ? [] : $chapter['lines'] as $line) {
-                            foreach (array_merge(...$line) as $part) {
-                                if ($part['kind'] === 'word' && ! isset($known[$part['text']])) {
-                                    $newWords[$part['text']] ??= $part;   // once, as it is first used
-                                }
-                            }
-                        }
-                    @endphp
-                    @if ($newWords !== [] && count($newWords) <= $longestList)
-                        <div class="sl-newlist">
-                            <div class="sl-k">Your new words</div>
-                            <div class="sl-newlist-body">
-                                @foreach ($newWords as $part)
-                                    <div><b class="sl-cn" lang="zh-Hans">{{ $part['text'] }}</b> <span>{{ $part['py'] }}</span> {{ $part['gloss'] }}</div>
-                                @endforeach
-                            </div>
-                        </div>
-                    @endif
                 @endif
             </section>
         @endforeach

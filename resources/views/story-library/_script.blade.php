@@ -168,9 +168,6 @@ document.addEventListener('alpine:init', () => {
             root.querySelectorAll('.sl-sheet').forEach((sheet) => {
                 sheet.classList.remove('is-long');
 
-                const list = sheet.querySelector('.sl-newlist');
-                if (list) list.hidden = true;
-
                 const fits = () => sheet.scrollHeight <= sheet.clientHeight + 1
                     && Array.from(sheet.querySelectorAll('.sl-row')).every((row) => row.scrollWidth <= row.clientWidth + 1);
 
@@ -183,13 +180,6 @@ document.addEventListener('alpine:init', () => {
                 if (!ok) {
                     sheet.style.setProperty('--sl-fs', '16pt');
                     sheet.classList.add('is-long');
-                }
-
-                if (list) {
-                    const pages = () => Math.ceil((sheet.scrollHeight - 1) / (11 * 96));   // 11in sheets
-                    const before = pages();
-                    list.hidden = false;
-                    list.hidden = pages() > before;
                 }
             });
 

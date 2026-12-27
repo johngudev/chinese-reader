@@ -138,6 +138,12 @@
     </div>
     </div>
 
+    {{-- The same way back again at the end of the story, on the side where
+         Next and "Mark as read" are, so nobody has to scroll up to leave. --}}
+    <div class="sl-crumbs sl-crumbs-end">
+        <a href="{{ $shelfUrl }}">← Stories</a>
+    </div>
+
     @include('story-library._definition')
 
     <p class="sl-sr" aria-live="polite" x-text="announcement"></p>

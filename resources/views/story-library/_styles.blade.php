@@ -58,6 +58,9 @@
     .sl .sl-crumbs a { color: #6b7280; }
     .sl .sl-crumbs a:hover { color: var(--sl-red); }
     .sl .sl-crumbs button { font-size: 13px; }
+    /* Under the card, at its right edge. The padding makes it easier to tap. */
+    .sl .sl-crumbs-end { justify-content: flex-end; padding: 6px 0 0; }
+    .sl .sl-crumbs-end a { padding: 12px 8px; }
     .sl .sl-filters, .sl .sl-meta { display: flex; align-items: center; gap: 16px; }
     .sl .sl-meta { font-size: 13px; color: var(--sl-muted); }
 
@@ -127,9 +130,10 @@
     .sl .sl-switch input:checked + span::before { transform: translateX(20px); }
     .sl .sl-switch input:focus-visible + span { outline: 2px solid #29665c; outline-offset: 3px; }
 
-    .sl .sl-story { font-size: clamp(20px, 2.3vw, 28px); display: flex; flex-direction: column; gap: 10px; padding: 16px 0 22px; }
-    .sl.sl-page .sl-story .sl-word { padding: 0 .05em; }   /* a little air between words */
-    .sl .sl-row { min-height: 1.95em; line-height: 1.32; display: flex; align-items: baseline; flex-wrap: wrap; align-content: center; }
+    .sl .sl-story { font-size: clamp(20px, 2.15vw, 26px); display: flex; flex-direction: column; gap: 6px; padding: 16px 0 22px; }
+    /* Every line has the same height, with room for pinyin, so nothing moves
+       up or down when pinyin is switched on and wrapped lines never crowd. */
+    .sl .sl-row { display: block; line-height: 2.15; }
     .sl .sl-row ruby { line-height: 1.15; }
     .sl .sl-row rt { margin: 0 .05em; }
     .sl .sl-row .sl-pun { display: inline-block; }
@@ -229,7 +233,8 @@
         .sl .sl-vrow small { display: block; margin: 2px 0; font-size: 12px; }
         .sl .sl-hint { display: none; }
         .sl .sl-story { font-size: 30px; gap: 1px; }
-        .sl .sl-row { display: block; line-height: 2.1; min-height: 1.8em; }
+        .sl .sl-row { line-height: 2.1; min-height: 1.8em; }
+        .sl.sl-page .sl-story .sl-word { padding: 0 .05em; }   /* a little air between words */
         .sl .sl-row .sl-pun { display: inline; }
         .sl .sl-h2 { font-size: 30px; }
         .sl .sl-end button { padding: 9px 11px; }
@@ -284,29 +289,23 @@
     .sl .sl-sheet .sl-vrow small { display: inline; font-size: 13px; margin: 0 0 0 10px; }
     .sl .sl-sheet .sl-vrow .sl-sample { display: block; font-size: 18px; margin-top: 7px; }
     .sl .sl-sheet .sl-story { font-size: 20pt; gap: 6px; padding: 8px 0 6px; }
-    .sl .sl-sheet .sl-row { display: flex; font-size: var(--sl-fs, 20pt); min-height: 1.85em; line-height: 1.24; flex-wrap: nowrap; align-items: baseline; align-content: center; }
-    .sl .sl-sheet .sl-row .sl-unit { flex-shrink: 0; }
+    /* A line that is too long wraps at full size; the text only gets smaller
+       when the chapter would not fit on its page (fitSheets() in _script). */
+    .sl .sl-sheet .sl-row { font-size: var(--sl-fs, 20pt); line-height: 1.95; min-height: 0; }
     .sl .sl-sheet .sl-row .sl-pun { display: inline-block; flex: none; width: .68em; }
     .sl .sl-sheet .sl-word { background: #fff; cursor: default; }
     .sl .sl-sheet-all .sl-story { margin-top: 20px; }
-    .sl .sl-sheet-all .sl-row { min-height: 2.55em; padding-top: .43em; }
+    .sl .sl-sheet-all .sl-row { line-height: 2.5; }
     .sl .sl-sheet .sl-trans { padding: 14px 0; border-top: 1px solid #999; font: 14.5pt/1.35 Georgia, serif; }
 
     /* A signed-in reader's new words, on paper. */
     .sl .sl-sheet[data-pinyin="new"] .sl-new rt { display: revert; }
     .sl .sl-sheet[data-pinyin="new"] .sl-new, .sl .sl-sheet[data-pinyin="new"] .sl-new rt,
     .sl .sl-sheet[data-pinyin="all"] .sl-new, .sl .sl-sheet[data-pinyin="all"] .sl-new rt { color: var(--sl-red); }
-    .sl .sl-sheet[data-pinyin="new"] .sl-story .sl-row { min-height: 1.95em; }
-    .sl .sl-newlist { border-top: 1px solid #999; }
-    .sl .sl-newlist-body { columns: 3; column-gap: 22px; padding-top: 7px; font-size: 13px; line-height: 1.5; }
-    .sl .sl-newlist-body div { break-inside: avoid; }
-    .sl .sl-newlist-body b { font-size: 16px; font-weight: 600; }
-    .sl .sl-newlist-body span { color: var(--sl-red); }
 
     /* A chapter too long for one sheet at the smallest size is allowed
        to run on to a further page rather than being cut off. */
     .sl .sl-sheet.is-long { height: auto; min-height: 11in; overflow: visible; break-inside: auto; }
-    .sl .sl-sheet.is-long .sl-row { flex-wrap: wrap; }
 
     @page { size: letter; margin: 0; }
 
