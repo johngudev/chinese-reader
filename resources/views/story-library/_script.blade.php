@@ -5,9 +5,10 @@
     resources/js/app.js starts Alpine as soon as it loads.
 
     The component holds only small view state. Looking a word up changes
-    nothing about the reader's account. It saves two things for a
+    nothing about the reader's account. It saves three things for a
     signed-in reader: their pinyin choice, so every story opens with it,
-    and whether this story is marked as read.
+    whether this story is marked as read, and the words they put on their
+    known or learning list.
 --}}
 <script>
 document.addEventListener('alpine:init', () => {
@@ -20,7 +21,10 @@ document.addEventListener('alpine:init', () => {
         chapter: 0,
         mode: cfg.mode,             // pinyin setting; kept when the chapter changes
         showTranslation: false,
-        def: null,                  // the word in the definition panel: { text, py, gloss }
+        def: null,                  // the word in the definition panel: { text, py, gloss, known, learning }
+        opener: null,               // the word to go back to, when the panel was opened with the keyboard
+        marking: false,             // a word is being saved to the reader's list
+        markedAt: 0,                // when the last one was saved
         announcement: '',
         read: cfg.read,             // marked as read by this reader
         readFailed: false,
@@ -93,7 +97,13 @@ document.addEventListener('alpine:init', () => {
 
         // ───────────── word lookup ─────────────
         openWord(el) {
-            this.def = { text: el.dataset.text || '', py: el.dataset.py || '', gloss: el.dataset.gloss || '' };
+            this.def = {
+                text: el.dataset.text || '', py: el.dataset.py || '', gloss: el.dataset.gloss || '',
+                known: ! el.classList.contains('sl-new'),   // for a signed-in reader; red words are the others
+                learning: false,                            // only true right after mark()
+            };
+            this.opener = null;
+            this.markedAt = 0;
 
             // Keep the tapped word in view above the panel.
             this.$nextTick(() => {
@@ -106,6 +116,63 @@ document.addEventListener('alpine:init', () => {
 
         closeDef() {
             this.def = null;
+
+            if (this.opener) this.opener.focus();
+            this.opener = null;
+        },
+
+        /**
+         * Put the word in the panel on the reader's known or learning list,
+         * the same list as on the HSK Words page.
+         *
+         * The page changes only once the word is saved. A save that fails
+         * changes nothing and says nothing (John, 2026-12-27).
+         */
+        async mark(status) {
+            // The button for the other list can appear right where this one
+            // was, so a double click must not press both.
+            if (this.marking || Date.now() - this.markedAt < 500) return;
+
+            const text = this.def.text;
+            let saved = false;
+
+            this.marking = true;
+            try {
+                const response = await fetch('/hsk-words', {
+                    method: 'POST',
+                    keepalive: true,
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content,
+                    },
+                    body: JSON.stringify({ changes: { [text]: status } }),
+                });
+                saved = response.ok;
+            } catch (e) { /* offline */ }
+            this.marking = false;
+
+            if (! saved) return;
+
+            const known = status === 'known';
+
+            // Every copy of the word, in all chapters. The print sheets
+            // follow when the page is loaded again.
+            this.$root.querySelectorAll('[data-sl-word]').forEach((el) => {
+                if (el.dataset.text === text) el.classList.toggle('sl-new', ! known);
+            });
+            this.announcement = text + ' is now ' + status;
+
+            // The reader may have closed the panel or opened another word.
+            if (! this.def || this.def.text !== text) return;
+
+            // The pressed button is about to be hidden; keep the focus here.
+            const panel = this.$refs.def;
+            if (panel.contains(document.activeElement)) panel.focus({ preventScroll: true });
+
+            this.def.known = known;
+            this.def.learning = ! known;
+            this.markedAt = Date.now();
         },
 
         onClick(event) {
@@ -124,7 +191,7 @@ document.addEventListener('alpine:init', () => {
 
         onKey(event) {
             if (event.key === 'Escape') {
-                this.def = null;
+                this.closeDef();
                 return;
             }
 
@@ -133,6 +200,12 @@ document.addEventListener('alpine:init', () => {
             if ((event.key === 'Enter' || event.key === ' ') && target && target.matches('[data-sl-word]')) {
                 event.preventDefault();
                 this.openWord(target);
+
+                // Into the panel, so its buttons are the next stop with Tab.
+                if (cfg.remember) {
+                    this.opener = target;
+                    this.$nextTick(() => this.$refs.def.focus({ preventScroll: true }));
+                }
                 return;
             }
 

@@ -12,7 +12,7 @@ use Illuminate\Http\Request;
  */
 class HskWordsController extends Controller
 {
-    /** The word list and status updates share these levels, independent of the story library. */
+    /** The levels on the page, independent of the story library. */
     private const LEVELS = [1, 2, 3, 4, 5, 6];
 
     public function __construct()
@@ -59,17 +59,17 @@ class HskWordsController extends Controller
      * Save new statuses. The page sends only what changed, one word or many:
      *
      *     {"changes": {"办法": "known", "安静": "unknown"}}
+     *
+     * Any word is accepted, not only HSK words: the popup in a story saves
+     * here too (每天, 直升机). A word that is not in LEVELS is kept in the
+     * reader's list but has no tile on the page.
      */
-    public function update(Request $request, HskVocabularyService $hsk)
+    public function update(Request $request)
     {
         $changes = $request->validate([
             'changes'   => 'required|array',
             'changes.*' => 'required|in:known,learning,unknown',
         ])['changes'];
-
-        // Only words that are on the page.
-        $words = array_merge(...array_map([$hsk, 'wordsForLevel'], self::LEVELS));
-        abort_if(array_diff(array_keys($changes), $words) !== [], 422, 'Not an HSK word.');
 
         UserChineseWordsList::saveStatuses($request->user(), $changes);
 

@@ -164,6 +164,28 @@
     .sl .sl-def button { float: right; padding: 2px 8px; }
     .sl .sl-def .sl-pron { margin-left: 12px; font-size: 16px; }
     .sl .sl-def div { margin-top: 6px; }
+    .sl .sl-def .sl-def-text { margin-top: 0; }
+    .sl .sl-def:focus { outline: none; }
+
+    /* The reader's own list, under the meaning. Quieter than the word and its
+       meaning, with the colors and circles of the HSK Words page. */
+    .sl .sl-def[data-known] { background: #dcfce7; border-color: #86efac; }
+    .sl .sl-def .sl-mark { display: flex; align-items: center; justify-content: flex-end; gap: 6px; min-height: 28px; margin-top: 10px; font-size: 12.5px; }
+    .sl .sl-mark span { display: inline-flex; align-items: center; gap: 6px; margin-right: 8px; font-weight: 500; }
+    .sl .sl-mark i { display: grid; place-items: center; width: 15px; height: 15px; border: 1.5px solid; border-radius: 50%; background: #fff; }
+    .sl .sl-mark-known { color: #166534; }
+    .sl .sl-mark-known i { border-color: #15803d; background: #15803d; color: #fff; }
+    .sl .sl-mark-known svg { width: 9px; height: 9px; }
+    .sl .sl-mark-learning { color: #9a3412; }
+    .sl .sl-mark-learning i { border-color: #c2410c; }
+    .sl .sl-mark-learning i::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #c2410c; }
+    .sl .sl-def .sl-mark button {
+        float: none; position: relative; display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 10px 0 7px;
+        color: var(--sl-muted); white-space: nowrap; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+    }
+    .sl .sl-mark button::after { content: ""; position: absolute; inset: -8px -3px; }   /* easier to tap than it looks */
+    .sl .sl-mark button svg { width: 16px; height: 16px; }
+    .sl .sl-mark[aria-busy="true"] button { opacity: .5; transition: opacity .2s .3s; }   /* only when a save is slow */
 
     /* ───────────── shelf ───────────── */
     .sl .sl-shelves { display: grid; gap: 12px; min-width: 0; }
