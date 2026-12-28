@@ -148,8 +148,8 @@ class StoryLibraryController extends Controller
      * One book, starting at chapter 1. An unknown, invalid or removed
      * story is a 404.
      *
-     * Signed-in readers see the words they do not know yet in red with
-     * pinyin; visitors get the plain page.
+     * Premium members and readers in their free trial see the words they do
+     * not know yet in red with pinyin; everyone else gets the plain page.
      */
     public function show(Request $request, string $slug)
     {
@@ -162,6 +162,7 @@ class StoryLibraryController extends Controller
         $page = ctype_digit((string) $request->query('page')) ? (int) $request->query('page') : 1;
         $back = $this->query($filters, $page);
 
+        $request->user()?->startTrial();
         $known = $this->knownWords($request);
 
         return response()
@@ -213,7 +214,8 @@ class StoryLibraryController extends Controller
     // ───────────────────────── helpers ─────────────────────────
 
     /**
-     * The words the reader knows, as word => true, or null for a visitor.
+     * The words the reader knows, as word => true, or null for a visitor and
+     * for a reader whose free trial is over: null makes the story plain.
      * Everything else in a story is new to them: words they are learning,
      * words they have not marked, and words that are not on the HSK list.
      *
@@ -223,9 +225,13 @@ class StoryLibraryController extends Controller
     {
         $user = $request->user();
 
-        return $user === null
-            ? null
-            : array_fill_keys(array_keys($user->hskWordStatuses(), 'known', true), true);
+        // onGenericTrial() is from Laravel Cashier (the Billable trait on User):
+        // true while trial_ends_at is in the future.
+        if (! $user?->isPremium() && ! $user?->onGenericTrial()) {
+            return null;
+        }
+
+        return array_fill_keys(array_keys($user->hskWordStatuses(), 'known', true), true);
     }
 
     /**

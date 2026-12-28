@@ -27,5 +27,8 @@
                 <button type="button" aria-label="Mark as {{ $status }}" x-show="def && ! def.{{ $status }}" @click="mark('{{ $status }}')"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>{{ $label }}</button>
             @endforeach
         </div>
+    @elseif (auth()->check())
+        {{-- Signed in, but the free trial is over. --}}
+        <div class="sl-mark"><a href="{{ route('premium') }}">Track words with Premium</a></div>
     @endif
 </div>

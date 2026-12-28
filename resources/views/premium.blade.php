@@ -39,6 +39,13 @@
                 <p class="mx-auto mt-3 max-w-xl text-gray-600">
                     Get a bigger variety of texts, full access to your saved-words list, and more.
                 </p>
+
+                {{-- Readers land here from the HSK Words page once their free days are over. --}}
+                @if (! auth()->user()->isPremium() && auth()->user()->hasExpiredGenericTrial())
+                    <p class="mt-4 text-sm font-semibold text-gray-900">
+                        Your free {{ config('app.word_trial_days') }} days of word tracking are over. Your list is saved.
+                    </p>
+                @endif
             </header>
 
             {{-- ── What you get ─────────────────────────────── --}}
@@ -55,6 +62,13 @@
                         <span class="text-sm text-gray-700">
                             <strong class="font-semibold text-gray-900">Unlimited text generations</strong><br>
                             <span class="text-gray-500">No daily cap. Read at your own pace.</span>
+                        </span>
+                    </li>
+                    <li class="flex items-start gap-3 rounded-xl bg-white px-4 py-3.5 shadow-sm ring-1 ring-line transition hover:shadow-md">
+                        <span class="shrink-0 font-serifsc text-xl leading-none text-seal">✓</span>
+                        <span class="text-sm text-gray-700">
+                            <strong class="font-semibold text-gray-900">Word highlighting and tracking</strong><br>
+                            <span class="text-gray-500">See which words are new to you in every story, and mark them as you learn. Free for your first {{ config('app.word_trial_days') }} days.</span>
                         </span>
                     </li>
                     <li class="flex items-start gap-3 rounded-xl bg-white px-4 py-3.5 shadow-sm ring-1 ring-line transition hover:shadow-md">

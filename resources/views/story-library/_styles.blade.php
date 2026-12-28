@@ -185,6 +185,7 @@
     }
     .sl .sl-mark button::after { content: ""; position: absolute; inset: -8px -3px; }   /* easier to tap than it looks */
     .sl .sl-mark button svg { width: 16px; height: 16px; }
+    .sl .sl-mark a { padding: 6px 0; color: #1f6b5c; text-decoration: underline; text-underline-offset: 3px; }
 
     /* ───────────── shelf ───────────── */
     .sl .sl-shelves { display: grid; gap: 12px; min-width: 0; }

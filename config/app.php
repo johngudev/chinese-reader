@@ -27,7 +27,8 @@ return [
     | one place. `admin_ids` may author newspaper articles; `lifetime_pro_ids`
     | are granted premium access without billing; `free_daily_generation_cap`
     | caps how many texts a non-premium user may generate per calendar day;
-    | `max_characters_list` caps the size of a user's characters list.
+    | `max_characters_list` caps the size of a user's characters list;
+    | `word_trial_days` is how long word highlighting and tracking are free.
     |
     */
 
@@ -36,6 +37,8 @@ return [
     'lifetime_pro_ids'          => [1, 425, 588, 402, 118, 683, 1179, 2187, 1086],
 
     'free_daily_generation_cap' => 3,
+
+    'word_trial_days'           => 30,
 
     // Ceiling on a user's characters list. Matches the array_slice cap the
     // guest generation path in routes/web.php already applies.

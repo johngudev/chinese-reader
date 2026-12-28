@@ -51,6 +51,7 @@ class User extends Authenticatable
         'email_verified_at' => 'datetime',
         'panel_advanced_open' => 'boolean',
         'story_hsk_level' => 'integer',
+        'trial_ends_at' => 'datetime',   // needed by Cashier's onGenericTrial()
     ];
 
     /**
@@ -135,6 +136,20 @@ class User extends Authenticatable
     public function isBilled(): bool
     {
         return $this->subscribed('default');
+    }
+
+    /**
+     * Start the free days of word highlighting and tracking. Happens once,
+     * when the reader first opens a story or the HSK Words page. Call it
+     * before checking onGenericTrial(), which is false without a date.
+     */
+    public function startTrial(): void
+    {
+        if ($this->trial_ends_at || $this->isPremium()) {
+            return;
+        }
+
+        $this->forceFill(['trial_ends_at' => now()->addDays(config('app.word_trial_days'))])->save();
     }
 
     /**

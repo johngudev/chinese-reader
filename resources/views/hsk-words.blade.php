@@ -8,7 +8,8 @@
     What each click does is set in one place: tileClick() and circleClick()
     in the script.
 
-    $levels  [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
+    $levels    [['level' => 1, 'words' => [['word', 'pinyin', 'english', 'status'], ...]], ...]
+    $daysLeft  days left of the free trial; null for Premium
 
     Changes show immediately. queueSave() groups the next 300 ms of edits
     into one background request. A save that fails goes unnoticed for now.
@@ -118,6 +119,9 @@
         .hw-chip { border-width: 1px; border-style: solid; border-radius: 7px; padding: 3px 9px; font-size: 14px; }
         .hw-chip:hover { border-color: #6b7280; }
 
+        .hw-trial { justify-content: space-between; margin-bottom: 20px; border-radius: 8px; padding: 10px 14px; background: #eef5f1; font-size: 14px; color: #16423c; }
+        .hw-trial a { font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+
         .hw-credit { margin-top: 16px; padding: 0 8px; font-size: 12px; color: #6b7280; }
         .hw-credit a { text-decoration: underline; }
     </style>
@@ -125,6 +129,13 @@
     <div class="hw" x-data="hskWords({ levels: @js($levels) })"
          @pagehide.window="flushChanges()">
         <div class="hw-card">
+
+            @if ($daysLeft !== null)
+                <div class="hw-row hw-trial">
+                    <span>Word tracking is free for {{ $daysLeft }} more {{ Str::plural('day', $daysLeft) }}.</span>
+                    <a href="{{ route('premium') }}">See Premium</a>
+                </div>
+            @endif
 
             <div class="hw-row" role="group" aria-label="HSK level">
                 <template x-for="l in levels" :key="l.level">

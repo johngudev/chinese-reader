@@ -22,7 +22,16 @@ class HskWordsController extends Controller
 
     public function index(HskVocabularyService $hsk)
     {
-        $statuses = auth()->user()->hskWordStatuses();
+        $user = auth()->user();
+        $user->startTrial();
+
+        // onGenericTrial() is from Laravel Cashier (the Billable trait on User):
+        // true while trial_ends_at is in the future.
+        if (! $user->isPremium() && ! $user->onGenericTrial()) {
+            return redirect()->route('premium');
+        }
+
+        $statuses = $user->hskWordStatuses();
         $details  = require resource_path('data/hsk_words.php');   // word => [pinyin, English]
 
         $levels = [];
@@ -52,7 +61,11 @@ class HskWordsController extends Controller
             $levels[] = ['level' => $level, 'words' => $words];
         }
 
-        return view('hsk-words', ['levels' => $levels]);
+        return view('hsk-words', [
+            'levels'   => $levels,
+            // Left of the free trial; null for Premium.
+            'daysLeft' => $user->isPremium() ? null : (int) ceil(now()->diffInSeconds($user->trial_ends_at) / 86400),
+        ]);
     }
 
     /**
@@ -66,12 +79,16 @@ class HskWordsController extends Controller
      */
     public function update(Request $request)
     {
+        // The same rule as index() and StoryLibraryController::knownWords().
+        $user = $request->user();
+        abort_unless($user->isPremium() || $user->onGenericTrial(), 403);
+
         $changes = $request->validate([
             'changes'   => 'required|array',
             'changes.*' => 'required|in:known,learning,unknown',
         ])['changes'];
 
-        UserChineseWordsList::saveStatuses($request->user(), $changes);
+        UserChineseWordsList::saveStatuses($user, $changes);
 
         return response()->noContent();
     }
