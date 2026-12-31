@@ -1,0 +1,579 @@
+{
+  "english_title": "My Student",
+  "title": [
+    {
+      "kind": "word",
+      "text": "我",
+      "py": [
+        "wǒ"
+      ],
+      "gloss": "my"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "marks possession"
+    },
+    {
+      "kind": "word",
+      "text": "学生",
+      "py": [
+        "xué",
+        "sheng"
+      ],
+      "gloss": "student"
+    }
+  ],
+  "date": "2026-12-31",
+  "hsk_level": 1,
+  "teaser": "A mother and daughter head to the same university class, each with a different greeting in mind.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "妈妈",
+          "py": [
+            "mā",
+            "ma"
+          ],
+          "gloss": "Mom"
+        },
+        {
+          "kind": "word",
+          "text": "好",
+          "py": [
+            "hǎo"
+          ],
+          "gloss": "hello"
+        }
+      ],
+      "english_title": "Hello, Mom",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "word",
+            "text": "今年",
+            "py": [
+              "jīn",
+              "nián"
+            ],
+            "gloss": "this year"
+          },
+          {
+            "kind": "word",
+            "text": "六",
+            "py": [
+              "liù"
+            ],
+            "gloss": "six"
+          },
+          {
+            "kind": "word",
+            "text": "十",
+            "py": [
+              "shí"
+            ],
+            "gloss": "ten"
+          },
+          {
+            "kind": "word",
+            "text": "岁",
+            "py": [
+              "suì"
+            ],
+            "gloss": "years old"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change of state"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go to"
+          },
+          {
+            "kind": "word",
+            "text": "大学",
+            "py": [
+              "dà",
+              "xué"
+            ],
+            "gloss": "university"
+          },
+          {
+            "kind": "word",
+            "text": "上课",
+            "py": [
+              "shàng",
+              "kè"
+            ],
+            "gloss": "attend class"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "too"
+          },
+          {
+            "kind": "word",
+            "text": "去",
+            "py": [
+              "qù"
+            ],
+            "gloss": "go to"
+          },
+          {
+            "kind": "word",
+            "text": "上课",
+            "py": [
+              "shàng",
+              "kè"
+            ],
+            "gloss": "teach a class"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "大学",
+            "py": [
+              "dà",
+              "xué"
+            ],
+            "gloss": "university"
+          },
+          {
+            "kind": "word",
+            "text": "学",
+            "py": [
+              "xué"
+            ],
+            "gloss": "study"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "大学",
+            "py": [
+              "dà",
+              "xué"
+            ],
+            "gloss": "university"
+          },
+          {
+            "kind": "word",
+            "text": "教",
+            "py": [
+              "jiāo"
+            ],
+            "gloss": "teach"
+          },
+          {
+            "kind": "word",
+            "text": "中文",
+            "py": [
+              "zhōng",
+              "wén"
+            ],
+            "gloss": "Chinese"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "她",
+            "py": [
+              "tā"
+            ],
+            "gloss": "she"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "老师",
+            "py": [
+              "lǎo",
+              "shī"
+            ],
+            "gloss": "teacher"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "hello"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "too"
+          },
+          {
+            "kind": "word",
+            "text": "笑",
+            "py": [
+              "xiào"
+            ],
+            "gloss": "smile"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "妈妈",
+            "py": [
+              "mā",
+              "ma"
+            ],
+            "gloss": "Mom"
+          },
+          {
+            "kind": "word",
+            "text": "好",
+            "py": [
+              "hǎo"
+            ],
+            "gloss": "hello"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "Mom is sixty this year.\nToday she’s going to class at the university.\nI’m going to class too.\nShe studies Chinese there.\nI teach Chinese there.\nShe smiles and says, “Hello, teacher!”\nI smile too. “Hello, Mom!”",
+      "focus": [
+        {
+          "term": "教",
+          "pinyin": [
+            "jiāo"
+          ],
+          "meaning": "to teach",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he"
+            },
+            {
+              "kind": "word",
+              "text": "教",
+              "py": [
+                "jiāo"
+              ],
+              "gloss": "teach"
+            },
+            {
+              "kind": "word",
+              "text": "中文",
+              "py": [
+                "zhōng",
+                "wén"
+              ],
+              "gloss": "Chinese"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "笑",
+          "pinyin": [
+            "xiào"
+          ],
+          "meaning": "to smile",
+          "example": [
+            {
+              "kind": "word",
+              "text": "妈妈",
+              "py": [
+                "mā",
+                "ma"
+              ],
+              "gloss": "Mom"
+            },
+            {
+              "kind": "word",
+              "text": "笑",
+              "py": [
+                "xiào"
+              ],
+              "gloss": "smile"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
