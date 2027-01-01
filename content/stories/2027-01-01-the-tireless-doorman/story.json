@@ -1,0 +1,645 @@
+{
+  "english_title": "The Tireless Doorman",
+  "title": [
+    {
+      "kind": "word",
+      "text": "你",
+      "py": [
+        "nǐ"
+      ],
+      "gloss": "you"
+    },
+    {
+      "kind": "word",
+      "text": "不",
+      "py": [
+        "bú"
+      ],
+      "gloss": "not"
+    },
+    {
+      "kind": "word",
+      "text": "睡觉",
+      "py": [
+        "shuì",
+        "jiào"
+      ],
+      "gloss": "sleep"
+    },
+    {
+      "kind": "word",
+      "text": "吗",
+      "py": [
+        "ma"
+      ],
+      "gloss": "question particle"
+    },
+    {
+      "kind": "punct",
+      "text": "？",
+      "py": [],
+      "gloss": ""
+    }
+  ],
+  "date": "2027-01-01",
+  "hsk_level": 2,
+  "teaser": "A hotel guest starts to worry about the man who’s always at the door.",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "酒店",
+          "py": [
+            "jiǔ",
+            "diàn"
+          ],
+          "gloss": "hotel"
+        },
+        {
+          "kind": "word",
+          "text": "门口",
+          "py": [
+            "mén",
+            "kǒu"
+          ],
+          "gloss": "doorway"
+        }
+      ],
+      "english_title": "At the Hotel Door",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yì"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "measure word for businesses"
+          },
+          {
+            "kind": "word",
+            "text": "酒店",
+            "py": [
+              "jiǔ",
+              "diàn"
+            ],
+            "gloss": "hotel"
+          },
+          {
+            "kind": "word",
+            "text": "上班",
+            "py": [
+              "shàng",
+              "bān"
+            ],
+            "gloss": "work"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "白天",
+            "py": [
+              "bái",
+              "tiān"
+            ],
+            "gloss": "during the day"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "弟弟",
+            "py": [
+              "dì",
+              "di"
+            ],
+            "gloss": "younger brother"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "长",
+            "py": [
+              "zhǎng"
+            ],
+            "gloss": "look in appearance"
+          },
+          {
+            "kind": "word",
+            "text": "得",
+            "py": [
+              "de"
+            ],
+            "gloss": "links a verb to its description"
+          },
+          {
+            "kind": "word",
+            "text": "一样",
+            "py": [
+              "yí",
+              "yàng"
+            ],
+            "gloss": "the same"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "上午",
+            "py": [
+              "shàng",
+              "wǔ"
+            ],
+            "gloss": "morning"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "一",
+            "py": [
+              "yí"
+            ],
+            "gloss": "one"
+          },
+          {
+            "kind": "word",
+            "text": "位",
+            "py": [
+              "wèi"
+            ],
+            "gloss": "polite measure for people"
+          },
+          {
+            "kind": "word",
+            "text": "先生",
+            "py": [
+              "xiān",
+              "sheng"
+            ],
+            "gloss": "gentleman"
+          },
+          {
+            "kind": "word",
+            "text": "又",
+            "py": [
+              "yòu"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "me"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "他",
+            "py": [
+              "tā"
+            ],
+            "gloss": "he"
+          },
+          {
+            "kind": "word",
+            "text": "问",
+            "py": [
+              "wèn"
+            ],
+            "gloss": "ask"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "me"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "已经",
+            "py": [
+              "yǐ",
+              "jīng"
+            ],
+            "gloss": "already"
+          },
+          {
+            "kind": "word",
+            "text": "站",
+            "py": [
+              "zhàn"
+            ],
+            "gloss": "stand"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks duration"
+          },
+          {
+            "kind": "word",
+            "text": "两",
+            "py": [
+              "liǎng"
+            ],
+            "gloss": "two"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "days"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change of state"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "不",
+            "py": [
+              "bú"
+            ],
+            "gloss": "not"
+          },
+          {
+            "kind": "word",
+            "text": "睡觉",
+            "py": [
+              "shuì",
+              "jiào"
+            ],
+            "gloss": "sleep"
+          },
+          {
+            "kind": "word",
+            "text": "吗",
+            "py": [
+              "ma"
+            ],
+            "gloss": "question particle"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "My younger brother and I work at a hotel.\nI stand at the door by day, and he does it at night.\nWe look exactly alike.\nThis morning a gentleman saw me again.\n“You’ve been standing here for two days,” he said.\n“Don’t you ever sleep?”",
+      "focus": [
+        {
+          "term": "已经",
+          "pinyin": [
+            "yǐ",
+            "jīng"
+          ],
+          "meaning": "already",
+          "example": [
+            {
+              "kind": "word",
+              "text": "他",
+              "py": [
+                "tā"
+              ],
+              "gloss": "he"
+            },
+            {
+              "kind": "word",
+              "text": "已经",
+              "py": [
+                "yǐ",
+                "jīng"
+              ],
+              "gloss": "already"
+            },
+            {
+              "kind": "word",
+              "text": "回",
+              "py": [
+                "huí"
+              ],
+              "gloss": "return to"
+            },
+            {
+              "kind": "word",
+              "text": "家",
+              "py": [
+                "jiā"
+              ],
+              "gloss": "home"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a change of state"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "睡觉",
+          "pinyin": [
+            "shuì",
+            "jiào"
+          ],
+          "meaning": "to sleep",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I"
+            },
+            {
+              "kind": "word",
+              "text": "想",
+              "py": [
+                "xiǎng"
+              ],
+              "gloss": "would like to"
+            },
+            {
+              "kind": "word",
+              "text": "睡觉",
+              "py": [
+                "shuì",
+                "jiào"
+              ],
+              "gloss": "sleep"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

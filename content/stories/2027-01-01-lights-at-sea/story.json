@@ -1,0 +1,1456 @@
+{
+  "english_title": "Lights at Sea",
+  "title": [
+    {
+      "kind": "word",
+      "text": "海",
+      "py": [
+        "hǎi"
+      ],
+      "gloss": "sea"
+    },
+    {
+      "kind": "word",
+      "text": "上",
+      "py": [
+        "shàng"
+      ],
+      "gloss": "on"
+    },
+    {
+      "kind": "word",
+      "text": "的",
+      "py": [
+        "de"
+      ],
+      "gloss": "marks possession"
+    },
+    {
+      "kind": "word",
+      "text": "灯",
+      "py": [
+        "dēng"
+      ],
+      "gloss": "light"
+    }
+  ],
+  "date": "2027-01-01",
+  "hsk_level": 3,
+  "teaser": "A daughter knows her father’s signal by heart, so who’s sending it while he sits beside her?",
+  "chapters": [
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "三",
+          "py": [
+            "sān"
+          ],
+          "gloss": "three"
+        },
+        {
+          "kind": "word",
+          "text": "次",
+          "py": [
+            "cì"
+          ],
+          "gloss": "times"
+        }
+      ],
+      "english_title": "Three Flashes",
+      "image": "01.webp",
+      "lines": [
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "my"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "family"
+          },
+          {
+            "kind": "word",
+            "text": "住",
+            "py": [
+              "zhù"
+            ],
+            "gloss": "live"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "海",
+            "py": [
+              "hǎi"
+            ],
+            "gloss": "sea"
+          },
+          {
+            "kind": "word",
+            "text": "边",
+            "py": [
+              "biān"
+            ],
+            "gloss": "beside"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "每",
+            "py": [
+              "měi"
+            ],
+            "gloss": "every"
+          },
+          {
+            "kind": "word",
+            "text": "天",
+            "py": [
+              "tiān"
+            ],
+            "gloss": "day"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "都",
+            "py": [
+              "dōu"
+            ],
+            "gloss": "without fail"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "switch on"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "Dad"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "boat"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "看见",
+            "py": [
+              "kàn",
+              "jiàn"
+            ],
+            "gloss": "see"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "too"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "switch on"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "这",
+            "py": [
+              "zhè"
+            ],
+            "gloss": "this"
+          },
+          {
+            "kind": "word",
+            "text": "是",
+            "py": [
+              "shì"
+            ],
+            "gloss": "is"
+          },
+          {
+            "kind": "word",
+            "text": "我们",
+            "py": [
+              "wǒ",
+              "men"
+            ],
+            "gloss": "we"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession"
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "今天",
+            "py": [
+              "jīn",
+              "tiān"
+            ],
+            "gloss": "today"
+          },
+          {
+            "kind": "word",
+            "text": "晚上",
+            "py": [
+              "wǎn",
+              "shang"
+            ],
+            "gloss": "evening"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "Dad"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "and"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "坐",
+            "py": [
+              "zuò"
+            ],
+            "gloss": "sit"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "at"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home"
+          },
+          {
+            "kind": "word",
+            "text": "门口",
+            "py": [
+              "mén",
+              "kǒu"
+            ],
+            "gloss": "doorway"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "九",
+            "py": [
+              "jiǔ"
+            ],
+            "gloss": "nine"
+          },
+          {
+            "kind": "word",
+            "text": "点",
+            "py": [
+              "diǎn"
+            ],
+            "gloss": "o’clock"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a change of state"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "没有",
+            "py": [
+              "méi",
+              "yǒu"
+            ],
+            "gloss": "did not"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "switch on"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "可是",
+            "py": [
+              "kě",
+              "shì"
+            ],
+            "gloss": "but"
+          },
+          {
+            "kind": "word",
+            "text": "海",
+            "py": [
+              "hǎi"
+            ],
+            "gloss": "sea"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "word",
+            "text": "闪",
+            "py": [
+              "shǎn"
+            ],
+            "gloss": "flash"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "My family lives by the sea.\nEvery night at nine I flash the light three times.\nWhen Dad sees it from his boat, he flashes his\nlight three times too. That’s how we say good night.\nTonight Dad was sitting beside me on the doorstep.\nNine o’clock came. I didn’t switch on the light.\nBut out at sea a light flashed three times!",
+      "focus": [
+        {
+          "term": "船",
+          "pinyin": [
+            "chuán"
+          ],
+          "meaning": "boat",
+          "example": [
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "py": [
+                "bà",
+                "ba"
+              ],
+              "gloss": "Dad"
+            },
+            {
+              "kind": "word",
+              "text": "在",
+              "py": [
+                "zài"
+              ],
+              "gloss": "at"
+            },
+            {
+              "kind": "word",
+              "text": "船",
+              "py": [
+                "chuán"
+              ],
+              "gloss": "boat"
+            },
+            {
+              "kind": "word",
+              "text": "上",
+              "py": [
+                "shàng"
+              ],
+              "gloss": "on"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "闪",
+          "pinyin": [
+            "shǎn"
+          ],
+          "meaning": "to flash",
+          "example": [
+            {
+              "kind": "word",
+              "text": "灯",
+              "py": [
+                "dēng"
+              ],
+              "gloss": "light"
+            },
+            {
+              "kind": "word",
+              "text": "闪",
+              "py": [
+                "shǎn"
+              ],
+              "gloss": "flash"
+            },
+            {
+              "kind": "word",
+              "text": "了",
+              "py": [
+                "le"
+              ],
+              "gloss": "marks a completed action"
+            },
+            {
+              "kind": "word",
+              "text": "两",
+              "py": [
+                "liǎng"
+              ],
+              "gloss": "two"
+            },
+            {
+              "kind": "word",
+              "text": "次",
+              "py": [
+                "cì"
+              ],
+              "gloss": "times"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        {
+          "kind": "word",
+          "text": "再",
+          "py": [
+            "zài"
+          ],
+          "gloss": "again"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "py": [
+            "kàn"
+          ],
+          "gloss": "look"
+        },
+        {
+          "kind": "word",
+          "text": "看",
+          "py": [
+            "kan"
+          ],
+          "gloss": "take a look"
+        }
+      ],
+      "english_title": "Look Again",
+      "image": "02.webp",
+      "lines": [
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "Dad"
+          },
+          {
+            "kind": "punct",
+            "text": "，",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "boat"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession"
+          },
+          {
+            "kind": "word",
+            "text": "人",
+            "py": [
+              "rén"
+            ],
+            "gloss": "person"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in the middle of"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "谁",
+            "py": [
+              "shéi"
+            ],
+            "gloss": "who"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "？",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "Dad"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "punct",
+            "text": "：",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "你",
+            "py": [
+              "nǐ"
+            ],
+            "gloss": "you"
+          },
+          {
+            "kind": "word",
+            "text": "再",
+            "py": [
+              "zài"
+            ],
+            "gloss": "again"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kàn"
+            ],
+            "gloss": "look"
+          },
+          {
+            "kind": "word",
+            "text": "看",
+            "py": [
+              "kan"
+            ],
+            "gloss": "take a look"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "左边",
+            "py": [
+              "zuǒ",
+              "bian"
+            ],
+            "gloss": "on the left"
+          },
+          {
+            "kind": "word",
+            "text": "小",
+            "py": [
+              "xiǎo"
+            ],
+            "gloss": "small"
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "boat"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "too"
+          },
+          {
+            "kind": "word",
+            "text": "闪",
+            "py": [
+              "shǎn"
+            ],
+            "gloss": "flash"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "右边",
+            "py": [
+              "yòu",
+              "bian"
+            ],
+            "gloss": "on the right"
+          },
+          {
+            "kind": "word",
+            "text": "大",
+            "py": [
+              "dà"
+            ],
+            "gloss": "big"
+          },
+          {
+            "kind": "word",
+            "text": "船",
+            "py": [
+              "chuán"
+            ],
+            "gloss": "boat"
+          },
+          {
+            "kind": "word",
+            "text": "上",
+            "py": [
+              "shàng"
+            ],
+            "gloss": "on"
+          },
+          {
+            "kind": "word",
+            "text": "的",
+            "py": [
+              "de"
+            ],
+            "gloss": "marks possession"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "word",
+            "text": "也",
+            "py": [
+              "yě"
+            ],
+            "gloss": "too"
+          },
+          {
+            "kind": "word",
+            "text": "闪",
+            "py": [
+              "shǎn"
+            ],
+            "gloss": "flash"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "以为",
+            "py": [
+              "yǐ",
+              "wéi"
+            ],
+            "gloss": "had assumed"
+          },
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "只",
+            "py": [
+              "zhǐ"
+            ],
+            "gloss": "only"
+          },
+          {
+            "kind": "word",
+            "text": "在",
+            "py": [
+              "zài"
+            ],
+            "gloss": "in the middle of"
+          },
+          {
+            "kind": "word",
+            "text": "和",
+            "py": [
+              "hé"
+            ],
+            "gloss": "to"
+          },
+          {
+            "kind": "word",
+            "text": "爸爸",
+            "py": [
+              "bà",
+              "ba"
+            ],
+            "gloss": "Dad"
+          },
+          {
+            "kind": "word",
+            "text": "说",
+            "py": [
+              "shuō"
+            ],
+            "gloss": "say"
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "word",
+            "text": "我",
+            "py": [
+              "wǒ"
+            ],
+            "gloss": "I"
+          },
+          {
+            "kind": "word",
+            "text": "马上",
+            "py": [
+              "mǎ",
+              "shàng"
+            ],
+            "gloss": "immediately"
+          },
+          {
+            "kind": "word",
+            "text": "回",
+            "py": [
+              "huí"
+            ],
+            "gloss": "return to"
+          },
+          {
+            "kind": "word",
+            "text": "家",
+            "py": [
+              "jiā"
+            ],
+            "gloss": "home"
+          },
+          {
+            "kind": "word",
+            "text": "开",
+            "py": [
+              "kāi"
+            ],
+            "gloss": "switch on"
+          },
+          {
+            "kind": "word",
+            "text": "了",
+            "py": [
+              "le"
+            ],
+            "gloss": "marks a completed action"
+          },
+          {
+            "kind": "word",
+            "text": "三",
+            "py": [
+              "sān"
+            ],
+            "gloss": "three"
+          },
+          {
+            "kind": "word",
+            "text": "次",
+            "py": [
+              "cì"
+            ],
+            "gloss": "times"
+          },
+          {
+            "kind": "word",
+            "text": "灯",
+            "py": [
+              "dēng"
+            ],
+            "gloss": "light"
+          },
+          {
+            "kind": "punct",
+            "text": "。",
+            "py": [],
+            "gloss": ""
+          }
+        ],
+        [
+          {
+            "kind": "punct",
+            "text": "“",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "word",
+            "text": "大家",
+            "py": [
+              "dà",
+              "jiā"
+            ],
+            "gloss": "everyone"
+          },
+          {
+            "kind": "word",
+            "text": "晚安",
+            "py": [
+              "wǎn",
+              "ān"
+            ],
+            "gloss": "good night"
+          },
+          {
+            "kind": "punct",
+            "text": "！",
+            "py": [],
+            "gloss": ""
+          },
+          {
+            "kind": "punct",
+            "text": "”",
+            "py": [],
+            "gloss": ""
+          }
+        ]
+      ],
+      "translation": "“Dad, who are the people on that boat\nsaying good night to?”\n“Look again,” he said.\nA light on the little boat to the left flashed three times.\nSo did one on the big boat to the right.\nI’d thought I was saying good night only to Dad.\nI went straight inside and flashed the light three times.\n“Good night, everyone!”",
+      "focus": [
+        {
+          "term": "晚安",
+          "pinyin": [
+            "wǎn",
+            "ān"
+          ],
+          "meaning": "good night",
+          "example": [
+            {
+              "kind": "word",
+              "text": "爸爸",
+              "py": [
+                "bà",
+                "ba"
+              ],
+              "gloss": "Dad"
+            },
+            {
+              "kind": "punct",
+              "text": "，",
+              "py": [],
+              "gloss": ""
+            },
+            {
+              "kind": "word",
+              "text": "晚安",
+              "py": [
+                "wǎn",
+                "ān"
+              ],
+              "gloss": "good night"
+            },
+            {
+              "kind": "punct",
+              "text": "！",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        },
+        {
+          "term": "只",
+          "pinyin": [
+            "zhǐ"
+          ],
+          "meaning": "only",
+          "example": [
+            {
+              "kind": "word",
+              "text": "我",
+              "py": [
+                "wǒ"
+              ],
+              "gloss": "I"
+            },
+            {
+              "kind": "word",
+              "text": "只",
+              "py": [
+                "zhǐ"
+              ],
+              "gloss": "only"
+            },
+            {
+              "kind": "word",
+              "text": "看",
+              "py": [
+                "kàn"
+              ],
+              "gloss": "read"
+            },
+            {
+              "kind": "word",
+              "text": "一",
+              "py": [
+                "yì"
+              ],
+              "gloss": "one"
+            },
+            {
+              "kind": "word",
+              "text": "本",
+              "py": [
+                "běn"
+              ],
+              "gloss": "measure for books"
+            },
+            {
+              "kind": "word",
+              "text": "书",
+              "py": [
+                "shū"
+              ],
+              "gloss": "book"
+            },
+            {
+              "kind": "punct",
+              "text": "。",
+              "py": [],
+              "gloss": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
